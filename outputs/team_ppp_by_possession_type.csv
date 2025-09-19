@@ -1,0 +1,49 @@
+team_id,team_name,possession_start_description,ppp,possessions,total_points,scoring_plays
+103952,Idaho St.,After_DREB_from_2pt_Miss,1.25,56,70,39
+103952,Idaho St.,After_Live_Ball_Turnover,1.133,30,34,18
+103952,Idaho St.,After_Made_2pt,1.057,106,112,61
+103952,Idaho St.,After_Made_FT,1.026,39,40,27
+103952,Idaho St.,After_DREB_from_3pt_Miss,0.971,34,33,19
+103952,Idaho St.,After_DREB_from_freethrow_Miss,0.95,20,19,12
+103952,Idaho St.,After_Dead_Ball_Turnover,0.926,27,25,14
+103952,Idaho St.,After_Made_3pt,0.763,38,29,16
+109470,Montana,After_Made_2pt,1.115,26,29,14
+109470,Montana,After_DREB_from_3pt_Miss,1,5,5,2
+109470,Montana,After_Live_Ball_Turnover,1,5,5,2
+109470,Montana,After_Made_3pt,1,7,7,3
+109470,Montana,After_Dead_Ball_Turnover,0.8,5,4,2
+109470,Montana,After_DREB_from_freethrow_Miss,0.667,3,2,2
+109470,Montana,After_Made_FT,0.625,8,5,4
+109470,Montana,After_DREB_from_2pt_Miss,0.5,8,4,2
+110879,Northern Arizona,After_DREB_from_freethrow_Miss,2,2,4,2
+110879,Northern Arizona,After_DREB_from_3pt_Miss,1.667,9,15,7
+110879,Northern Arizona,After_Made_3pt,1.6,5,8,4
+110879,Northern Arizona,After_Made_FT,1.364,11,15,8
+110879,Northern Arizona,After_DREB_from_2pt_Miss,1.222,9,11,5
+110879,Northern Arizona,After_Live_Ball_Turnover,1,2,2,1
+110879,Northern Arizona,After_Made_2pt,0.958,24,23,13
+110879,Northern Arizona,After_Dead_Ball_Turnover,0.667,3,2,1
+110888,Northern Colorado,After_Dead_Ball_Turnover,2,1,2,1
+110888,Northern Colorado,After_DREB_from_2pt_Miss,1.8,20,36,16
+110888,Northern Colorado,After_DREB_from_3pt_Miss,1.2,5,6,3
+110888,Northern Colorado,After_Made_2pt,1.059,17,18,10
+110888,Northern Colorado,After_DREB_from_freethrow_Miss,1,4,4,2
+110888,Northern Colorado,After_Live_Ball_Turnover,1,4,4,2
+110888,Northern Colorado,After_Made_FT,0.917,12,11,5
+110888,Northern Colorado,After_Made_3pt,0.714,7,5,4
+121077,Utah Valley,After_DREB_from_2pt_Miss,1.263,19,24,12
+121077,Utah Valley,After_Made_3pt,1.25,4,5,2
+121077,Utah Valley,After_DREB_from_3pt_Miss,1.2,5,6,3
+121077,Utah Valley,After_Dead_Ball_Turnover,1.125,8,9,4
+121077,Utah Valley,After_Made_2pt,0.867,15,13,8
+121077,Utah Valley,After_Made_FT,0.7,10,7,5
+121077,Utah Valley,After_Live_Ball_Turnover,0.667,6,4,3
+121077,Utah Valley,After_DREB_from_freethrow_Miss,0.333,6,2,1
+122092,Weber St.,After_Made_2pt,1.562,16,25,13
+122092,Weber St.,After_DREB_from_freethrow_Miss,1.25,4,5,2
+122092,Weber St.,After_Made_FT,1.125,16,18,10
+122092,Weber St.,After_DREB_from_3pt_Miss,1.1,10,11,5
+122092,Weber St.,After_Made_3pt,1,6,6,4
+122092,Weber St.,After_Dead_Ball_Turnover,0.8,5,4,2
+122092,Weber St.,After_Live_Ball_Turnover,0.667,9,6,3
+122092,Weber St.,After_DREB_from_2pt_Miss,0.4,5,2,1

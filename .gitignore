@@ -1,0 +1,28 @@
+# Large data files (>100MB) - stored locally but not in repo
+pbp24_processed.RData
+outputs/pbp23_plays_with_lineups_2023_24.csv
+outputs/pbp24_plays_with_lineups_FULL.csv
+outputs/lineup_summary_FULL.csv
+
+# Large output files (>50MB)
+outputs/pbp24_lineup_stints.csv
+outputs/pbp24_lineup_summary_fast.csv
+outputs/pbp24_player_stints.csv
+outputs/oreb_outcomes_vectorized.csv
+
+# System files
+.DS_Store
+.Rproj.user/
+*.Rproj.user
+
+# R specific
+.Rhistory
+.RData
+.Ruserdata
+
+# Backup files
+backup_*/
+*backup*.tar.gz
+
+# Log files
+*.log

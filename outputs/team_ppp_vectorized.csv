@@ -1,0 +1,2937 @@
+team_id,team_name,possession_start_description,ppp,possessions,total_points,scoring_plays
+88369,Abilene Christian,After_Live_Ball_Turnover,1.052,289,304,168
+88369,Abilene Christian,After_DREB_from_3pt_Miss,0.943,211,199,109
+88369,Abilene Christian,After_Dead_Ball_Turnover,0.939,179,168,99
+88369,Abilene Christian,After_DREB_from_freethrow_Miss,0.91,134,122,72
+88369,Abilene Christian,After_Made_3pt,0.905,158,143,82
+88369,Abilene Christian,After_Made_2pt,0.866,528,457,261
+88369,Abilene Christian,After_DREB_from_2pt_Miss,0.857,272,233,130
+88369,Abilene Christian,After_Made_FT,0.8,395,316,209
+88488,Air Force,After_Dead_Ball_Turnover,1.071,127,136,66
+88488,Air Force,After_Live_Ball_Turnover,1.04,173,180,92
+88488,Air Force,After_DREB_from_3pt_Miss,0.939,231,217,107
+88488,Air Force,After_DREB_from_freethrow_Miss,0.911,101,92,51
+88488,Air Force,After_DREB_from_2pt_Miss,0.907,365,331,168
+88488,Air Force,After_Made_2pt,0.859,594,510,272
+88488,Air Force,After_Made_3pt,0.84,225,189,98
+88488,Air Force,After_Made_FT,0.832,298,248,150
+88530,Akron,After_Live_Ball_Turnover,1.32,247,326,157
+88530,Akron,After_Dead_Ball_Turnover,1.183,153,181,86
+88530,Akron,After_Made_3pt,1.144,250,286,152
+88530,Akron,After_Made_FT,1.099,332,365,221
+88530,Akron,After_DREB_from_2pt_Miss,1.069,437,467,226
+88530,Akron,After_Made_2pt,1.058,643,680,354
+88530,Akron,After_DREB_from_freethrow_Miss,1.043,141,147,78
+88530,Akron,After_DREB_from_3pt_Miss,1.021,283,289,137
+88642,Alabama,After_Dead_Ball_Turnover,1.196,143,171,81
+88642,Alabama,After_DREB_from_freethrow_Miss,1.186,204,242,132
+88642,Alabama,After_Made_3pt,1.147,265,304,160
+88642,Alabama,After_Live_Ball_Turnover,1.145,228,261,136
+88642,Alabama,After_DREB_from_2pt_Miss,1.138,522,594,301
+88642,Alabama,After_DREB_from_3pt_Miss,1.136,382,434,239
+88642,Alabama,After_Made_2pt,1.108,809,896,478
+88642,Alabama,After_Made_FT,1.002,442,443,286
+88645,Alabama A&M,After_DREB_from_freethrow_Miss,1.075,106,114,58
+88645,Alabama A&M,After_Live_Ball_Turnover,1.009,232,234,127
+88645,Alabama A&M,After_DREB_from_3pt_Miss,0.973,224,218,115
+88645,Alabama A&M,After_Made_FT,0.917,409,375,234
+88645,Alabama A&M,After_Made_2pt,0.855,530,453,249
+88645,Alabama A&M,After_Dead_Ball_Turnover,0.85,180,153,82
+88645,Alabama A&M,After_DREB_from_2pt_Miss,0.847,300,254,141
+88645,Alabama A&M,After_Made_3pt,0.792,240,190,103
+88667,Alabama St.,After_Dead_Ball_Turnover,1.263,156,197,97
+88667,Alabama St.,After_Live_Ball_Turnover,1.162,271,315,166
+88667,Alabama St.,After_Made_3pt,0.981,268,263,134
+88667,Alabama St.,After_DREB_from_freethrow_Miss,0.974,153,149,76
+88667,Alabama St.,After_DREB_from_2pt_Miss,0.958,403,386,193
+88667,Alabama St.,After_Made_FT,0.946,368,348,203
+88667,Alabama St.,After_Made_2pt,0.939,602,565,304
+88667,Alabama St.,After_DREB_from_3pt_Miss,0.932,296,276,146
+88763,Alcorn St.,After_Live_Ball_Turnover,1.184,201,238,134
+88763,Alcorn St.,After_DREB_from_2pt_Miss,1.009,316,319,166
+88763,Alcorn St.,After_DREB_from_3pt_Miss,0.973,221,215,117
+88763,Alcorn St.,After_Dead_Ball_Turnover,0.959,146,140,77
+88763,Alcorn St.,After_DREB_from_freethrow_Miss,0.95,121,115,65
+88763,Alcorn St.,After_Made_3pt,0.934,258,241,134
+88763,Alcorn St.,After_Made_FT,0.93,273,254,160
+88763,Alcorn St.,After_Made_2pt,0.869,510,443,238
+89091,American,After_Live_Ball_Turnover,1.335,206,275,139
+89091,American,After_DREB_from_2pt_Miss,1.033,359,371,187
+89091,American,After_DREB_from_3pt_Miss,1.019,259,264,126
+89091,American,After_Made_3pt,0.981,213,209,111
+89091,American,After_Dead_Ball_Turnover,0.98,149,146,73
+89091,American,After_Made_2pt,0.937,603,565,294
+89091,American,After_Made_FT,0.928,305,283,177
+89091,American,After_DREB_from_freethrow_Miss,0.904,115,104,56
+89266,Appalachian St.,After_Live_Ball_Turnover,1.094,159,174,101
+89266,Appalachian St.,After_Dead_Ball_Turnover,1.069,102,109,56
+89266,Appalachian St.,After_Made_3pt,1.01,206,208,113
+89266,Appalachian St.,After_DREB_from_2pt_Miss,1.007,402,405,213
+89266,Appalachian St.,After_DREB_from_3pt_Miss,1,258,258,132
+89266,Appalachian St.,After_Made_2pt,0.959,485,465,240
+89266,Appalachian St.,After_Made_FT,0.931,204,190,118
+89266,Appalachian St.,After_DREB_from_freethrow_Miss,0.887,97,86,45
+89278,,After_Live_Ball_Turnover,1.5,8,12,5
+89278,,After_Made_2pt,1.238,21,26,12
+89278,,After_DREB_from_3pt_Miss,1,4,4,2
+89278,,After_DREB_from_2pt_Miss,0.692,13,9,4
+89278,,After_Made_3pt,0.692,13,9,4
+89278,,After_Dead_Ball_Turnover,0.571,7,4,2
+89278,,After_Made_FT,0.5,10,5,3
+89278,,After_DREB_from_freethrow_Miss,0,1,0,0
+89387,Arizona St.,After_Live_Ball_Turnover,1.195,174,208,111
+89387,Arizona St.,After_DREB_from_freethrow_Miss,1.092,141,154,84
+89387,Arizona St.,After_Dead_Ball_Turnover,1.054,185,195,99
+89387,Arizona St.,After_Made_2pt,1.034,625,646,348
+89387,Arizona St.,After_DREB_from_3pt_Miss,1.024,295,302,153
+89387,Arizona St.,After_Made_3pt,1.007,268,270,144
+89387,Arizona St.,After_Made_FT,0.951,325,309,202
+89387,Arizona St.,After_DREB_from_2pt_Miss,0.884,398,352,183
+89406,Arkansas,After_Live_Ball_Turnover,1.221,271,331,180
+89406,Arkansas,After_DREB_from_2pt_Miss,1.071,449,481,250
+89406,Arkansas,After_DREB_from_freethrow_Miss,1.069,159,170,100
+89406,Arkansas,After_Dead_Ball_Turnover,1.054,149,157,82
+89406,Arkansas,After_Made_2pt,1.032,647,668,369
+89406,Arkansas,After_Made_FT,1.025,325,333,217
+89406,Arkansas,After_DREB_from_3pt_Miss,1.021,332,339,184
+89406,Arkansas,After_Made_3pt,1.004,269,270,143
+89428,Arkansas St.,After_Live_Ball_Turnover,1.289,242,312,166
+89428,Arkansas St.,After_DREB_from_freethrow_Miss,1.129,163,184,97
+89428,Arkansas St.,After_DREB_from_2pt_Miss,1.12,451,505,254
+89428,Arkansas St.,After_Made_3pt,1.079,215,232,118
+89428,Arkansas St.,After_Made_2pt,1.039,615,639,341
+89428,Arkansas St.,After_DREB_from_3pt_Miss,1.032,308,318,173
+89428,Arkansas St.,After_Made_FT,1.014,352,357,226
+89428,Arkansas St.,After_Dead_Ball_Turnover,0.916,143,131,71
+89448,Arkansas Pine Bluff,After_Live_Ball_Turnover,1.079,202,218,118
+89448,Arkansas Pine Bluff,After_Dead_Ball_Turnover,1.055,145,153,77
+89448,Arkansas Pine Bluff,After_DREB_from_freethrow_Miss,0.984,126,124,64
+89448,Arkansas Pine Bluff,After_DREB_from_3pt_Miss,0.922,244,225,113
+89448,Arkansas Pine Bluff,After_DREB_from_2pt_Miss,0.905,294,266,140
+89448,Arkansas Pine Bluff,After_Made_3pt,0.89,283,252,124
+89448,Arkansas Pine Bluff,After_Made_2pt,0.858,569,488,270
+89448,Arkansas Pine Bluff,After_Made_FT,0.852,344,293,168
+89481,Army,After_Live_Ball_Turnover,1.153,196,226,118
+89481,Army,After_DREB_from_3pt_Miss,1.123,269,302,148
+89481,Army,After_DREB_from_2pt_Miss,1.02,353,360,183
+89481,Army,After_Made_2pt,0.987,595,587,317
+89481,Army,After_DREB_from_freethrow_Miss,0.986,141,139,77
+89481,Army,After_Made_3pt,0.931,274,255,125
+89481,Army,After_Dead_Ball_Turnover,0.892,130,116,59
+89481,Army,After_Made_FT,0.856,264,226,124
+89705,Auburn,After_DREB_from_freethrow_Miss,1.278,158,202,112
+89705,Auburn,After_Dead_Ball_Turnover,1.277,166,212,105
+89705,Auburn,After_Made_3pt,1.203,231,278,141
+89705,Auburn,After_Live_Ball_Turnover,1.192,261,311,165
+89705,Auburn,After_DREB_from_2pt_Miss,1.18,490,578,294
+89705,Auburn,After_Made_FT,1.136,428,486,283
+89705,Auburn,After_DREB_from_3pt_Miss,1.086,326,354,190
+89705,Auburn,After_Made_2pt,1.051,663,697,390
+89775,Austin Peay,After_Live_Ball_Turnover,1.093,205,224,115
+89775,Austin Peay,After_Dead_Ball_Turnover,1.053,131,138,71
+89775,Austin Peay,After_DREB_from_freethrow_Miss,1.017,119,121,68
+89775,Austin Peay,After_DREB_from_2pt_Miss,1,355,355,181
+89775,Austin Peay,After_DREB_from_3pt_Miss,0.987,231,228,111
+89775,Austin Peay,After_Made_3pt,0.971,239,232,115
+89775,Austin Peay,After_Made_2pt,0.966,586,566,306
+89775,Austin Peay,After_Made_FT,0.914,325,297,179
+90876,BYU,After_Dead_Ball_Turnover,1.271,144,183,97
+90876,BYU,After_Live_Ball_Turnover,1.261,245,309,154
+90876,BYU,After_DREB_from_2pt_Miss,1.156,437,505,248
+90876,BYU,After_Made_3pt,1.084,346,375,173
+90876,BYU,After_DREB_from_freethrow_Miss,1.074,162,174,96
+90876,BYU,After_Made_2pt,1.073,547,587,323
+90876,BYU,After_Made_FT,1.07,315,337,199
+90876,BYU,After_DREB_from_3pt_Miss,1.056,324,342,161
+90969,Ball St.,After_Live_Ball_Turnover,1.21,124,150,81
+90969,Ball St.,After_DREB_from_3pt_Miss,1.108,241,267,138
+90969,Ball St.,After_Made_FT,1.061,247,262,171
+90969,Ball St.,After_DREB_from_freethrow_Miss,1.047,107,112,63
+90969,Ball St.,After_DREB_from_2pt_Miss,1.021,333,340,189
+90969,Ball St.,After_Made_3pt,1.005,206,207,112
+90969,Ball St.,After_Made_2pt,0.977,530,518,301
+90969,Ball St.,After_Dead_Ball_Turnover,0.976,126,123,69
+91303,Baylor,After_Live_Ball_Turnover,1.225,249,305,158
+91303,Baylor,After_Dead_Ball_Turnover,1.167,156,182,84
+91303,Baylor,After_DREB_from_3pt_Miss,1.143,272,311,160
+91303,Baylor,After_Made_FT,1.099,303,333,198
+91303,Baylor,After_DREB_from_2pt_Miss,1.096,366,401,213
+91303,Baylor,After_Made_2pt,1.061,556,590,325
+91303,Baylor,After_DREB_from_freethrow_Miss,1.05,121,127,68
+91303,Baylor,After_Made_3pt,1.029,278,286,155
+91449,Bellarmine,After_Live_Ball_Turnover,1.22,182,222,116
+91449,Bellarmine,After_DREB_from_3pt_Miss,1.133,210,238,115
+91449,Bellarmine,After_DREB_from_freethrow_Miss,1.055,91,96,52
+91449,Bellarmine,After_DREB_from_2pt_Miss,1.027,329,338,163
+91449,Bellarmine,After_Made_3pt,0.954,305,291,144
+91449,Bellarmine,After_Dead_Ball_Turnover,0.942,103,97,51
+91449,Bellarmine,After_Made_2pt,0.926,502,465,247
+91449,Bellarmine,After_Made_FT,0.919,321,295,173
+91462,Belmont,After_DREB_from_freethrow_Miss,1.174,138,162,77
+91462,Belmont,After_Dead_Ball_Turnover,1.128,156,176,84
+91462,Belmont,After_Made_FT,1.104,249,275,159
+91462,Belmont,After_DREB_from_2pt_Miss,1.097,362,397,197
+91462,Belmont,After_Made_3pt,1.097,289,317,152
+91462,Belmont,After_Live_Ball_Turnover,1.088,217,236,120
+91462,Belmont,After_DREB_from_3pt_Miss,1.062,275,292,142
+91462,Belmont,After_Made_2pt,1.047,580,607,314
+91647,Bethune Cookman,After_Live_Ball_Turnover,1.127,220,248,139
+91647,Bethune Cookman,After_DREB_from_freethrow_Miss,1.087,138,150,88
+91647,Bethune Cookman,After_DREB_from_3pt_Miss,1.053,284,299,156
+91647,Bethune Cookman,After_Made_2pt,0.947,619,586,317
+91647,Bethune Cookman,After_Made_3pt,0.934,227,212,118
+91647,Bethune Cookman,After_Dead_Ball_Turnover,0.91,145,132,73
+91647,Bethune Cookman,After_DREB_from_2pt_Miss,0.874,419,366,197
+91647,Bethune Cookman,After_Made_FT,0.798,327,261,170
+91768,Binghamton,After_Live_Ball_Turnover,1.246,126,157,88
+91768,Binghamton,After_DREB_from_2pt_Miss,1.059,389,412,204
+91768,Binghamton,After_Made_FT,0.982,275,270,167
+91768,Binghamton,After_Dead_Ball_Turnover,0.965,113,109,55
+91768,Binghamton,After_DREB_from_freethrow_Miss,0.952,126,120,68
+91768,Binghamton,After_DREB_from_3pt_Miss,0.948,252,239,132
+91768,Binghamton,After_Made_3pt,0.914,221,202,98
+91768,Binghamton,After_Made_2pt,0.886,528,468,262
+91969,Boise St.,After_Live_Ball_Turnover,1.205,200,241,142
+91969,Boise St.,After_Made_FT,1.196,291,348,230
+91969,Boise St.,After_DREB_from_2pt_Miss,1.105,427,472,245
+91969,Boise St.,After_Dead_Ball_Turnover,1.082,171,185,89
+91969,Boise St.,After_Made_2pt,1.081,608,657,377
+91969,Boise St.,After_DREB_from_freethrow_Miss,1.076,157,169,92
+91969,Boise St.,After_Made_3pt,1.066,257,274,148
+91969,Boise St.,After_DREB_from_3pt_Miss,1.045,330,345,182
+92042,Boston College,After_Live_Ball_Turnover,1.117,162,181,94
+92042,Boston College,After_Made_3pt,1.053,228,240,120
+92042,Boston College,After_DREB_from_3pt_Miss,1.016,255,259,146
+92042,Boston College,After_DREB_from_2pt_Miss,1.006,357,359,190
+92042,Boston College,After_Made_2pt,0.934,593,554,301
+92042,Boston College,After_DREB_from_freethrow_Miss,0.904,135,122,68
+92042,Boston College,After_Made_FT,0.903,349,315,189
+92042,Boston College,After_Dead_Ball_Turnover,0.899,158,142,80
+92045,Boston University,After_Made_2pt,1.015,465,472,239
+92045,Boston University,After_Made_3pt,0.991,221,219,112
+92045,Boston University,After_DREB_from_freethrow_Miss,0.981,107,105,55
+92045,Boston University,After_Live_Ball_Turnover,0.97,165,160,82
+92045,Boston University,After_DREB_from_2pt_Miss,0.962,342,329,178
+92045,Boston University,After_DREB_from_3pt_Miss,0.918,245,225,116
+92045,Boston University,After_Made_FT,0.916,262,240,142
+92045,Boston University,After_Dead_Ball_Turnover,0.838,130,109,56
+92081,Bowling Green,After_Made_FT,1.107,300,332,204
+92081,Bowling Green,After_DREB_from_3pt_Miss,1.095,232,254,128
+92081,Bowling Green,After_Made_2pt,0.982,554,544,303
+92081,Bowling Green,After_DREB_from_2pt_Miss,0.973,374,364,188
+92081,Bowling Green,After_Live_Ball_Turnover,0.971,209,203,120
+92081,Bowling Green,After_Dead_Ball_Turnover,0.873,142,124,61
+92081,Bowling Green,After_DREB_from_freethrow_Miss,0.847,131,111,61
+92081,Bowling Green,After_Made_3pt,0.842,247,208,113
+92098,Bradley,After_Live_Ball_Turnover,1.269,219,278,136
+92098,Bradley,After_DREB_from_3pt_Miss,1.113,328,365,185
+92098,Bradley,After_DREB_from_2pt_Miss,1.105,458,506,264
+92098,Bradley,After_Made_3pt,1.094,286,313,163
+92098,Bradley,After_DREB_from_freethrow_Miss,1.038,156,162,90
+92098,Bradley,After_Dead_Ball_Turnover,1.022,138,141,67
+92098,Bradley,After_Made_2pt,1.011,555,561,293
+92098,Bradley,After_Made_FT,0.968,380,368,224
+92283,Brown,After_DREB_from_2pt_Miss,1.131,320,362,171
+92283,Brown,After_DREB_from_freethrow_Miss,1.09,100,109,61
+92283,Brown,After_DREB_from_3pt_Miss,1.073,219,235,118
+92283,Brown,After_Live_Ball_Turnover,1,144,144,72
+92283,Brown,After_Made_2pt,0.98,460,451,235
+92283,Brown,After_Made_FT,0.976,209,204,130
+92283,Brown,After_Dead_Ball_Turnover,0.933,104,97,47
+92283,Brown,After_Made_3pt,0.838,185,155,74
+92322,Bryant,After_Live_Ball_Turnover,1.235,217,268,143
+92322,Bryant,After_DREB_from_2pt_Miss,1.135,451,512,272
+92322,Bryant,After_Made_2pt,1.078,638,688,372
+92322,Bryant,After_Made_3pt,1.049,247,259,136
+92322,Bryant,After_Dead_Ball_Turnover,1.031,162,167,88
+92322,Bryant,After_DREB_from_3pt_Miss,0.986,295,291,151
+92322,Bryant,After_DREB_from_freethrow_Miss,0.968,158,153,86
+92322,Bryant,After_Made_FT,0.87,322,280,169
+92368,Bucknell,After_DREB_from_freethrow_Miss,1.281,128,164,87
+92368,Bucknell,After_Dead_Ball_Turnover,1.228,149,183,96
+92368,Bucknell,After_DREB_from_2pt_Miss,1.043,393,410,209
+92368,Bucknell,After_Made_2pt,1.009,546,551,299
+92368,Bucknell,After_Made_3pt,0.969,262,254,128
+92368,Bucknell,After_DREB_from_3pt_Miss,0.953,298,284,142
+92368,Bucknell,After_Made_FT,0.944,324,306,194
+92368,Bucknell,After_Live_Ball_Turnover,0.929,210,195,106
+92443,Buffalo,After_Made_3pt,1.081,236,255,126
+92443,Buffalo,After_Live_Ball_Turnover,1.065,184,196,108
+92443,Buffalo,After_DREB_from_2pt_Miss,0.956,339,324,177
+92443,Buffalo,After_Made_2pt,0.909,625,568,314
+92443,Buffalo,After_DREB_from_freethrow_Miss,0.899,119,107,55
+92443,Buffalo,After_DREB_from_3pt_Miss,0.867,255,221,111
+92443,Buffalo,After_Dead_Ball_Turnover,0.794,141,112,60
+92443,Buffalo,After_Made_FT,0.792,303,240,141
+92521,Butler,After_Live_Ball_Turnover,1.186,140,166,86
+92521,Butler,After_DREB_from_freethrow_Miss,1.095,158,173,94
+92521,Butler,After_Made_2pt,1.095,729,798,441
+92521,Butler,After_DREB_from_3pt_Miss,1.057,314,332,169
+92521,Butler,After_Made_3pt,1.049,266,279,142
+92521,Butler,After_Made_FT,1.043,257,268,177
+92521,Butler,After_DREB_from_2pt_Miss,1.04,452,470,243
+92521,Butler,After_Dead_Ball_Turnover,1,122,122,66
+93094,Cal Poly,After_Made_3pt,1.128,297,335,158
+93094,Cal Poly,After_DREB_from_freethrow_Miss,1.11,163,181,84
+93094,Cal Poly,After_Live_Ball_Turnover,1.108,268,297,150
+93094,Cal Poly,After_Made_2pt,1.028,706,726,369
+93094,Cal Poly,After_Dead_Ball_Turnover,1.025,198,203,102
+93094,Cal Poly,After_DREB_from_2pt_Miss,1.013,392,397,193
+93094,Cal Poly,After_DREB_from_3pt_Miss,0.97,271,263,127
+93094,Cal Poly,After_Made_FT,0.945,380,359,221
+93120,Cal St. Bakersfield,After_Live_Ball_Turnover,1.206,204,246,133
+93120,Cal St. Bakersfield,After_Made_3pt,1.108,240,266,142
+93120,Cal St. Bakersfield,After_DREB_from_freethrow_Miss,1.035,143,148,87
+93120,Cal St. Bakersfield,After_Dead_Ball_Turnover,0.978,179,175,94
+93120,Cal St. Bakersfield,After_Made_2pt,0.954,520,496,286
+93120,Cal St. Bakersfield,After_DREB_from_3pt_Miss,0.918,208,191,102
+93120,Cal St. Bakersfield,After_Made_FT,0.916,419,384,242
+93120,Cal St. Bakersfield,After_DREB_from_2pt_Miss,0.903,329,297,161
+93123,Cal St. Fullerton,After_Live_Ball_Turnover,1.054,147,155,90
+93123,Cal St. Fullerton,After_Made_FT,0.99,311,308,208
+93123,Cal St. Fullerton,After_DREB_from_3pt_Miss,0.865,259,224,119
+93123,Cal St. Fullerton,After_Made_2pt,0.833,533,444,262
+93123,Cal St. Fullerton,After_Made_3pt,0.829,281,233,126
+93123,Cal St. Fullerton,After_DREB_from_2pt_Miss,0.826,322,266,148
+93123,Cal St. Fullerton,After_Dead_Ball_Turnover,0.815,168,137,78
+93123,Cal St. Fullerton,After_DREB_from_freethrow_Miss,0.775,129,100,60
+93131,Cal St. Northridge,After_Live_Ball_Turnover,1.207,232,280,156
+93131,Cal St. Northridge,After_Dead_Ball_Turnover,1.138,203,231,124
+93131,Cal St. Northridge,After_Made_3pt,1.058,310,328,163
+93131,Cal St. Northridge,After_DREB_from_3pt_Miss,1.049,287,301,162
+93131,Cal St. Northridge,After_DREB_from_2pt_Miss,1.023,387,396,219
+93131,Cal St. Northridge,After_Made_2pt,1.003,392,393,220
+93131,Cal St. Northridge,After_DREB_from_freethrow_Miss,0.955,154,147,83
+93131,Cal St. Northridge,After_Made_FT,0.876,434,380,246
+93168,California,After_DREB_from_freethrow_Miss,1.364,154,210,121
+93168,California,After_Live_Ball_Turnover,1.216,208,253,144
+93168,California,After_Dead_Ball_Turnover,1.181,160,189,105
+93168,California,After_Made_FT,0.977,351,343,226
+93168,California,After_DREB_from_3pt_Miss,0.976,247,241,127
+93168,California,After_Made_3pt,0.971,240,233,121
+93168,California,After_DREB_from_2pt_Miss,0.952,394,375,204
+93168,California,After_Made_2pt,0.93,671,624,359
+93176,Cal Baptist,After_Live_Ball_Turnover,1.1,200,220,131
+93176,Cal Baptist,After_DREB_from_3pt_Miss,1.068,251,268,134
+93176,Cal Baptist,After_Made_3pt,1.027,182,187,98
+93176,Cal Baptist,After_DREB_from_2pt_Miss,1.019,368,375,193
+93176,Cal Baptist,After_Dead_Ball_Turnover,0.994,159,158,79
+93176,Cal Baptist,After_Made_2pt,0.982,610,599,326
+93176,Cal Baptist,After_Made_FT,0.904,303,274,172
+93176,Cal Baptist,After_DREB_from_freethrow_Miss,0.75,124,93,54
+93248,Campbell,After_Dead_Ball_Turnover,1.248,149,186,98
+93248,Campbell,After_Live_Ball_Turnover,1.149,195,224,124
+93248,Campbell,After_DREB_from_3pt_Miss,1.044,252,263,135
+93248,Campbell,After_DREB_from_freethrow_Miss,1.044,90,94,48
+93248,Campbell,After_DREB_from_2pt_Miss,0.986,349,344,171
+93248,Campbell,After_Made_2pt,0.95,583,554,301
+93248,Campbell,After_Made_3pt,0.921,189,174,94
+93248,Campbell,After_Made_FT,0.891,239,213,135
+93307,Canisius,After_Live_Ball_Turnover,1.115,191,213,108
+93307,Canisius,After_DREB_from_freethrow_Miss,1.046,87,91,45
+93307,Canisius,After_Made_3pt,0.989,262,259,126
+93307,Canisius,After_DREB_from_2pt_Miss,0.984,314,309,151
+93307,Canisius,After_DREB_from_3pt_Miss,0.955,221,211,107
+93307,Canisius,After_Made_2pt,0.915,614,562,287
+93307,Canisius,After_Dead_Ball_Turnover,0.906,128,116,60
+93307,Canisius,After_Made_FT,0.836,293,245,140
+93671,Central Arkansas,After_Made_FT,1.059,222,235,141
+93671,Central Arkansas,After_DREB_from_freethrow_Miss,1.036,112,116,64
+93671,Central Arkansas,After_Made_2pt,0.998,502,501,258
+93671,Central Arkansas,After_Made_3pt,0.979,382,374,200
+93671,Central Arkansas,After_Live_Ball_Turnover,0.973,222,216,116
+93671,Central Arkansas,After_DREB_from_2pt_Miss,0.931,349,325,160
+93671,Central Arkansas,After_DREB_from_3pt_Miss,0.892,278,248,120
+93671,Central Arkansas,After_Dead_Ball_Turnover,0.856,111,95,57
+93704,Central Connecticut,After_Live_Ball_Turnover,1.179,223,263,137
+93704,Central Connecticut,After_DREB_from_freethrow_Miss,1.061,132,140,71
+93704,Central Connecticut,After_Made_3pt,1.058,225,238,120
+93704,Central Connecticut,After_DREB_from_2pt_Miss,1.053,396,417,213
+93704,Central Connecticut,After_Dead_Ball_Turnover,1.009,117,118,62
+93704,Central Connecticut,After_Made_2pt,1,496,496,275
+93704,Central Connecticut,After_Made_FT,0.994,159,158,108
+93704,Central Connecticut,After_DREB_from_3pt_Miss,0.891,276,246,121
+93737,Central Michigan,After_DREB_from_freethrow_Miss,1.271,107,136,77
+93737,Central Michigan,After_Live_Ball_Turnover,1.107,197,218,121
+93737,Central Michigan,After_Dead_Ball_Turnover,1.051,136,143,74
+93737,Central Michigan,After_DREB_from_2pt_Miss,1.038,338,351,189
+93737,Central Michigan,After_Made_FT,1.033,243,251,166
+93737,Central Michigan,After_DREB_from_3pt_Miss,1.016,245,249,126
+93737,Central Michigan,After_Made_3pt,0.969,257,249,133
+93737,Central Michigan,After_Made_2pt,0.927,478,443,257
+93878,Charleston Southern,After_DREB_from_freethrow_Miss,1.123,130,146,82
+93878,Charleston Southern,After_Made_FT,1.091,285,311,197
+93878,Charleston Southern,After_Dead_Ball_Turnover,1.083,132,143,80
+93878,Charleston Southern,After_Made_3pt,0.983,172,169,89
+93878,Charleston Southern,After_DREB_from_2pt_Miss,0.97,365,354,192
+93878,Charleston Southern,After_Live_Ball_Turnover,0.92,138,127,73
+93878,Charleston Southern,After_DREB_from_3pt_Miss,0.911,246,224,121
+93878,Charleston Southern,After_Made_2pt,0.872,713,622,349
+93884,Charlotte,After_Made_3pt,1.107,206,228,117
+93884,Charlotte,After_DREB_from_3pt_Miss,1.041,219,228,117
+93884,Charlotte,After_Made_2pt,1.041,662,689,400
+93884,Charlotte,After_Dead_Ball_Turnover,1,133,133,70
+93884,Charlotte,After_Made_FT,0.994,339,337,238
+93884,Charlotte,After_DREB_from_freethrow_Miss,0.984,123,121,73
+93884,Charlotte,After_Live_Ball_Turnover,0.951,164,156,85
+93884,Charlotte,After_DREB_from_2pt_Miss,0.914,372,340,186
+93916,Chattanooga,After_Live_Ball_Turnover,1.236,242,299,158
+93916,Chattanooga,After_DREB_from_freethrow_Miss,1.233,129,159,80
+93916,Chattanooga,After_DREB_from_2pt_Miss,1.214,412,500,245
+93916,Chattanooga,After_Dead_Ball_Turnover,1.132,136,154,77
+93916,Chattanooga,After_Made_3pt,1.111,287,319,168
+93916,Chattanooga,After_DREB_from_3pt_Miss,1.092,305,333,174
+93916,Chattanooga,After_Made_FT,1.06,336,356,216
+93916,Chattanooga,After_Made_2pt,1.024,615,630,336
+93995,Chicago St.,After_Live_Ball_Turnover,1.139,223,254,128
+93995,Chicago St.,After_DREB_from_2pt_Miss,0.935,307,287,145
+93995,Chicago St.,After_DREB_from_freethrow_Miss,0.851,114,97,56
+93995,Chicago St.,After_DREB_from_3pt_Miss,0.828,262,217,110
+93995,Chicago St.,After_Made_2pt,0.793,608,482,251
+93995,Chicago St.,After_Dead_Ball_Turnover,0.784,148,116,65
+93995,Chicago St.,After_Made_FT,0.771,340,262,158
+93995,Chicago St.,After_Made_3pt,0.754,252,190,95
+94142,Cincinnati,After_Live_Ball_Turnover,1.215,265,322,166
+94142,Cincinnati,After_DREB_from_3pt_Miss,1.112,286,318,158
+94142,Cincinnati,After_DREB_from_2pt_Miss,1.032,410,423,209
+94142,Cincinnati,After_Made_FT,1.027,256,263,155
+94142,Cincinnati,After_Dead_Ball_Turnover,1.023,173,177,92
+94142,Cincinnati,After_Made_2pt,0.983,630,619,315
+94142,Cincinnati,After_Made_3pt,0.978,228,223,110
+94142,Cincinnati,After_DREB_from_freethrow_Miss,0.961,127,122,61
+94290,Clemson,After_Made_3pt,1.22,232,283,144
+94290,Clemson,After_Live_Ball_Turnover,1.214,252,306,161
+94290,Clemson,After_DREB_from_freethrow_Miss,1.109,138,153,82
+94290,Clemson,After_DREB_from_2pt_Miss,1.096,426,467,234
+94290,Clemson,After_Made_2pt,1.09,587,640,347
+94290,Clemson,After_DREB_from_3pt_Miss,1.078,255,275,137
+94290,Clemson,After_Dead_Ball_Turnover,1.067,165,176,85
+94290,Clemson,After_Made_FT,1.064,249,265,168
+94303,Cleveland St.,After_DREB_from_freethrow_Miss,1.169,136,159,85
+94303,Cleveland St.,After_Live_Ball_Turnover,1.121,264,296,166
+94303,Cleveland St.,After_DREB_from_2pt_Miss,1.106,331,366,190
+94303,Cleveland St.,After_Made_3pt,1.05,241,253,129
+94303,Cleveland St.,After_DREB_from_3pt_Miss,0.983,233,229,117
+94303,Cleveland St.,After_Made_2pt,0.979,525,514,296
+94303,Cleveland St.,After_Dead_Ball_Turnover,0.969,192,186,99
+94303,Cleveland St.,After_Made_FT,0.944,319,301,184
+94463,Coastal Carolina,After_Live_Ball_Turnover,1.13,92,104,56
+94463,Coastal Carolina,After_DREB_from_freethrow_Miss,1.04,125,130,66
+94463,Coastal Carolina,After_DREB_from_3pt_Miss,1.019,267,272,134
+94463,Coastal Carolina,After_DREB_from_2pt_Miss,1.005,371,373,198
+94463,Coastal Carolina,After_Made_2pt,0.975,516,503,274
+94463,Coastal Carolina,After_Dead_Ball_Turnover,0.915,106,97,51
+94463,Coastal Carolina,After_Made_3pt,0.89,200,178,96
+94463,Coastal Carolina,After_Made_FT,0.787,329,259,165
+94499,College of Charleston,After_Live_Ball_Turnover,1.17,206,241,128
+94499,College of Charleston,After_Made_FT,1.122,263,295,187
+94499,College of Charleston,After_Dead_Ball_Turnover,1.11,146,162,83
+94499,College of Charleston,After_DREB_from_3pt_Miss,1.043,281,293,151
+94499,College of Charleston,After_Made_2pt,1.016,616,626,334
+94499,College of Charleston,After_Made_3pt,1.012,253,256,140
+94499,College of Charleston,After_DREB_from_2pt_Miss,1.007,406,409,217
+94499,College of Charleston,After_DREB_from_freethrow_Miss,0.969,161,156,78
+94523,Colgate,After_Live_Ball_Turnover,1.166,205,239,119
+94523,Colgate,After_DREB_from_freethrow_Miss,1.13,115,130,62
+94523,Colgate,After_Made_3pt,1.068,279,298,144
+94523,Colgate,After_Dead_Ball_Turnover,1.063,127,135,63
+94523,Colgate,After_Made_2pt,1.002,577,578,294
+94523,Colgate,After_DREB_from_3pt_Miss,1,261,261,129
+94523,Colgate,After_DREB_from_2pt_Miss,0.993,404,401,199
+94523,Colgate,After_Made_FT,0.927,247,229,139
+94609,Colorado,After_DREB_from_freethrow_Miss,1.087,150,163,100
+94609,Colorado,After_DREB_from_3pt_Miss,1.069,304,325,168
+94609,Colorado,After_Live_Ball_Turnover,1.045,244,255,142
+94609,Colorado,After_Made_3pt,0.956,273,261,138
+94609,Colorado,After_DREB_from_2pt_Miss,0.952,439,418,220
+94609,Colorado,After_Made_FT,0.927,357,331,206
+94609,Colorado,After_Made_2pt,0.92,603,555,314
+94609,Colorado,After_Dead_Ball_Turnover,0.842,133,112,66
+94647,Colorado St.,After_Live_Ball_Turnover,1.286,185,238,124
+94647,Colorado St.,After_DREB_from_freethrow_Miss,1.194,170,203,106
+94647,Colorado St.,After_DREB_from_3pt_Miss,1.11,337,374,183
+94647,Colorado St.,After_DREB_from_2pt_Miss,1.105,448,495,259
+94647,Colorado St.,After_Dead_Ball_Turnover,1.092,196,214,110
+94647,Colorado St.,After_Made_3pt,1.067,255,272,134
+94647,Colorado St.,After_Made_FT,1.046,302,316,197
+94647,Colorado St.,After_Made_2pt,0.953,600,572,320
+94658,Columbia,After_Live_Ball_Turnover,1.273,183,233,125
+94658,Columbia,After_DREB_from_2pt_Miss,1.053,301,317,166
+94658,Columbia,After_Dead_Ball_Turnover,1.021,97,99,47
+94658,Columbia,After_Made_3pt,1.02,251,256,133
+94658,Columbia,After_Made_FT,1.01,202,204,131
+94658,Columbia,After_Made_2pt,1.004,488,490,255
+94658,Columbia,After_DREB_from_freethrow_Miss,1,88,88,45
+94658,Columbia,After_DREB_from_3pt_Miss,0.996,225,224,117
+94880,Coppin St.,After_Live_Ball_Turnover,1.15,227,261,144
+94880,Coppin St.,After_DREB_from_freethrow_Miss,1.031,98,101,57
+94880,Coppin St.,After_DREB_from_3pt_Miss,0.875,192,168,92
+94880,Coppin St.,After_Dead_Ball_Turnover,0.863,168,145,72
+94880,Coppin St.,After_Made_FT,0.824,301,248,165
+94880,Coppin St.,After_Made_2pt,0.817,557,455,253
+94880,Coppin St.,After_Made_3pt,0.741,228,169,98
+94880,Coppin St.,After_DREB_from_2pt_Miss,0.74,311,230,129
+94907,Cornell,After_Live_Ball_Turnover,1.304,158,206,95
+94907,Cornell,After_Made_3pt,1.153,222,256,124
+94907,Cornell,After_DREB_from_2pt_Miss,1.136,337,383,177
+94907,Cornell,After_DREB_from_3pt_Miss,1.135,215,244,128
+94907,Cornell,After_DREB_from_freethrow_Miss,1.116,121,135,74
+94907,Cornell,After_Made_2pt,1.11,510,566,292
+94907,Cornell,After_Dead_Ball_Turnover,1,123,123,62
+94907,Cornell,After_Made_FT,0.953,257,245,158
+95015,Creighton,After_Made_3pt,1.151,272,313,157
+95015,Creighton,After_Made_FT,1.148,203,233,136
+95015,Creighton,After_Dead_Ball_Turnover,1.139,137,156,82
+95015,Creighton,After_Live_Ball_Turnover,1.123,130,146,75
+95015,Creighton,After_DREB_from_2pt_Miss,1.084,512,555,278
+95015,Creighton,After_Made_2pt,1.078,707,762,394
+95015,Creighton,After_DREB_from_freethrow_Miss,1.006,170,171,94
+95015,Creighton,After_DREB_from_3pt_Miss,0.958,361,346,166
+95682,Dartmouth,After_Live_Ball_Turnover,1.233,129,159,87
+95682,Dartmouth,After_DREB_from_3pt_Miss,1.037,267,277,140
+95682,Dartmouth,After_DREB_from_2pt_Miss,1.028,355,365,180
+95682,Dartmouth,After_Made_FT,1.005,202,203,128
+95682,Dartmouth,After_Made_2pt,0.979,535,524,273
+95682,Dartmouth,After_DREB_from_freethrow_Miss,0.967,121,117,63
+95682,Dartmouth,After_Made_3pt,0.942,190,179,93
+95682,Dartmouth,After_Dead_Ball_Turnover,0.851,114,97,51
+95724,Davidson,After_Live_Ball_Turnover,1.207,174,210,103
+95724,Davidson,After_DREB_from_3pt_Miss,1.176,272,320,161
+95724,Davidson,After_DREB_from_2pt_Miss,1.107,413,457,231
+95724,Davidson,After_Dead_Ball_Turnover,1.066,137,146,79
+95724,Davidson,After_Made_2pt,1.003,574,576,315
+95724,Davidson,After_Made_3pt,0.938,259,243,124
+95724,Davidson,After_DREB_from_freethrow_Miss,0.936,110,103,53
+95724,Davidson,After_Made_FT,0.879,257,226,143
+95746,Dayton,After_Live_Ball_Turnover,1.165,224,261,145
+95746,Dayton,After_DREB_from_3pt_Miss,1.123,252,283,147
+95746,Dayton,After_Made_2pt,1.116,553,617,341
+95746,Dayton,After_DREB_from_2pt_Miss,1.101,396,436,226
+95746,Dayton,After_Made_3pt,1.083,253,274,140
+95746,Dayton,After_Dead_Ball_Turnover,0.984,128,126,65
+95746,Dayton,After_Made_FT,0.947,301,285,188
+95746,Dayton,After_DREB_from_freethrow_Miss,0.917,120,110,61
+95792,DePaul,After_DREB_from_freethrow_Miss,1.34,144,193,94
+95792,DePaul,After_DREB_from_2pt_Miss,1.075,415,446,218
+95792,DePaul,After_Live_Ball_Turnover,1.054,204,215,111
+95792,DePaul,After_DREB_from_3pt_Miss,1.04,274,285,141
+95792,DePaul,After_Dead_Ball_Turnover,1.034,145,150,72
+95792,DePaul,After_Made_FT,0.985,264,260,157
+95792,DePaul,After_Made_2pt,0.931,665,619,327
+95792,DePaul,After_Made_3pt,0.894,245,219,108
+95847,Delaware,After_DREB_from_3pt_Miss,1.179,268,316,156
+95847,Delaware,After_Live_Ball_Turnover,1.158,209,242,132
+95847,Delaware,After_DREB_from_freethrow_Miss,1.111,126,140,72
+95847,Delaware,After_Dead_Ball_Turnover,1.073,137,147,73
+95847,Delaware,After_DREB_from_2pt_Miss,1.039,383,398,200
+95847,Delaware,After_Made_3pt,1,244,244,122
+95847,Delaware,After_Made_2pt,0.984,685,674,369
+95847,Delaware,After_Made_FT,0.936,342,320,195
+95854,Delaware St.,After_Live_Ball_Turnover,1.178,213,251,138
+95854,Delaware St.,After_DREB_from_2pt_Miss,1.073,261,280,151
+95854,Delaware St.,After_Made_FT,1.017,301,306,197
+95854,Delaware St.,After_Dead_Ball_Turnover,1.014,148,150,85
+95854,Delaware St.,After_Made_3pt,1.01,205,207,114
+95854,Delaware St.,After_Made_2pt,0.963,493,475,278
+95854,Delaware St.,After_DREB_from_freethrow_Miss,0.947,114,108,69
+95854,Delaware St.,After_DREB_from_3pt_Miss,0.824,210,173,93
+95913,Denver,After_Live_Ball_Turnover,1.205,185,223,112
+95913,Denver,After_DREB_from_3pt_Miss,1.09,223,243,129
+95913,Denver,After_Dead_Ball_Turnover,0.962,158,152,80
+95913,Denver,After_Made_3pt,0.96,201,193,97
+95913,Denver,After_DREB_from_2pt_Miss,0.942,310,292,153
+95913,Denver,After_DREB_from_freethrow_Miss,0.939,114,107,55
+95913,Denver,After_Made_2pt,0.902,542,489,274
+95913,Denver,After_Made_FT,0.818,400,327,205
+95956,Detroit,After_Live_Ball_Turnover,1.089,179,195,105
+95956,Detroit,After_DREB_from_2pt_Miss,0.959,387,371,197
+95956,Detroit,After_Made_2pt,0.923,504,465,253
+95956,Detroit,After_DREB_from_freethrow_Miss,0.913,138,126,71
+95956,Detroit,After_Made_3pt,0.898,283,254,139
+95956,Detroit,After_DREB_from_3pt_Miss,0.89,264,235,124
+95956,Detroit,After_Dead_Ball_Turnover,0.846,130,110,59
+95956,Detroit,After_Made_FT,0.789,361,285,181
+96171,Drake,After_Live_Ball_Turnover,1.196,276,330,184
+96171,Drake,After_DREB_from_3pt_Miss,1.107,233,258,140
+96171,Drake,After_Made_3pt,1.106,179,198,106
+96171,Drake,After_Made_FT,1.105,286,316,190
+96171,Drake,After_Dead_Ball_Turnover,1.081,123,133,68
+96171,Drake,After_DREB_from_freethrow_Miss,1.053,95,100,61
+96171,Drake,After_Made_2pt,1.044,501,523,304
+96171,Drake,After_DREB_from_2pt_Miss,1.022,319,326,177
+96218,Drexel,After_DREB_from_freethrow_Miss,1.154,117,135,65
+96218,Drexel,After_Made_2pt,1.118,584,653,344
+96218,Drexel,After_Live_Ball_Turnover,1.096,156,171,92
+96218,Drexel,After_Dead_Ball_Turnover,1.048,125,131,65
+96218,Drexel,After_Made_3pt,1.043,210,219,109
+96218,Drexel,After_DREB_from_3pt_Miss,0.997,298,297,149
+96218,Drexel,After_DREB_from_2pt_Miss,0.967,394,381,191
+96218,Drexel,After_Made_FT,0.846,259,219,124
+96305,Duke,After_Dead_Ball_Turnover,1.424,144,205,113
+96305,Duke,After_Live_Ball_Turnover,1.336,262,350,180
+96305,Duke,After_DREB_from_2pt_Miss,1.249,567,708,349
+96305,Duke,After_Made_3pt,1.227,273,335,177
+96305,Duke,After_Made_2pt,1.201,606,728,402
+96305,Duke,After_Made_FT,1.196,280,335,205
+96305,Duke,After_DREB_from_freethrow_Miss,1.141,170,194,105
+96305,Duke,After_DREB_from_3pt_Miss,1.083,336,364,179
+96333,Duquesne,After_Made_3pt,1.171,211,247,113
+96333,Duquesne,After_Live_Ball_Turnover,1.127,213,240,130
+96333,Duquesne,After_DREB_from_freethrow_Miss,1.091,110,120,61
+96333,Duquesne,After_DREB_from_2pt_Miss,1.022,366,374,186
+96333,Duquesne,After_DREB_from_3pt_Miss,0.972,218,212,105
+96333,Duquesne,After_Made_2pt,0.925,505,467,247
+96333,Duquesne,After_Made_FT,0.91,322,293,176
+96333,Duquesne,After_Dead_Ball_Turnover,0.862,174,150,75
+96573,East Carolina,After_DREB_from_2pt_Miss,1.132,342,387,203
+96573,East Carolina,After_Live_Ball_Turnover,1.107,225,249,143
+96573,East Carolina,After_DREB_from_3pt_Miss,1.085,236,256,132
+96573,East Carolina,After_Made_FT,1.053,282,297,188
+96573,East Carolina,After_Made_2pt,1.047,552,578,334
+96573,East Carolina,After_Dead_Ball_Turnover,0.982,111,109,55
+96573,East Carolina,After_DREB_from_freethrow_Miss,0.929,126,117,68
+96573,East Carolina,After_Made_3pt,0.915,236,216,117
+96630,East Tennessee St.,After_Live_Ball_Turnover,1.14,229,261,138
+96630,East Tennessee St.,After_Made_FT,1.096,272,298,169
+96630,East Tennessee St.,After_DREB_from_freethrow_Miss,1.066,122,130,77
+96630,East Tennessee St.,After_DREB_from_2pt_Miss,1.035,343,355,183
+96630,East Tennessee St.,After_Made_2pt,1.013,478,484,257
+96630,East Tennessee St.,After_DREB_from_3pt_Miss,1,250,250,131
+96630,East Tennessee St.,After_Made_3pt,1,230,230,117
+96630,East Tennessee St.,After_Dead_Ball_Turnover,0.992,129,128,63
+96667,Eastern Illinois,After_Live_Ball_Turnover,1.051,234,246,140
+96667,Eastern Illinois,After_Made_FT,1,291,291,184
+96667,Eastern Illinois,After_DREB_from_2pt_Miss,0.875,313,274,155
+96667,Eastern Illinois,After_Made_2pt,0.869,421,366,199
+96667,Eastern Illinois,After_DREB_from_3pt_Miss,0.868,235,204,110
+96667,Eastern Illinois,After_Dead_Ball_Turnover,0.833,138,115,60
+96667,Eastern Illinois,After_Made_3pt,0.828,233,193,101
+96667,Eastern Illinois,After_DREB_from_freethrow_Miss,0.769,104,80,44
+96672,Eastern Kentucky,After_Live_Ball_Turnover,1.177,248,292,146
+96672,Eastern Kentucky,After_Made_3pt,1.119,236,264,136
+96672,Eastern Kentucky,After_DREB_from_freethrow_Miss,1.112,125,139,75
+96672,Eastern Kentucky,After_Made_2pt,1.075,583,627,321
+96672,Eastern Kentucky,After_Dead_Ball_Turnover,1.048,105,110,55
+96672,Eastern Kentucky,After_DREB_from_2pt_Miss,1.014,352,357,176
+96672,Eastern Kentucky,After_DREB_from_3pt_Miss,0.977,218,213,114
+96672,Eastern Kentucky,After_Made_FT,0.948,291,276,168
+96678,Eastern Michigan,After_DREB_from_freethrow_Miss,1.252,123,154,81
+96678,Eastern Michigan,After_Live_Ball_Turnover,1.186,210,249,134
+96678,Eastern Michigan,After_DREB_from_2pt_Miss,1.077,324,349,183
+96678,Eastern Michigan,After_Made_2pt,1.013,543,550,301
+96678,Eastern Michigan,After_DREB_from_3pt_Miss,0.995,222,221,114
+96678,Eastern Michigan,After_Made_3pt,0.928,237,220,116
+96678,Eastern Michigan,After_Dead_Ball_Turnover,0.87,146,127,69
+96678,Eastern Michigan,After_Made_FT,0.856,369,316,191
+96705,Eastern Washington,After_Live_Ball_Turnover,1.179,223,263,139
+96705,Eastern Washington,After_DREB_from_freethrow_Miss,1.104,106,117,66
+96705,Eastern Washington,After_DREB_from_2pt_Miss,1.071,294,315,156
+96705,Eastern Washington,After_Made_3pt,0.991,235,233,123
+96705,Eastern Washington,After_Made_2pt,0.962,550,529,287
+96705,Eastern Washington,After_Dead_Ball_Turnover,0.959,146,140,78
+96705,Eastern Washington,After_Made_FT,0.885,331,293,188
+96705,Eastern Washington,After_DREB_from_3pt_Miss,0.828,227,188,101
+96979,Elon,After_Dead_Ball_Turnover,1.241,87,108,60
+96979,Elon,After_Live_Ball_Turnover,1.231,156,192,101
+96979,Elon,After_Made_3pt,1.096,280,307,163
+96979,Elon,After_Made_2pt,1.047,506,530,292
+96979,Elon,After_DREB_from_3pt_Miss,1.03,299,308,168
+96979,Elon,After_Made_FT,1.021,243,248,165
+96979,Elon,After_DREB_from_freethrow_Miss,0.986,139,137,77
+96979,Elon,After_DREB_from_2pt_Miss,0.951,389,370,205
+97287,Evansville,After_Made_3pt,1.104,269,297,149
+97287,Evansville,After_Dead_Ball_Turnover,1.021,144,147,82
+97287,Evansville,After_DREB_from_2pt_Miss,0.987,375,370,186
+97287,Evansville,After_DREB_from_freethrow_Miss,0.963,134,129,71
+97287,Evansville,After_Live_Ball_Turnover,0.963,187,180,110
+97287,Evansville,After_Made_2pt,0.898,479,430,236
+97287,Evansville,After_DREB_from_3pt_Miss,0.862,260,224,109
+97287,Evansville,After_Made_FT,0.787,287,226,141
+97503,Fairfield,After_Live_Ball_Turnover,1.102,205,226,121
+97503,Fairfield,After_DREB_from_freethrow_Miss,1.021,95,97,57
+97503,Fairfield,After_Made_3pt,0.996,231,230,109
+97503,Fairfield,After_DREB_from_3pt_Miss,0.982,228,224,115
+97503,Fairfield,After_Dead_Ball_Turnover,0.961,152,146,73
+97503,Fairfield,After_DREB_from_2pt_Miss,0.957,349,334,167
+97503,Fairfield,After_Made_FT,0.95,281,267,168
+97503,Fairfield,After_Made_2pt,0.901,586,528,278
+97505,Fairleigh Dickinson,After_Live_Ball_Turnover,1.153,203,234,126
+97505,Fairleigh Dickinson,After_DREB_from_3pt_Miss,1.044,251,262,133
+97505,Fairleigh Dickinson,After_DREB_from_2pt_Miss,0.967,361,349,181
+97505,Fairleigh Dickinson,After_Made_2pt,0.966,617,596,320
+97505,Fairleigh Dickinson,After_DREB_from_freethrow_Miss,0.958,96,92,49
+97505,Fairleigh Dickinson,After_Made_FT,0.939,297,279,165
+97505,Fairleigh Dickinson,After_Dead_Ball_Turnover,0.923,143,132,73
+97505,Fairleigh Dickinson,After_Made_3pt,0.83,194,161,90
+97820,Florida,After_Live_Ball_Turnover,1.284,296,380,202
+97820,Florida,After_DREB_from_freethrow_Miss,1.263,209,264,140
+97820,Florida,After_DREB_from_2pt_Miss,1.202,535,643,321
+97820,Florida,After_Dead_Ball_Turnover,1.18,150,177,86
+97820,Florida,After_Made_3pt,1.135,267,303,161
+97820,Florida,After_Made_FT,1.103,389,429,263
+97820,Florida,After_DREB_from_3pt_Miss,1.089,380,414,217
+97820,Florida,After_Made_2pt,1.075,709,762,421
+97824,Florida A&M,After_Live_Ball_Turnover,1.062,145,154,86
+97824,Florida A&M,After_DREB_from_3pt_Miss,1.028,249,256,127
+97824,Florida A&M,After_DREB_from_freethrow_Miss,1,115,115,62
+97824,Florida A&M,After_DREB_from_2pt_Miss,0.982,333,327,168
+97824,Florida A&M,After_Dead_Ball_Turnover,0.926,148,137,67
+97824,Florida A&M,After_Made_2pt,0.922,553,510,276
+97824,Florida A&M,After_Made_FT,0.894,330,295,187
+97824,Florida A&M,After_Made_3pt,0.858,211,181,98
+97825,Florida Atlantic,After_Live_Ball_Turnover,1.259,197,248,131
+97825,Florida Atlantic,After_DREB_from_freethrow_Miss,1.158,133,154,81
+97825,Florida Atlantic,After_Made_3pt,1.157,268,310,163
+97825,Florida Atlantic,After_DREB_from_2pt_Miss,1.055,402,424,213
+97825,Florida Atlantic,After_Dead_Ball_Turnover,1.047,150,157,79
+97825,Florida Atlantic,After_Made_2pt,0.992,609,604,331
+97825,Florida Atlantic,After_DREB_from_3pt_Miss,0.99,308,305,162
+97825,Florida Atlantic,After_Made_FT,0.989,353,349,207
+97844,Florida Gulf Coast,After_Dead_Ball_Turnover,1.373,102,140,65
+97844,Florida Gulf Coast,After_Live_Ball_Turnover,1.173,179,210,110
+97844,Florida Gulf Coast,After_Made_3pt,1.1,289,318,160
+97844,Florida Gulf Coast,After_DREB_from_freethrow_Miss,1.086,116,126,64
+97844,Florida Gulf Coast,After_Made_2pt,1.058,519,549,275
+97844,Florida Gulf Coast,After_DREB_from_2pt_Miss,1.051,408,429,212
+97844,Florida Gulf Coast,After_Made_FT,0.973,291,283,171
+97844,Florida Gulf Coast,After_DREB_from_3pt_Miss,0.892,325,290,140
+97847,FIU,After_Live_Ball_Turnover,1.173,277,325,177
+97847,FIU,After_Dead_Ball_Turnover,0.964,139,134,71
+97847,FIU,After_DREB_from_2pt_Miss,0.923,337,311,178
+97847,FIU,After_DREB_from_freethrow_Miss,0.915,130,119,70
+97847,FIU,After_DREB_from_3pt_Miss,0.908,250,227,129
+97847,FIU,After_Made_FT,0.888,348,309,193
+97847,FIU,After_Made_3pt,0.868,228,198,101
+97847,FIU,After_Made_2pt,0.861,552,475,280
+97867,Florida St.,After_DREB_from_freethrow_Miss,1.165,127,148,85
+97867,Florida St.,After_Live_Ball_Turnover,1.144,243,278,158
+97867,Florida St.,After_DREB_from_2pt_Miss,1.05,379,398,219
+97867,Florida St.,After_Made_FT,1.02,356,363,228
+97867,Florida St.,After_DREB_from_3pt_Miss,0.989,275,272,147
+97867,Florida St.,After_Dead_Ball_Turnover,0.971,175,170,88
+97867,Florida St.,After_Made_2pt,0.96,528,507,301
+97867,Florida St.,After_Made_3pt,0.908,251,228,119
+97879,,After_Made_3pt,1.333,6,8,4
+97879,,After_DREB_from_3pt_Miss,1,9,9,5
+97879,,After_Live_Ball_Turnover,1,8,8,5
+97879,,After_Made_2pt,0.741,27,20,12
+97879,,After_Made_FT,0.625,8,5,4
+97879,,After_DREB_from_2pt_Miss,0.5,8,4,2
+97879,,After_DREB_from_freethrow_Miss,0,2,0,0
+97879,,After_Dead_Ball_Turnover,0,3,0,0
+97954,Fordham,After_Live_Ball_Turnover,1.203,241,290,162
+97954,Fordham,After_Dead_Ball_Turnover,1.145,124,142,75
+97954,Fordham,After_DREB_from_freethrow_Miss,1.126,111,125,62
+97954,Fordham,After_DREB_from_2pt_Miss,0.99,389,385,203
+97954,Fordham,After_DREB_from_3pt_Miss,0.974,268,261,126
+97954,Fordham,After_Made_3pt,0.967,212,205,114
+97954,Fordham,After_Made_FT,0.955,374,357,222
+97954,Fordham,After_Made_2pt,0.843,675,569,305
+98133,Fresno St.,After_Live_Ball_Turnover,1.091,242,264,145
+98133,Fresno St.,After_DREB_from_freethrow_Miss,1.047,128,134,76
+98133,Fresno St.,After_DREB_from_2pt_Miss,0.988,344,340,182
+98133,Fresno St.,After_Made_3pt,0.928,304,282,148
+98133,Fresno St.,After_DREB_from_3pt_Miss,0.911,303,276,148
+98133,Fresno St.,After_Made_FT,0.904,240,217,152
+98133,Fresno St.,After_Made_2pt,0.903,660,596,335
+98133,Fresno St.,After_Dead_Ball_Turnover,0.892,158,141,75
+98204,Furman,After_Dead_Ball_Turnover,1.319,141,186,92
+98204,Furman,After_Live_Ball_Turnover,1.294,197,255,130
+98204,Furman,After_DREB_from_freethrow_Miss,1.084,119,129,70
+98204,Furman,After_Made_FT,1.057,279,295,184
+98204,Furman,After_DREB_from_3pt_Miss,1.053,284,299,146
+98204,Furman,After_Made_3pt,1.041,241,251,122
+98204,Furman,After_DREB_from_2pt_Miss,1.008,387,390,190
+98204,Furman,After_Made_2pt,0.958,574,550,294
+98457,Gardner Webb,After_Live_Ball_Turnover,1.124,161,181,97
+98457,Gardner Webb,After_DREB_from_2pt_Miss,1.105,373,412,221
+98457,Gardner Webb,After_Made_3pt,1.092,228,249,136
+98457,Gardner Webb,After_Dead_Ball_Turnover,1.007,143,144,77
+98457,Gardner Webb,After_DREB_from_3pt_Miss,1.004,262,263,130
+98457,Gardner Webb,After_Made_2pt,1.003,625,627,356
+98457,Gardner Webb,After_DREB_from_freethrow_Miss,0.986,138,136,75
+98457,Gardner Webb,After_Made_FT,0.757,350,265,172
+98566,George Mason,After_Live_Ball_Turnover,1.152,264,304,163
+98566,George Mason,After_Dead_Ball_Turnover,1.105,152,168,90
+98566,George Mason,After_DREB_from_2pt_Miss,1.037,434,450,249
+98566,George Mason,After_Made_3pt,1.021,282,288,157
+98566,George Mason,After_DREB_from_freethrow_Miss,0.987,153,151,88
+98566,George Mason,After_Made_2pt,0.983,477,469,273
+98566,George Mason,After_Made_FT,0.981,311,305,202
+98566,George Mason,After_DREB_from_3pt_Miss,0.945,328,310,163
+98572,George Washington,After_Live_Ball_Turnover,1.183,290,343,187
+98572,George Washington,After_Dead_Ball_Turnover,1.097,124,136,69
+98572,George Washington,After_DREB_from_freethrow_Miss,1.081,135,146,87
+98572,George Washington,After_Made_2pt,1.058,589,623,346
+98572,George Washington,After_DREB_from_2pt_Miss,0.995,383,381,205
+98572,George Washington,After_Made_3pt,0.983,239,235,126
+98572,George Washington,After_Made_FT,0.933,268,250,164
+98572,George Washington,After_DREB_from_3pt_Miss,0.88,275,242,136
+98575,Georgetown,After_Live_Ball_Turnover,1.194,268,320,166
+98575,Georgetown,After_DREB_from_3pt_Miss,1.106,284,314,154
+98575,Georgetown,After_DREB_from_freethrow_Miss,1.029,137,141,71
+98575,Georgetown,After_Made_FT,1.017,297,302,178
+98575,Georgetown,After_Made_3pt,1.012,258,261,137
+98575,Georgetown,After_DREB_from_2pt_Miss,1.005,394,396,194
+98575,Georgetown,After_Made_2pt,0.983,576,566,309
+98575,Georgetown,After_Dead_Ball_Turnover,0.894,142,127,64
+98587,Georgia,After_Live_Ball_Turnover,1.223,256,313,173
+98587,Georgia,After_Made_3pt,1.164,250,291,151
+98587,Georgia,After_DREB_from_2pt_Miss,1.073,395,424,224
+98587,Georgia,After_DREB_from_3pt_Miss,1.063,287,305,164
+98587,Georgia,After_DREB_from_freethrow_Miss,1.046,130,136,79
+98587,Georgia,After_Made_2pt,1.027,560,575,332
+98587,Georgia,After_Made_FT,1.007,300,302,198
+98587,Georgia,After_Dead_Ball_Turnover,0.931,130,121,65
+98618,Georgia Southern,After_Live_Ball_Turnover,1.201,244,293,140
+98618,Georgia Southern,After_Dead_Ball_Turnover,1.141,135,154,73
+98618,Georgia Southern,After_DREB_from_2pt_Miss,1.04,348,362,179
+98618,Georgia Southern,After_Made_3pt,1.008,236,238,122
+98618,Georgia Southern,After_DREB_from_3pt_Miss,1,270,270,137
+98618,Georgia Southern,After_Made_2pt,0.93,554,515,261
+98618,Georgia Southern,After_Made_FT,0.871,371,323,183
+98618,Georgia Southern,After_DREB_from_freethrow_Miss,0.837,141,118,58
+98628,Georgia St.,After_Live_Ball_Turnover,1.413,160,226,116
+98628,Georgia St.,After_Dead_Ball_Turnover,1.088,114,124,64
+98628,Georgia St.,After_Made_FT,1.028,254,261,161
+98628,Georgia St.,After_DREB_from_2pt_Miss,1.024,420,430,219
+98628,Georgia St.,After_Made_3pt,1.021,287,293,162
+98628,Georgia St.,After_DREB_from_3pt_Miss,0.986,291,287,157
+98628,Georgia St.,After_Made_2pt,0.978,631,617,344
+98628,Georgia St.,After_DREB_from_freethrow_Miss,0.943,123,116,68
+98633,Georgia Tech,After_Live_Ball_Turnover,1.269,201,255,139
+98633,Georgia Tech,After_Made_3pt,1.138,298,339,173
+98633,Georgia Tech,After_DREB_from_3pt_Miss,1.083,300,325,158
+98633,Georgia Tech,After_Made_FT,1.021,285,291,183
+98633,Georgia Tech,After_Dead_Ball_Turnover,1.019,162,165,85
+98633,Georgia Tech,After_DREB_from_freethrow_Miss,0.971,140,136,77
+98633,Georgia Tech,After_Made_2pt,0.946,577,546,294
+98633,Georgia Tech,After_DREB_from_2pt_Miss,0.914,451,412,213
+98854,Gonzaga,After_Live_Ball_Turnover,1.268,261,331,180
+98854,Gonzaga,After_DREB_from_2pt_Miss,1.256,465,584,308
+98854,Gonzaga,After_Made_3pt,1.191,256,305,154
+98854,Gonzaga,After_DREB_from_freethrow_Miss,1.187,171,203,116
+98854,Gonzaga,After_Dead_Ball_Turnover,1.187,150,178,94
+98854,Gonzaga,After_Made_FT,1.186,312,370,229
+98854,Gonzaga,After_DREB_from_3pt_Miss,1.145,318,364,186
+98854,Gonzaga,After_Made_2pt,1.094,615,673,379
+98924,Grambling St.,After_Live_Ball_Turnover,1.163,208,242,135
+98924,Grambling St.,After_DREB_from_2pt_Miss,0.953,362,345,177
+98924,Grambling St.,After_DREB_from_3pt_Miss,0.936,251,235,133
+98924,Grambling St.,After_DREB_from_freethrow_Miss,0.934,121,113,58
+98924,Grambling St.,After_Made_3pt,0.929,224,208,113
+98924,Grambling St.,After_Made_2pt,0.898,532,478,267
+98924,Grambling St.,After_Dead_Ball_Turnover,0.89,154,137,77
+98924,Grambling St.,After_Made_FT,0.862,269,232,155
+98935,Grand Canyon,After_DREB_from_3pt_Miss,1.094,265,290,164
+98935,Grand Canyon,After_Made_FT,1.094,299,327,216
+98935,Grand Canyon,After_Dead_Ball_Turnover,1.048,165,173,102
+98935,Grand Canyon,After_Made_2pt,1.036,577,598,357
+98935,Grand Canyon,After_Live_Ball_Turnover,1.027,291,299,171
+98935,Grand Canyon,After_DREB_from_2pt_Miss,1.022,401,410,225
+98935,Grand Canyon,After_Made_3pt,0.972,212,206,108
+98935,Grand Canyon,After_DREB_from_freethrow_Miss,0.969,160,155,90
+102826,Hampton,After_DREB_from_3pt_Miss,1.179,212,250,124
+102826,Hampton,After_Live_Ball_Turnover,1.088,205,223,117
+102826,Hampton,After_DREB_from_freethrow_Miss,1.079,101,109,65
+102826,Hampton,After_Dead_Ball_Turnover,1.043,139,145,78
+102826,Hampton,After_Made_3pt,0.995,182,181,92
+102826,Hampton,After_Made_2pt,0.975,516,503,265
+102826,Hampton,After_DREB_from_2pt_Miss,0.935,324,303,162
+102826,Hampton,After_Made_FT,0.834,349,291,180
+102962,Harvard,After_Live_Ball_Turnover,1.237,194,240,118
+102962,Harvard,After_DREB_from_freethrow_Miss,1.058,86,91,51
+102962,Harvard,After_Made_2pt,0.99,517,512,274
+102962,Harvard,After_Dead_Ball_Turnover,0.96,101,97,47
+102962,Harvard,After_DREB_from_3pt_Miss,0.934,196,183,88
+102962,Harvard,After_DREB_from_2pt_Miss,0.931,318,296,156
+102962,Harvard,After_Made_FT,0.925,201,186,112
+102962,Harvard,After_Made_3pt,0.856,187,160,83
+102999,Hawaii,After_Live_Ball_Turnover,1.194,103,123,76
+102999,Hawaii,After_DREB_from_freethrow_Miss,1.108,111,123,61
+102999,Hawaii,After_DREB_from_2pt_Miss,1.044,364,380,202
+102999,Hawaii,After_Made_2pt,1.017,545,554,319
+102999,Hawaii,After_DREB_from_3pt_Miss,0.932,264,246,134
+102999,Hawaii,After_Made_3pt,0.906,191,173,101
+102999,Hawaii,After_Dead_Ball_Turnover,0.883,145,128,73
+102999,Hawaii,After_Made_FT,0.863,307,265,170
+103141,High Point,After_Live_Ball_Turnover,1.359,192,261,125
+103141,High Point,After_Made_3pt,1.19,221,263,148
+103141,High Point,After_Made_2pt,1.173,594,697,384
+103141,High Point,After_DREB_from_freethrow_Miss,1.161,137,159,88
+103141,High Point,After_DREB_from_2pt_Miss,1.121,405,454,243
+103141,High Point,After_DREB_from_3pt_Miss,1.104,270,298,155
+103141,High Point,After_Made_FT,1.06,348,369,240
+103141,High Point,After_Dead_Ball_Turnover,1,156,156,79
+103231,Hofstra,After_Dead_Ball_Turnover,1.068,133,142,70
+103231,Hofstra,After_Live_Ball_Turnover,1.067,179,191,104
+103231,Hofstra,After_DREB_from_freethrow_Miss,1.016,123,125,63
+103231,Hofstra,After_DREB_from_2pt_Miss,0.983,412,405,203
+103231,Hofstra,After_Made_3pt,0.919,235,216,103
+103231,Hofstra,After_DREB_from_3pt_Miss,0.91,277,252,125
+103231,Hofstra,After_Made_2pt,0.908,436,396,205
+103231,Hofstra,After_Made_FT,0.859,298,256,152
+103253,Holy Cross,After_Live_Ball_Turnover,1.217,129,157,76
+103253,Holy Cross,After_Made_3pt,1.073,232,249,120
+103253,Holy Cross,After_Dead_Ball_Turnover,1.023,128,131,65
+103253,Holy Cross,After_Made_FT,1.019,211,215,123
+103253,Holy Cross,After_DREB_from_2pt_Miss,1.016,384,390,177
+103253,Holy Cross,After_DREB_from_3pt_Miss,1.009,233,235,114
+103253,Holy Cross,After_Made_2pt,0.92,603,555,282
+103253,Holy Cross,After_DREB_from_freethrow_Miss,0.915,117,107,60
+103442,Houston,After_Live_Ball_Turnover,1.245,310,386,193
+103442,Houston,After_DREB_from_freethrow_Miss,1.22,150,183,97
+103442,Houston,After_Dead_Ball_Turnover,1.18,183,216,111
+103442,Houston,After_Made_3pt,1.152,269,310,161
+103442,Houston,After_DREB_from_2pt_Miss,1.13,483,546,272
+103442,Houston,After_Made_2pt,1.095,517,566,314
+103442,Houston,After_DREB_from_3pt_Miss,1.085,330,358,185
+103442,Houston,After_Made_FT,0.978,362,354,204
+103451,Houston Christian,After_Live_Ball_Turnover,1.096,228,250,134
+103451,Houston Christian,After_DREB_from_2pt_Miss,1.019,323,329,159
+103451,Houston Christian,After_DREB_from_freethrow_Miss,1,96,96,53
+103451,Houston Christian,After_DREB_from_3pt_Miss,0.974,230,224,113
+103451,Houston Christian,After_Made_3pt,0.953,171,163,87
+103451,Houston Christian,After_Made_2pt,0.939,620,582,310
+103451,Houston Christian,After_Made_FT,0.884,251,222,133
+103451,Houston Christian,After_Dead_Ball_Turnover,0.696,102,71,34
+103574,Howard,After_Live_Ball_Turnover,1.139,158,180,94
+103574,Howard,After_Made_2pt,1.09,586,639,350
+103574,Howard,After_Dead_Ball_Turnover,0.994,164,163,83
+103574,Howard,After_DREB_from_2pt_Miss,0.984,315,310,163
+103574,Howard,After_DREB_from_3pt_Miss,0.971,209,203,111
+103574,Howard,After_DREB_from_freethrow_Miss,0.962,106,102,54
+103574,Howard,After_Made_3pt,0.899,188,169,94
+103574,Howard,After_Made_FT,0.896,375,336,206
+103911,IUPUI,After_Made_FT,1.128,296,334,204
+103911,IUPUI,After_Made_3pt,1.1,250,275,131
+103911,IUPUI,After_Live_Ball_Turnover,1.098,174,191,106
+103911,IUPUI,After_DREB_from_3pt_Miss,1.054,222,234,120
+103911,IUPUI,After_DREB_from_2pt_Miss,1.042,284,296,148
+103911,IUPUI,After_Made_2pt,1.014,564,572,303
+103911,IUPUI,After_DREB_from_freethrow_Miss,1.011,87,88,46
+103911,IUPUI,After_Dead_Ball_Turnover,0.965,113,109,59
+103937,Idaho,After_Dead_Ball_Turnover,1.135,133,151,76
+103937,Idaho,After_DREB_from_3pt_Miss,1.042,262,273,143
+103937,Idaho,After_Made_2pt,1.042,593,618,328
+103937,Idaho,After_Live_Ball_Turnover,1.041,171,178,96
+103937,Idaho,After_DREB_from_freethrow_Miss,1.024,123,126,67
+103937,Idaho,After_Made_3pt,0.98,249,244,132
+103937,Idaho,After_DREB_from_2pt_Miss,0.964,334,322,164
+103937,Idaho,After_Made_FT,0.94,316,297,177
+103952,Idaho St.,After_Made_FT,1.172,244,286,178
+103952,Idaho St.,After_DREB_from_freethrow_Miss,1.109,128,142,77
+103952,Idaho St.,After_DREB_from_2pt_Miss,1.068,310,331,183
+103952,Idaho St.,After_DREB_from_3pt_Miss,1.036,194,201,108
+103952,Idaho St.,After_Made_2pt,1.002,491,492,271
+103952,Idaho St.,After_Live_Ball_Turnover,1,156,156,87
+103952,Idaho St.,After_Made_3pt,0.967,209,202,109
+103952,Idaho St.,After_Dead_Ball_Turnover,0.829,152,126,69
+103993,Illinois,After_Live_Ball_Turnover,1.293,150,194,97
+103993,Illinois,After_Made_3pt,1.191,236,281,154
+103993,Illinois,After_DREB_from_2pt_Miss,1.142,479,547,275
+103993,Illinois,After_Made_2pt,1.122,736,826,455
+103993,Illinois,After_Made_FT,1.097,310,340,211
+103993,Illinois,After_DREB_from_freethrow_Miss,1.069,189,202,106
+103993,Illinois,After_DREB_from_3pt_Miss,1.008,371,374,202
+103993,Illinois,After_Dead_Ball_Turnover,0.967,151,146,82
+104077,Illinois St.,After_Dead_Ball_Turnover,1.19,163,194,101
+104077,Illinois St.,After_Live_Ball_Turnover,1.183,197,233,121
+104077,Illinois St.,After_Made_3pt,1.103,290,320,160
+104077,Illinois St.,After_Made_2pt,1.067,598,638,341
+104077,Illinois St.,After_DREB_from_3pt_Miss,1.04,298,310,148
+104077,Illinois St.,After_DREB_from_2pt_Miss,1.036,416,431,214
+104077,Illinois St.,After_DREB_from_freethrow_Miss,1.03,134,138,76
+104077,Illinois St.,After_Made_FT,1,335,335,202
+104184,Indiana,After_Live_Ball_Turnover,1.317,186,245,124
+104184,Indiana,After_Dead_Ball_Turnover,1.173,156,183,106
+104184,Indiana,After_DREB_from_freethrow_Miss,1.103,136,150,81
+104184,Indiana,After_DREB_from_2pt_Miss,1.028,393,404,205
+104184,Indiana,After_DREB_from_3pt_Miss,1.003,288,289,161
+104184,Indiana,After_Made_3pt,1,242,242,126
+104184,Indiana,After_Made_2pt,0.99,585,579,327
+104184,Indiana,After_Made_FT,0.923,297,274,172
+104304,Indiana St.,After_Live_Ball_Turnover,1.163,196,228,115
+104304,Indiana St.,After_DREB_from_2pt_Miss,1.115,365,407,202
+104304,Indiana St.,After_DREB_from_freethrow_Miss,1.113,133,148,82
+104304,Indiana St.,After_Made_FT,1.075,346,372,236
+104304,Indiana St.,After_Made_3pt,0.976,245,239,126
+104304,Indiana St.,After_DREB_from_3pt_Miss,0.966,268,259,124
+104304,Indiana St.,After_Made_2pt,0.957,606,580,308
+104304,Indiana St.,After_Dead_Ball_Turnover,0.926,136,126,69
+104466,Iona,After_Live_Ball_Turnover,1.15,327,376,194
+104466,Iona,After_DREB_from_2pt_Miss,0.991,351,348,176
+104466,Iona,After_Made_2pt,0.987,552,545,295
+104466,Iona,After_DREB_from_3pt_Miss,0.978,275,269,139
+104466,Iona,After_DREB_from_freethrow_Miss,0.935,138,129,72
+104466,Iona,After_Made_3pt,0.929,268,249,130
+104466,Iona,After_Made_FT,0.869,337,293,181
+104466,Iona,After_Dead_Ball_Turnover,0.817,175,143,72
+104473,Iowa,After_DREB_from_freethrow_Miss,1.269,134,170,86
+104473,Iowa,After_Live_Ball_Turnover,1.251,219,274,139
+104473,Iowa,After_DREB_from_2pt_Miss,1.209,383,463,224
+104473,Iowa,After_Dead_Ball_Turnover,1.17,176,206,98
+104473,Iowa,After_DREB_from_3pt_Miss,1.138,253,288,139
+104473,Iowa,After_Made_FT,1.054,279,294,170
+104473,Iowa,After_Made_2pt,1.041,702,731,390
+104473,Iowa,After_Made_3pt,1.04,273,284,138
+104517,Iowa St.,After_Live_Ball_Turnover,1.317,325,428,239
+104517,Iowa St.,After_Made_FT,1.136,317,360,236
+104517,Iowa St.,After_DREB_from_freethrow_Miss,1.107,150,166,99
+104517,Iowa St.,After_Dead_Ball_Turnover,1.1,180,198,101
+104517,Iowa St.,After_DREB_from_2pt_Miss,1.086,419,455,243
+104517,Iowa St.,After_Made_3pt,1.084,275,298,145
+104517,Iowa St.,After_DREB_from_3pt_Miss,1.081,308,333,171
+104517,Iowa St.,After_Made_2pt,0.984,566,557,317
+104800,Jackson St.,After_DREB_from_freethrow_Miss,1.136,140,159,85
+104800,Jackson St.,After_Made_FT,1.067,297,317,208
+104800,Jackson St.,After_DREB_from_2pt_Miss,1.054,425,448,241
+104800,Jackson St.,After_Live_Ball_Turnover,1.009,231,233,133
+104800,Jackson St.,After_Dead_Ball_Turnover,1,164,164,96
+104800,Jackson St.,After_Made_3pt,0.94,283,266,135
+104800,Jackson St.,After_DREB_from_3pt_Miss,0.924,276,255,138
+104800,Jackson St.,After_Made_2pt,0.855,594,508,298
+104809,Jacksonville,After_Live_Ball_Turnover,1.238,240,297,155
+104809,Jacksonville,After_DREB_from_freethrow_Miss,1.102,137,151,83
+104809,Jacksonville,After_Made_3pt,1.017,233,237,124
+104809,Jacksonville,After_Dead_Ball_Turnover,0.993,138,137,65
+104809,Jacksonville,After_Made_2pt,0.982,550,540,288
+104809,Jacksonville,After_DREB_from_2pt_Miss,0.975,355,346,168
+104809,Jacksonville,After_DREB_from_3pt_Miss,0.935,232,217,117
+104809,Jacksonville,After_Made_FT,0.887,311,276,162
+104816,Jacksonville St.,After_Made_3pt,1.157,281,325,170
+104816,Jacksonville St.,After_Live_Ball_Turnover,1.106,160,177,96
+104816,Jacksonville St.,After_Made_FT,1.103,261,288,185
+104816,Jacksonville St.,After_DREB_from_2pt_Miss,1.082,391,423,219
+104816,Jacksonville St.,After_DREB_from_freethrow_Miss,1.038,132,137,80
+104816,Jacksonville St.,After_DREB_from_3pt_Miss,1.006,322,324,160
+104816,Jacksonville St.,After_Made_2pt,0.936,512,479,268
+104816,Jacksonville St.,After_Dead_Ball_Turnover,0.876,113,99,54
+104845,James Madison,After_Live_Ball_Turnover,1.207,179,216,110
+104845,James Madison,After_Dead_Ball_Turnover,1.144,118,135,67
+104845,James Madison,After_DREB_from_2pt_Miss,1.122,353,396,191
+104845,James Madison,After_DREB_from_3pt_Miss,1.113,238,265,129
+104845,James Madison,After_DREB_from_freethrow_Miss,1.027,110,113,60
+104845,James Madison,After_Made_FT,1.021,285,291,186
+104845,James Madison,After_Made_3pt,0.995,212,211,114
+104845,James Madison,After_Made_2pt,0.967,548,530,290
+105598,Kansas,After_Live_Ball_Turnover,1.246,211,263,136
+105598,Kansas,After_DREB_from_3pt_Miss,1.138,298,339,169
+105598,Kansas,After_DREB_from_2pt_Miss,1.069,509,544,276
+105598,Kansas,After_Made_3pt,1.065,261,278,140
+105598,Kansas,After_DREB_from_freethrow_Miss,1,144,144,78
+105598,Kansas,After_Dead_Ball_Turnover,1,138,138,69
+105598,Kansas,After_Made_2pt,0.991,576,571,297
+105598,Kansas,After_Made_FT,0.939,311,292,176
+105622,UMKC,After_DREB_from_freethrow_Miss,1.354,96,130,64
+105622,UMKC,After_Live_Ball_Turnover,1.162,179,208,109
+105622,UMKC,After_Dead_Ball_Turnover,1.142,134,153,75
+105622,UMKC,After_Made_3pt,1.019,207,211,109
+105622,UMKC,After_DREB_from_2pt_Miss,0.982,325,319,172
+105622,UMKC,After_Made_FT,0.945,293,277,176
+105622,UMKC,After_Made_2pt,0.899,505,454,241
+105622,UMKC,After_DREB_from_3pt_Miss,0.869,237,206,107
+105640,Kansas St.,After_Live_Ball_Turnover,1.23,244,300,161
+105640,Kansas St.,After_DREB_from_freethrow_Miss,1.067,120,128,70
+105640,Kansas St.,After_DREB_from_2pt_Miss,1.043,374,390,200
+105640,Kansas St.,After_Made_2pt,1.029,620,638,330
+105640,Kansas St.,After_Made_3pt,1.018,217,221,108
+105640,Kansas St.,After_DREB_from_3pt_Miss,1,285,285,139
+105640,Kansas St.,After_Dead_Ball_Turnover,0.928,139,129,69
+105640,Kansas St.,After_Made_FT,0.786,290,228,142
+105800,Kennesaw St.,After_Live_Ball_Turnover,1.091,175,191,105
+105800,Kennesaw St.,After_Made_2pt,1.087,482,524,300
+105800,Kennesaw St.,After_DREB_from_3pt_Miss,1.07,272,291,146
+105800,Kennesaw St.,After_DREB_from_2pt_Miss,1.003,347,348,183
+105800,Kennesaw St.,After_DREB_from_freethrow_Miss,1,133,133,78
+105800,Kennesaw St.,After_Made_FT,0.94,334,314,192
+105800,Kennesaw St.,After_Made_3pt,0.899,208,187,99
+105800,Kennesaw St.,After_Dead_Ball_Turnover,0.88,108,95,53
+105806,Kent St.,After_DREB_from_2pt_Miss,1.186,382,453,222
+105806,Kent St.,After_DREB_from_freethrow_Miss,1.133,150,170,91
+105806,Kent St.,After_Live_Ball_Turnover,1.108,240,266,137
+105806,Kent St.,After_DREB_from_3pt_Miss,1.036,278,288,157
+105806,Kent St.,After_Made_FT,0.967,359,347,219
+105806,Kent St.,After_Dead_Ball_Turnover,0.965,141,136,73
+105806,Kent St.,After_Made_3pt,0.954,241,230,119
+105806,Kent St.,After_Made_2pt,0.95,521,495,279
+105813,Kentucky,After_Live_Ball_Turnover,1.337,249,333,169
+105813,Kentucky,After_Dead_Ball_Turnover,1.222,108,132,67
+105813,Kentucky,After_DREB_from_3pt_Miss,1.122,335,376,187
+105813,Kentucky,After_DREB_from_freethrow_Miss,1.114,175,195,100
+105813,Kentucky,After_Made_FT,1.094,361,395,249
+105813,Kentucky,After_DREB_from_2pt_Miss,1.076,503,541,279
+105813,Kentucky,After_Made_3pt,1.076,302,325,163
+105813,Kentucky,After_Made_2pt,1.054,688,725,412
+106326,LIU Brooklyn,After_Dead_Ball_Turnover,1.042,144,150,77
+106326,LIU Brooklyn,After_Live_Ball_Turnover,1.004,238,239,130
+106326,LIU Brooklyn,After_DREB_from_3pt_Miss,0.996,240,239,121
+106326,LIU Brooklyn,After_Made_3pt,0.955,199,190,96
+106326,LIU Brooklyn,After_DREB_from_2pt_Miss,0.954,371,354,180
+106326,LIU Brooklyn,After_DREB_from_freethrow_Miss,0.927,123,114,63
+106326,LIU Brooklyn,After_Made_2pt,0.887,470,417,231
+106326,LIU Brooklyn,After_Made_FT,0.82,366,300,191
+106351,LSU,After_Live_Ball_Turnover,1.218,216,263,140
+106351,LSU,After_DREB_from_freethrow_Miss,1.108,130,144,77
+106351,LSU,After_DREB_from_3pt_Miss,1.077,259,279,143
+106351,LSU,After_Made_3pt,1,222,222,112
+106351,LSU,After_DREB_from_2pt_Miss,0.997,387,386,205
+106351,LSU,After_Made_FT,0.996,277,276,170
+106351,LSU,After_Made_2pt,0.923,594,548,292
+106351,LSU,After_Dead_Ball_Turnover,0.913,126,115,66
+106400,La Salle,After_Live_Ball_Turnover,1.206,228,275,147
+106400,La Salle,After_Dead_Ball_Turnover,1.151,126,145,72
+106400,La Salle,After_Made_FT,1.05,282,296,187
+106400,La Salle,After_DREB_from_freethrow_Miss,1.007,136,137,77
+106400,La Salle,After_DREB_from_2pt_Miss,0.975,366,357,185
+106400,La Salle,After_DREB_from_3pt_Miss,0.969,286,277,154
+106400,La Salle,After_Made_3pt,0.883,265,234,126
+106400,La Salle,After_Made_2pt,0.869,611,531,296
+106497,Lafayette,After_DREB_from_3pt_Miss,1.107,262,290,141
+106497,Lafayette,After_Live_Ball_Turnover,1.067,179,191,105
+106497,Lafayette,After_Made_FT,1.024,247,253,162
+106497,Lafayette,After_Dead_Ball_Turnover,1.019,156,159,85
+106497,Lafayette,After_Made_2pt,0.982,555,545,279
+106497,Lafayette,After_Made_3pt,0.944,251,237,122
+106497,Lafayette,After_DREB_from_2pt_Miss,0.91,421,383,194
+106497,Lafayette,After_DREB_from_freethrow_Miss,0.842,114,96,54
+106569,Lamar,After_Live_Ball_Turnover,1.261,207,261,145
+106569,Lamar,After_DREB_from_freethrow_Miss,1.025,119,122,64
+106569,Lamar,After_DREB_from_2pt_Miss,1.003,386,387,191
+106569,Lamar,After_DREB_from_3pt_Miss,0.979,236,231,119
+106569,Lamar,After_Dead_Ball_Turnover,0.976,124,121,62
+106569,Lamar,After_Made_3pt,0.913,208,190,101
+106569,Lamar,After_Made_2pt,0.905,494,447,244
+106569,Lamar,After_Made_FT,0.898,283,254,157
+106745,Le Moyne,After_Made_3pt,1.065,263,280,153
+106745,Le Moyne,After_DREB_from_3pt_Miss,1.039,229,238,124
+106745,Le Moyne,After_Dead_Ball_Turnover,1,125,125,72
+106745,Le Moyne,After_Made_2pt,0.998,550,549,294
+106745,Le Moyne,After_DREB_from_freethrow_Miss,0.966,117,113,62
+106745,Le Moyne,After_Live_Ball_Turnover,0.918,194,178,102
+106745,Le Moyne,After_DREB_from_2pt_Miss,0.907,324,294,152
+106745,Le Moyne,After_Made_FT,0.9,321,289,176
+106823,Lehigh,After_Live_Ball_Turnover,1.113,159,177,102
+106823,Lehigh,After_DREB_from_2pt_Miss,1.084,309,335,168
+106823,Lehigh,After_Dead_Ball_Turnover,1.057,122,129,65
+106823,Lehigh,After_Made_3pt,1.051,176,185,88
+106823,Lehigh,After_DREB_from_freethrow_Miss,1.044,91,95,53
+106823,Lehigh,After_DREB_from_3pt_Miss,1.009,225,227,117
+106823,Lehigh,After_Made_2pt,0.868,515,447,242
+106823,Lehigh,After_Made_FT,0.843,299,252,143
+106932,Liberty,After_Live_Ball_Turnover,1.303,195,254,125
+106932,Liberty,After_Made_2pt,1.109,589,653,316
+106932,Liberty,After_Dead_Ball_Turnover,1.089,157,171,85
+106932,Liberty,After_Made_FT,1.022,269,275,157
+106932,Liberty,After_DREB_from_3pt_Miss,1.017,290,295,143
+106932,Liberty,After_DREB_from_2pt_Miss,1.01,403,407,202
+106932,Liberty,After_Made_3pt,0.946,184,174,94
+106932,Liberty,After_DREB_from_freethrow_Miss,0.902,123,111,57
+107056,Lindenwood,After_Live_Ball_Turnover,1.181,232,274,145
+107056,Lindenwood,After_DREB_from_2pt_Miss,0.977,350,342,183
+107056,Lindenwood,After_Made_3pt,0.917,229,210,117
+107056,Lindenwood,After_Made_FT,0.906,298,270,175
+107056,Lindenwood,After_DREB_from_freethrow_Miss,0.892,120,107,64
+107056,Lindenwood,After_Dead_Ball_Turnover,0.892,157,140,78
+107056,Lindenwood,After_DREB_from_3pt_Miss,0.882,254,224,125
+107056,Lindenwood,After_Made_2pt,0.864,553,478,274
+107092,Lipscomb,After_DREB_from_freethrow_Miss,1.236,144,178,85
+107092,Lipscomb,After_Made_FT,1.181,210,248,160
+107092,Lipscomb,After_Live_Ball_Turnover,1.164,220,256,127
+107092,Lipscomb,After_DREB_from_2pt_Miss,1.142,422,482,250
+107092,Lipscomb,After_DREB_from_3pt_Miss,1.098,317,348,176
+107092,Lipscomb,After_Made_2pt,1.088,633,689,373
+107092,Lipscomb,After_Made_3pt,1.052,230,242,121
+107092,Lipscomb,After_Dead_Ball_Turnover,0.78,118,92,45
+107122,Little Rock,After_Live_Ball_Turnover,1.213,277,336,175
+107122,Little Rock,After_Dead_Ball_Turnover,1.079,152,164,82
+107122,Little Rock,After_DREB_from_2pt_Miss,1.063,348,370,185
+107122,Little Rock,After_DREB_from_3pt_Miss,0.972,250,243,133
+107122,Little Rock,After_Made_FT,0.903,309,279,163
+107122,Little Rock,After_Made_3pt,0.888,242,215,118
+107122,Little Rock,After_DREB_from_freethrow_Miss,0.875,128,112,63
+107122,Little Rock,After_Made_2pt,0.86,450,387,218
+107221,Long Beach St.,After_Dead_Ball_Turnover,1.054,167,176,94
+107221,Long Beach St.,After_Made_3pt,1.037,245,254,128
+107221,Long Beach St.,After_DREB_from_3pt_Miss,1.004,231,232,126
+107221,Long Beach St.,After_Live_Ball_Turnover,0.994,161,160,90
+107221,Long Beach St.,After_DREB_from_freethrow_Miss,0.991,108,107,65
+107221,Long Beach St.,After_Made_FT,0.941,322,303,187
+107221,Long Beach St.,After_DREB_from_2pt_Miss,0.844,314,265,147
+107221,Long Beach St.,After_Made_2pt,0.842,545,459,249
+107230,Longwood,After_Live_Ball_Turnover,1.214,215,261,147
+107230,Longwood,After_Made_FT,1.087,286,311,211
+107230,Longwood,After_Made_3pt,1.063,221,235,123
+107230,Longwood,After_DREB_from_3pt_Miss,1.025,203,208,116
+107230,Longwood,After_DREB_from_freethrow_Miss,1.009,117,118,63
+107230,Longwood,After_Dead_Ball_Turnover,0.995,183,182,106
+107230,Longwood,After_Made_2pt,0.97,528,512,299
+107230,Longwood,After_DREB_from_2pt_Miss,0.954,305,291,161
+107302,Louisiana Tech,After_DREB_from_freethrow_Miss,1.137,124,141,78
+107302,Louisiana Tech,After_Live_Ball_Turnover,1.09,167,182,106
+107302,Louisiana Tech,After_Made_3pt,1.074,204,219,108
+107302,Louisiana Tech,After_Made_FT,1.062,276,293,180
+107302,Louisiana Tech,After_DREB_from_2pt_Miss,1.027,373,383,204
+107302,Louisiana Tech,After_Dead_Ball_Turnover,1,107,107,53
+107302,Louisiana Tech,After_DREB_from_3pt_Miss,0.951,265,252,136
+107302,Louisiana Tech,After_Made_2pt,0.933,509,475,258
+107306,Louisiana Lafayette,After_DREB_from_3pt_Miss,1.131,213,241,126
+107306,Louisiana Lafayette,After_Live_Ball_Turnover,1.088,227,247,132
+107306,Louisiana Lafayette,After_DREB_from_2pt_Miss,1.02,344,351,185
+107306,Louisiana Lafayette,After_DREB_from_freethrow_Miss,0.921,114,105,56
+107306,Louisiana Lafayette,After_Made_2pt,0.898,591,531,296
+107306,Louisiana Lafayette,After_Made_3pt,0.866,202,175,88
+107306,Louisiana Lafayette,After_Dead_Ball_Turnover,0.778,162,126,66
+107306,Louisiana Lafayette,After_Made_FT,0.747,396,296,177
+107311,Louisville,After_DREB_from_freethrow_Miss,1.258,159,200,108
+107311,Louisville,After_Live_Ball_Turnover,1.229,223,274,148
+107311,Louisville,After_DREB_from_2pt_Miss,1.109,431,478,241
+107311,Louisville,After_Made_3pt,1.086,278,302,159
+107311,Louisville,After_Made_2pt,1.073,601,645,344
+107311,Louisville,After_DREB_from_3pt_Miss,1.049,326,342,170
+107311,Louisville,After_Dead_Ball_Turnover,0.98,205,201,107
+107311,Louisville,After_Made_FT,0.966,294,284,184
+107357,Loyola Chicago,After_Live_Ball_Turnover,1.336,217,290,152
+107357,Loyola Chicago,After_DREB_from_freethrow_Miss,1.129,163,184,92
+107357,Loyola Chicago,After_Made_2pt,1.068,590,630,336
+107357,Loyola Chicago,After_Made_3pt,1.055,273,288,148
+107357,Loyola Chicago,After_DREB_from_2pt_Miss,1.043,438,457,233
+107357,Loyola Chicago,After_DREB_from_3pt_Miss,0.946,313,296,151
+107357,Loyola Chicago,After_Dead_Ball_Turnover,0.851,175,149,72
+107357,Loyola Chicago,After_Made_FT,0.847,365,309,187
+107359,Loyola MD,After_DREB_from_freethrow_Miss,1.077,117,126,68
+107359,Loyola MD,After_Dead_Ball_Turnover,1.072,125,134,71
+107359,Loyola MD,After_Live_Ball_Turnover,1.034,206,213,114
+107359,Loyola MD,After_DREB_from_3pt_Miss,1.018,218,222,112
+107359,Loyola MD,After_DREB_from_2pt_Miss,1.006,359,361,176
+107359,Loyola MD,After_Made_3pt,0.995,212,211,111
+107359,Loyola MD,After_Made_FT,0.916,274,251,158
+107359,Loyola MD,After_Made_2pt,0.913,574,524,273
+107361,Loyola Marymount,After_Live_Ball_Turnover,1.173,173,203,114
+107361,Loyola Marymount,After_DREB_from_freethrow_Miss,1.15,133,153,81
+107361,Loyola Marymount,After_DREB_from_3pt_Miss,1.072,250,268,131
+107361,Loyola Marymount,After_Made_2pt,0.962,583,561,303
+107361,Loyola Marymount,After_Made_3pt,0.954,219,209,105
+107361,Loyola Marymount,After_DREB_from_2pt_Miss,0.953,402,383,200
+107361,Loyola Marymount,After_Made_FT,0.952,269,256,149
+107361,Loyola Marymount,After_Dead_Ball_Turnover,0.941,135,127,66
+108017,Maine,After_Live_Ball_Turnover,1.169,284,332,179
+108017,Maine,After_DREB_from_2pt_Miss,1.103,340,375,197
+108017,Maine,After_Dead_Ball_Turnover,1.102,147,162,83
+108017,Maine,After_DREB_from_3pt_Miss,1.033,240,248,128
+108017,Maine,After_DREB_from_freethrow_Miss,0.976,125,122,74
+108017,Maine,After_Made_2pt,0.947,571,541,287
+108017,Maine,After_Made_FT,0.898,254,228,134
+108017,Maine,After_Made_3pt,0.812,213,173,88
+108144,Manhattan,After_DREB_from_freethrow_Miss,1.195,128,153,84
+108144,Manhattan,After_Made_FT,1.13,246,278,177
+108144,Manhattan,After_Made_3pt,1.114,254,283,149
+108144,Manhattan,After_Live_Ball_Turnover,1.105,190,210,120
+108144,Manhattan,After_DREB_from_3pt_Miss,1.08,251,271,138
+108144,Manhattan,After_DREB_from_2pt_Miss,1.049,365,383,191
+108144,Manhattan,After_Made_2pt,1.032,570,588,316
+108144,Manhattan,After_Dead_Ball_Turnover,0.927,109,101,50
+108251,Marist,After_DREB_from_2pt_Miss,1.023,391,400,197
+108251,Marist,After_Made_3pt,1.016,191,194,102
+108251,Marist,After_Live_Ball_Turnover,1,168,168,84
+108251,Marist,After_Made_2pt,0.98,455,446,234
+108251,Marist,After_DREB_from_freethrow_Miss,0.957,116,111,61
+108251,Marist,After_DREB_from_3pt_Miss,0.949,237,225,109
+108251,Marist,After_Made_FT,0.908,273,248,147
+108251,Marist,After_Dead_Ball_Turnover,0.856,125,107,50
+108266,Marquette,After_Live_Ball_Turnover,1.279,305,390,203
+108266,Marquette,After_DREB_from_2pt_Miss,1.22,373,455,222
+108266,Marquette,After_DREB_from_3pt_Miss,1.065,275,293,148
+108266,Marquette,After_Made_3pt,1.054,240,253,125
+108266,Marquette,After_DREB_from_freethrow_Miss,1.036,139,144,74
+108266,Marquette,After_Made_2pt,1.022,595,608,314
+108266,Marquette,After_Dead_Ball_Turnover,1.013,157,159,80
+108266,Marquette,After_Made_FT,0.951,304,289,168
+108274,Marshall,After_Dead_Ball_Turnover,1.164,152,177,88
+108274,Marshall,After_Live_Ball_Turnover,1.088,193,210,111
+108274,Marshall,After_DREB_from_3pt_Miss,1.08,249,269,142
+108274,Marshall,After_Made_3pt,1.059,186,197,106
+108274,Marshall,After_Made_2pt,1.02,589,601,329
+108274,Marshall,After_DREB_from_2pt_Miss,1.013,377,382,204
+108274,Marshall,After_DREB_from_freethrow_Miss,0.966,145,140,72
+108274,Marshall,After_Made_FT,0.942,342,322,204
+108322,Maryland,After_Live_Ball_Turnover,1.32,284,375,202
+108322,Maryland,After_Made_FT,1.168,285,333,208
+108322,Maryland,After_DREB_from_freethrow_Miss,1.165,158,184,95
+108322,Maryland,After_DREB_from_2pt_Miss,1.123,464,521,272
+108322,Maryland,After_DREB_from_3pt_Miss,1.109,303,336,188
+108322,Maryland,After_Dead_Ball_Turnover,1.073,192,206,107
+108322,Maryland,After_Made_3pt,1.068,236,252,132
+108322,Maryland,After_Made_2pt,1.062,650,690,372
+108355,Massachusetts,After_Live_Ball_Turnover,1.134,239,271,147
+108355,Massachusetts,After_Made_3pt,1.053,247,260,141
+108355,Massachusetts,After_DREB_from_freethrow_Miss,1.051,138,145,80
+108355,Massachusetts,After_DREB_from_3pt_Miss,1.033,270,279,150
+108355,Massachusetts,After_Dead_Ball_Turnover,1.031,130,134,77
+108355,Massachusetts,After_Made_FT,0.994,344,342,217
+108355,Massachusetts,After_Made_2pt,0.923,557,514,285
+108355,Massachusetts,After_DREB_from_2pt_Miss,0.798,367,293,159
+108449,McNeese St.,After_Live_Ball_Turnover,1.224,290,355,188
+108449,McNeese St.,After_DREB_from_2pt_Miss,1.183,356,421,215
+108449,McNeese St.,After_Made_2pt,1.165,448,522,294
+108449,McNeese St.,After_DREB_from_3pt_Miss,1.111,306,340,177
+108449,McNeese St.,After_Dead_Ball_Turnover,1.096,146,160,88
+108449,McNeese St.,After_DREB_from_freethrow_Miss,1.015,137,139,74
+108449,McNeese St.,After_Made_FT,0.942,278,262,171
+108449,McNeese St.,After_Made_3pt,0.912,274,250,127
+108530,Memphis,After_Live_Ball_Turnover,1.343,271,364,195
+108530,Memphis,After_Dead_Ball_Turnover,1.247,174,217,118
+108530,Memphis,After_Made_FT,1.092,337,368,234
+108530,Memphis,After_Made_3pt,1.057,281,297,159
+108530,Memphis,After_DREB_from_2pt_Miss,1.048,414,434,227
+108530,Memphis,After_Made_2pt,1.041,607,632,356
+108530,Memphis,After_DREB_from_3pt_Miss,1.019,311,317,175
+108530,Memphis,After_DREB_from_freethrow_Miss,0.882,161,142,79
+108568,Mercer,After_Live_Ball_Turnover,1.113,222,247,126
+108568,Mercer,After_DREB_from_3pt_Miss,1.084,251,272,144
+108568,Mercer,After_DREB_from_freethrow_Miss,1.059,135,143,73
+108568,Mercer,After_Dead_Ball_Turnover,1.044,113,118,60
+108568,Mercer,After_Made_2pt,0.966,472,456,256
+108568,Mercer,After_Made_3pt,0.958,283,271,136
+108568,Mercer,After_DREB_from_2pt_Miss,0.934,392,366,184
+108568,Mercer,After_Made_FT,0.826,287,237,141
+108591,,After_Live_Ball_Turnover,1.168,185,216,118
+108591,,After_Made_3pt,1.019,208,212,107
+108591,,After_DREB_from_2pt_Miss,1.014,281,285,151
+108591,,After_Dead_Ball_Turnover,0.964,167,161,86
+108591,,After_DREB_from_freethrow_Miss,0.963,80,77,41
+108591,,After_DREB_from_3pt_Miss,0.929,183,170,86
+108591,,After_Made_2pt,0.915,493,451,253
+108591,,After_Made_FT,0.9,290,261,165
+108603,Merrimack,After_DREB_from_freethrow_Miss,1.219,96,117,54
+108603,Merrimack,After_Made_3pt,1.063,207,220,112
+108603,Merrimack,After_DREB_from_3pt_Miss,0.983,234,230,115
+108603,Merrimack,After_Made_2pt,0.978,552,540,276
+108603,Merrimack,After_DREB_from_2pt_Miss,0.976,370,361,173
+108603,Merrimack,After_Made_FT,0.959,266,255,153
+108603,Merrimack,After_Live_Ball_Turnover,0.946,313,296,152
+108603,Merrimack,After_Dead_Ball_Turnover,0.825,160,132,75
+108687,Miami FL,After_Live_Ball_Turnover,1.192,198,236,125
+108687,Miami FL,After_DREB_from_2pt_Miss,1.159,328,380,194
+108687,Miami FL,After_DREB_from_freethrow_Miss,1.1,120,132,69
+108687,Miami FL,After_DREB_from_3pt_Miss,1.089,236,257,133
+108687,Miami FL,After_Made_2pt,1.057,617,652,354
+108687,Miami FL,After_Dead_Ball_Turnover,1.018,109,111,56
+108687,Miami FL,After_Made_3pt,1,291,291,145
+108687,Miami FL,After_Made_FT,0.8,275,220,138
+108691,Miami OH,After_Dead_Ball_Turnover,1.187,166,197,101
+108691,Miami OH,After_Live_Ball_Turnover,1.161,242,281,136
+108691,Miami OH,After_Made_2pt,1.08,578,624,322
+108691,Miami OH,After_DREB_from_3pt_Miss,1.079,277,299,149
+108691,Miami OH,After_DREB_from_freethrow_Miss,1.058,137,145,70
+108691,Miami OH,After_Made_3pt,1.024,249,255,130
+108691,Miami OH,After_DREB_from_2pt_Miss,0.973,370,360,177
+108691,Miami OH,After_Made_FT,0.962,312,300,180
+108727,Michigan,After_DREB_from_3pt_Miss,1.153,346,399,208
+108727,Michigan,After_Live_Ball_Turnover,1.136,198,225,125
+108727,Michigan,After_Dead_Ball_Turnover,1.102,197,217,112
+108727,Michigan,After_DREB_from_2pt_Miss,1.091,474,517,261
+108727,Michigan,After_Made_2pt,1.069,656,701,380
+108727,Michigan,After_DREB_from_freethrow_Miss,1.021,193,197,113
+108727,Michigan,After_Made_3pt,0.975,282,275,149
+108727,Michigan,After_Made_FT,0.966,348,336,217
+108784,Michigan St.,After_Live_Ball_Turnover,1.296,196,254,133
+108784,Michigan St.,After_DREB_from_freethrow_Miss,1.165,182,212,120
+108784,Michigan St.,After_DREB_from_3pt_Miss,1.125,328,369,200
+108784,Michigan St.,After_Dead_Ball_Turnover,1.089,191,208,109
+108784,Michigan St.,After_Made_FT,1.078,358,386,254
+108784,Michigan St.,After_Made_3pt,1.045,246,257,139
+108784,Michigan St.,After_DREB_from_2pt_Miss,1.04,522,543,315
+108784,Michigan St.,After_Made_2pt,0.994,630,626,369
+108892,Middle Tennessee,After_Made_3pt,1.218,220,268,135
+108892,Middle Tennessee,After_Live_Ball_Turnover,1.145,200,229,116
+108892,Middle Tennessee,After_DREB_from_2pt_Miss,1.052,442,465,252
+108892,Middle Tennessee,After_DREB_from_freethrow_Miss,1.049,144,151,81
+108892,Middle Tennessee,After_Dead_Ball_Turnover,1,144,144,74
+108892,Middle Tennessee,After_DREB_from_3pt_Miss,0.985,259,255,138
+108892,Middle Tennessee,After_Made_2pt,0.958,626,600,317
+108892,Middle Tennessee,After_Made_FT,0.869,321,279,175
+109029,Milwaukee,After_Live_Ball_Turnover,1.27,222,282,148
+109029,Milwaukee,After_DREB_from_freethrow_Miss,1.083,132,143,85
+109029,Milwaukee,After_DREB_from_2pt_Miss,1.073,355,381,205
+109029,Milwaukee,After_Dead_Ball_Turnover,1.073,137,147,83
+109029,Milwaukee,After_Made_2pt,1.069,550,588,327
+109029,Milwaukee,After_DREB_from_3pt_Miss,1.065,246,262,149
+109029,Milwaukee,After_Made_3pt,0.982,223,219,116
+109029,Milwaukee,After_Made_FT,0.874,294,257,170
+109064,Minnesota,After_DREB_from_2pt_Miss,1.164,365,425,215
+109064,Minnesota,After_Dead_Ball_Turnover,1.117,128,143,76
+109064,Minnesota,After_Live_Ball_Turnover,1.062,193,205,114
+109064,Minnesota,After_DREB_from_3pt_Miss,0.992,248,246,124
+109064,Minnesota,After_Made_3pt,0.972,212,206,108
+109064,Minnesota,After_Made_FT,0.96,301,289,169
+109064,Minnesota,After_DREB_from_freethrow_Miss,0.925,134,124,71
+109064,Minnesota,After_Made_2pt,0.903,578,522,288
+109218,Mississippi St.,After_Dead_Ball_Turnover,1.168,119,139,70
+109218,Mississippi St.,After_DREB_from_2pt_Miss,1.149,404,464,239
+109218,Mississippi St.,After_Live_Ball_Turnover,1.129,310,350,189
+109218,Mississippi St.,After_DREB_from_freethrow_Miss,1.122,156,175,93
+109218,Mississippi St.,After_Made_3pt,1.1,310,341,172
+109218,Mississippi St.,After_DREB_from_3pt_Miss,1.065,293,312,163
+109218,Mississippi St.,After_Made_2pt,1.009,555,560,303
+109218,Mississippi St.,After_Made_FT,0.98,350,343,207
+109226,Mississippi Valley St.,After_Live_Ball_Turnover,1.025,158,162,86
+109226,Mississippi Valley St.,After_DREB_from_freethrow_Miss,0.965,86,83,40
+109226,Mississippi Valley St.,After_DREB_from_2pt_Miss,0.856,278,238,130
+109226,Mississippi Valley St.,After_DREB_from_3pt_Miss,0.847,196,166,91
+109226,Mississippi Valley St.,After_Dead_Ball_Turnover,0.805,118,95,51
+109226,Mississippi Valley St.,After_Made_FT,0.72,307,221,127
+109226,Mississippi Valley St.,After_Made_2pt,0.621,589,366,217
+109226,Mississippi Valley St.,After_Made_3pt,0.595,232,138,74
+109229,Missouri,After_Live_Ball_Turnover,1.324,318,421,221
+109229,Missouri,After_DREB_from_freethrow_Miss,1.287,122,157,89
+109229,Missouri,After_Made_FT,1.271,365,464,308
+109229,Missouri,After_DREB_from_3pt_Miss,1.193,244,291,158
+109229,Missouri,After_Made_3pt,1.101,247,272,147
+109229,Missouri,After_Made_2pt,1.079,620,669,371
+109229,Missouri,After_DREB_from_2pt_Miss,1.026,417,428,236
+109229,Missouri,After_Dead_Ball_Turnover,0.931,145,135,75
+109282,Missouri St.,After_Made_3pt,1.116,225,251,125
+109282,Missouri St.,After_DREB_from_3pt_Miss,1.035,231,239,133
+109282,Missouri St.,After_Dead_Ball_Turnover,1.033,152,157,82
+109282,Missouri St.,After_Live_Ball_Turnover,1.023,213,218,109
+109282,Missouri St.,After_DREB_from_2pt_Miss,1.003,317,318,161
+109282,Missouri St.,After_DREB_from_freethrow_Miss,0.937,111,104,55
+109282,Missouri St.,After_Made_2pt,0.89,526,468,259
+109282,Missouri St.,After_Made_FT,0.794,321,255,157
+109433,Monmouth,After_Live_Ball_Turnover,1.267,195,247,129
+109433,Monmouth,After_Made_FT,0.994,346,344,225
+109433,Monmouth,After_DREB_from_3pt_Miss,0.984,257,253,146
+109433,Monmouth,After_Made_3pt,0.981,268,263,146
+109433,Monmouth,After_Made_2pt,0.966,585,565,311
+109433,Monmouth,After_DREB_from_2pt_Miss,0.954,370,353,193
+109433,Monmouth,After_Dead_Ball_Turnover,0.924,157,145,77
+109433,Monmouth,After_DREB_from_freethrow_Miss,0.907,140,127,66
+109470,Montana,After_Live_Ball_Turnover,1.242,194,241,124
+109470,Montana,After_DREB_from_3pt_Miss,1.104,240,265,134
+109470,Montana,After_Made_3pt,1.05,220,231,119
+109470,Montana,After_Made_2pt,1.037,649,673,382
+109470,Montana,After_DREB_from_2pt_Miss,1.036,389,403,208
+109470,Montana,After_DREB_from_freethrow_Miss,1.023,129,132,80
+109470,Montana,After_Dead_Ball_Turnover,1,133,133,69
+109470,Montana,After_Made_FT,0.99,313,310,193
+109473,Montana St.,After_Live_Ball_Turnover,1.276,196,250,131
+109473,Montana St.,After_DREB_from_2pt_Miss,1.106,377,417,210
+109473,Montana St.,After_DREB_from_freethrow_Miss,1.097,124,136,74
+109473,Montana St.,After_Dead_Ball_Turnover,1.043,116,121,62
+109473,Montana St.,After_DREB_from_3pt_Miss,1.011,266,269,141
+109473,Montana St.,After_Made_2pt,1.006,638,642,343
+109473,Montana St.,After_Made_3pt,0.898,177,159,88
+109473,Montana St.,After_Made_FT,0.809,314,254,149
+109548,Morehead St.,After_Live_Ball_Turnover,1.078,153,165,98
+109548,Morehead St.,After_Dead_Ball_Turnover,0.981,106,104,55
+109548,Morehead St.,After_Made_FT,0.951,285,271,170
+109548,Morehead St.,After_Made_2pt,0.94,531,499,283
+109548,Morehead St.,After_DREB_from_3pt_Miss,0.912,251,229,125
+109548,Morehead St.,After_DREB_from_2pt_Miss,0.908,347,315,171
+109548,Morehead St.,After_Made_3pt,0.879,182,160,78
+109548,Morehead St.,After_DREB_from_freethrow_Miss,0.833,114,95,55
+109556,Morgan St.,After_Live_Ball_Turnover,1.168,161,188,108
+109556,Morgan St.,After_Dead_Ball_Turnover,1.107,159,176,95
+109556,Morgan St.,After_DREB_from_freethrow_Miss,1.073,123,132,77
+109556,Morgan St.,After_DREB_from_3pt_Miss,1.05,219,230,127
+109556,Morgan St.,After_Made_3pt,0.963,215,207,119
+109556,Morgan St.,After_Made_FT,0.962,315,303,196
+109556,Morgan St.,After_DREB_from_2pt_Miss,0.946,299,283,156
+109556,Morgan St.,After_Made_2pt,0.912,567,517,300
+109724,Mount St. Mary's,After_DREB_from_freethrow_Miss,1.101,148,163,95
+109724,Mount St. Mary's,After_Live_Ball_Turnover,1.054,205,216,117
+109724,Mount St. Mary's,After_Dead_Ball_Turnover,1.034,149,154,76
+109724,Mount St. Mary's,After_Made_3pt,1.023,306,313,159
+109724,Mount St. Mary's,After_DREB_from_3pt_Miss,1.003,313,314,161
+109724,Mount St. Mary's,After_Made_2pt,0.983,575,565,302
+109724,Mount St. Mary's,After_DREB_from_2pt_Miss,0.926,485,449,226
+109724,Mount St. Mary's,After_Made_FT,0.79,281,222,144
+109768,Murray St.,After_DREB_from_freethrow_Miss,1.212,137,166,93
+109768,Murray St.,After_Made_FT,1.128,313,353,217
+109768,Murray St.,After_Live_Ball_Turnover,1.059,202,214,119
+109768,Murray St.,After_DREB_from_3pt_Miss,1.043,258,269,141
+109768,Murray St.,After_DREB_from_2pt_Miss,1.017,362,368,196
+109768,Murray St.,After_Dead_Ball_Turnover,0.959,147,141,77
+109768,Murray St.,After_Made_2pt,0.912,623,568,328
+109768,Murray St.,After_Made_3pt,0.872,180,157,91
+109938,NJIT,After_Live_Ball_Turnover,1.093,140,153,87
+109938,NJIT,After_DREB_from_3pt_Miss,1.017,238,242,123
+109938,NJIT,After_DREB_from_2pt_Miss,0.98,352,345,178
+109938,NJIT,After_DREB_from_freethrow_Miss,0.926,136,126,71
+109938,NJIT,After_Made_3pt,0.906,191,173,91
+109938,NJIT,After_Dead_Ball_Turnover,0.904,125,113,57
+109938,NJIT,After_Made_FT,0.881,319,281,168
+109938,NJIT,After_Made_2pt,0.805,590,475,253
+110165,Navy,After_Made_3pt,1.099,262,288,154
+110165,Navy,After_Dead_Ball_Turnover,1.038,160,166,84
+110165,Navy,After_DREB_from_freethrow_Miss,1.032,126,130,76
+110165,Navy,After_DREB_from_3pt_Miss,1.026,268,275,140
+110165,Navy,After_Made_2pt,1.011,565,571,318
+110165,Navy,After_DREB_from_2pt_Miss,0.99,401,397,204
+110165,Navy,After_Live_Ball_Turnover,0.938,210,197,114
+110165,Navy,After_Made_FT,0.893,308,275,178
+110202,Nebraska,After_Live_Ball_Turnover,1.163,251,292,154
+110202,Nebraska,After_DREB_from_3pt_Miss,1.073,315,338,180
+110202,Nebraska,After_DREB_from_freethrow_Miss,1.073,150,161,89
+110202,Nebraska,After_Made_FT,1.053,282,297,189
+110202,Nebraska,After_Made_2pt,1.052,576,606,344
+110202,Nebraska,After_Made_3pt,1.046,329,344,182
+110202,Nebraska,After_DREB_from_2pt_Miss,0.998,451,450,241
+110202,Nebraska,After_Dead_Ball_Turnover,0.976,165,161,86
+110283,Nevada,After_Made_2pt,1.11,446,495,277
+110283,Nevada,After_Made_FT,1.072,305,327,199
+110283,Nevada,After_Dead_Ball_Turnover,1.067,165,176,91
+110283,Nevada,After_Made_3pt,1.047,257,269,151
+110283,Nevada,After_DREB_from_2pt_Miss,1.041,369,384,217
+110283,Nevada,After_DREB_from_3pt_Miss,1.029,239,246,128
+110283,Nevada,After_Live_Ball_Turnover,1.021,188,192,97
+110283,Nevada,After_DREB_from_freethrow_Miss,0.894,123,110,58
+110322,New Hampshire,After_DREB_from_freethrow_Miss,1.087,115,125,69
+110322,New Hampshire,After_Live_Ball_Turnover,1.058,172,182,88
+110322,New Hampshire,After_DREB_from_3pt_Miss,0.957,231,221,116
+110322,New Hampshire,After_Made_2pt,0.918,597,548,280
+110322,New Hampshire,After_Made_FT,0.871,279,243,143
+110322,New Hampshire,After_Made_3pt,0.853,238,203,104
+110322,New Hampshire,After_DREB_from_2pt_Miss,0.841,347,292,144
+110322,New Hampshire,After_Dead_Ball_Turnover,0.826,155,128,63
+110345,New Mexico,After_Live_Ball_Turnover,1.225,289,354,192
+110345,New Mexico,After_Made_FT,1.134,306,347,207
+110345,New Mexico,After_DREB_from_3pt_Miss,1.133,301,341,188
+110345,New Mexico,After_Made_2pt,1.046,587,614,355
+110345,New Mexico,After_Dead_Ball_Turnover,1.022,180,184,96
+110345,New Mexico,After_DREB_from_freethrow_Miss,1,172,172,95
+110345,New Mexico,After_Made_3pt,0.945,256,242,132
+110345,New Mexico,After_DREB_from_2pt_Miss,0.944,443,418,228
+110358,New Mexico St.,After_Live_Ball_Turnover,1.176,165,194,106
+110358,New Mexico St.,After_Dead_Ball_Turnover,1.17,106,124,61
+110358,New Mexico St.,After_DREB_from_3pt_Miss,1.084,238,258,132
+110358,New Mexico St.,After_Made_3pt,0.99,203,201,106
+110358,New Mexico St.,After_DREB_from_2pt_Miss,0.962,367,353,189
+110358,New Mexico St.,After_Made_2pt,0.958,449,430,242
+110358,New Mexico St.,After_DREB_from_freethrow_Miss,0.95,121,115,66
+110358,New Mexico St.,After_Made_FT,0.915,307,281,176
+110361,New Orleans,After_Live_Ball_Turnover,1.235,226,279,150
+110361,New Orleans,After_DREB_from_freethrow_Miss,0.964,112,108,59
+110361,New Orleans,After_DREB_from_2pt_Miss,0.962,343,330,173
+110361,New Orleans,After_DREB_from_3pt_Miss,0.942,274,258,143
+110361,New Orleans,After_Made_2pt,0.874,629,550,310
+110361,New Orleans,After_Made_FT,0.846,272,230,156
+110361,New Orleans,After_Made_3pt,0.82,306,251,133
+110361,New Orleans,After_Dead_Ball_Turnover,0.788,113,89,46
+110546,Niagara,After_Live_Ball_Turnover,1.071,183,196,106
+110546,Niagara,After_Made_2pt,1.043,529,552,287
+110546,Niagara,After_Dead_Ball_Turnover,1.015,131,133,65
+110546,Niagara,After_DREB_from_3pt_Miss,1.013,234,237,125
+110546,Niagara,After_DREB_from_freethrow_Miss,0.971,105,102,61
+110546,Niagara,After_Made_FT,0.969,262,254,151
+110546,Niagara,After_Made_3pt,0.962,234,225,107
+110546,Niagara,After_DREB_from_2pt_Miss,0.903,352,318,167
+110561,Nicholls St.,After_Made_3pt,1.155,200,231,118
+110561,Nicholls St.,After_Live_Ball_Turnover,1.073,218,234,128
+110561,Nicholls St.,After_DREB_from_3pt_Miss,1.065,279,297,157
+110561,Nicholls St.,After_DREB_from_freethrow_Miss,1,121,121,65
+110561,Nicholls St.,After_Dead_Ball_Turnover,1,116,116,60
+110561,Nicholls St.,After_Made_FT,1,314,314,191
+110561,Nicholls St.,After_DREB_from_2pt_Miss,0.989,360,356,182
+110561,Nicholls St.,After_Made_2pt,0.882,550,485,265
+110677,Norfolk St.,After_Live_Ball_Turnover,1.208,207,250,141
+110677,Norfolk St.,After_Made_3pt,1.124,267,300,164
+110677,Norfolk St.,After_DREB_from_3pt_Miss,1.066,242,258,143
+110677,Norfolk St.,After_Dead_Ball_Turnover,1.055,181,191,105
+110677,Norfolk St.,After_Made_2pt,1.047,515,539,322
+110677,Norfolk St.,After_DREB_from_2pt_Miss,1.043,374,390,216
+110677,Norfolk St.,After_Made_FT,1.003,332,333,211
+110677,Norfolk St.,After_DREB_from_freethrow_Miss,0.942,121,114,70
+110698,North Alabama,After_Live_Ball_Turnover,1.206,233,281,149
+110698,North Alabama,After_DREB_from_3pt_Miss,1.193,275,328,170
+110698,North Alabama,After_DREB_from_2pt_Miss,1.165,394,459,240
+110698,North Alabama,After_Dead_Ball_Turnover,1.149,114,131,68
+110698,North Alabama,After_Made_2pt,1.073,548,588,321
+110698,North Alabama,After_Made_3pt,1.022,270,276,140
+110698,North Alabama,After_Made_FT,1.008,257,259,159
+110698,North Alabama,After_DREB_from_freethrow_Miss,1,143,143,83
+110715,North Carolina,After_Live_Ball_Turnover,1.317,221,291,160
+110715,North Carolina,After_DREB_from_freethrow_Miss,1.149,174,200,111
+110715,North Carolina,After_DREB_from_3pt_Miss,1.137,321,365,193
+110715,North Carolina,After_Made_3pt,1.121,290,325,166
+110715,North Carolina,After_DREB_from_2pt_Miss,1.052,500,526,267
+110715,North Carolina,After_Made_FT,1.046,368,385,247
+110715,North Carolina,After_Dead_Ball_Turnover,1.031,160,165,85
+110715,North Carolina,After_Made_2pt,1.03,690,711,396
+110718,North Carolina A&T,After_Dead_Ball_Turnover,1.045,110,115,63
+110718,North Carolina A&T,After_Live_Ball_Turnover,0.988,173,171,88
+110718,North Carolina A&T,After_Made_2pt,0.949,552,524,284
+110718,North Carolina A&T,After_DREB_from_2pt_Miss,0.925,348,322,169
+110718,North Carolina A&T,After_Made_FT,0.919,272,250,148
+110718,North Carolina A&T,After_DREB_from_3pt_Miss,0.912,238,217,121
+110718,North Carolina A&T,After_DREB_from_freethrow_Miss,0.908,131,119,65
+110718,North Carolina A&T,After_Made_3pt,0.892,232,207,111
+110721,North Carolina Central,After_Live_Ball_Turnover,1.147,211,242,137
+110721,North Carolina Central,After_DREB_from_3pt_Miss,1.108,176,195,101
+110721,North Carolina Central,After_DREB_from_2pt_Miss,1.099,284,312,170
+110721,North Carolina Central,After_DREB_from_freethrow_Miss,1.087,92,100,59
+110721,North Carolina Central,After_Made_FT,0.981,365,358,229
+110721,North Carolina Central,After_Made_2pt,0.951,632,601,336
+110721,North Carolina Central,After_Dead_Ball_Turnover,0.948,193,183,96
+110721,North Carolina Central,After_Made_3pt,0.806,175,141,76
+110723,North Carolina St.,After_Live_Ball_Turnover,1.14,200,228,126
+110723,North Carolina St.,After_DREB_from_freethrow_Miss,1.109,119,132,75
+110723,North Carolina St.,After_Dead_Ball_Turnover,1.094,159,174,88
+110723,North Carolina St.,After_Made_FT,1.081,296,320,201
+110723,North Carolina St.,After_DREB_from_2pt_Miss,1.018,332,338,170
+110723,North Carolina St.,After_Made_3pt,1.01,193,195,94
+110723,North Carolina St.,After_DREB_from_3pt_Miss,0.942,223,210,108
+110723,North Carolina St.,After_Made_2pt,0.924,590,545,316
+110752,North Dakota,After_DREB_from_freethrow_Miss,1.172,128,150,83
+110752,North Dakota,After_Dead_Ball_Turnover,1.075,147,158,78
+110752,North Dakota,After_Live_Ball_Turnover,1.075,160,172,91
+110752,North Dakota,After_DREB_from_3pt_Miss,1.053,227,239,123
+110752,North Dakota,After_DREB_from_2pt_Miss,1.051,350,368,198
+110752,North Dakota,After_Made_3pt,1.03,270,278,151
+110752,North Dakota,After_Made_FT,1.028,323,332,200
+110752,North Dakota,After_Made_2pt,0.956,607,580,313
+110759,North Dakota St.,After_Dead_Ball_Turnover,1.477,109,161,74
+110759,North Dakota St.,After_Live_Ball_Turnover,1.346,104,140,69
+110759,North Dakota St.,After_DREB_from_freethrow_Miss,1.269,108,137,73
+110759,North Dakota St.,After_DREB_from_3pt_Miss,1.246,252,314,157
+110759,North Dakota St.,After_Made_3pt,1.206,243,293,158
+110759,North Dakota St.,After_DREB_from_2pt_Miss,1.157,383,443,213
+110759,North Dakota St.,After_Made_FT,1.023,264,270,170
+110759,North Dakota St.,After_Made_2pt,0.982,566,556,281
+110768,North Florida,After_Live_Ball_Turnover,1.172,186,218,101
+110768,North Florida,After_DREB_from_2pt_Miss,1.136,345,392,181
+110768,North Florida,After_DREB_from_3pt_Miss,1.079,241,260,132
+110768,North Florida,After_Dead_Ball_Turnover,1.078,129,139,69
+110768,North Florida,After_Made_2pt,1.061,738,783,378
+110768,North Florida,After_Made_FT,0.967,304,294,168
+110768,North Florida,After_DREB_from_freethrow_Miss,0.954,131,125,58
+110768,North Florida,After_Made_3pt,0.949,217,206,101
+110841,North Texas,After_Live_Ball_Turnover,1.217,249,303,156
+110841,North Texas,After_Made_3pt,1.091,198,216,113
+110841,North Texas,After_Made_2pt,1.074,501,538,302
+110841,North Texas,After_DREB_from_3pt_Miss,1.039,257,267,133
+110841,North Texas,After_Made_FT,1.03,329,339,222
+110841,North Texas,After_DREB_from_2pt_Miss,0.962,393,378,204
+110841,North Texas,After_DREB_from_freethrow_Miss,0.947,114,108,63
+110841,North Texas,After_Dead_Ball_Turnover,0.947,131,124,68
+110863,Northeastern,After_Live_Ball_Turnover,1.248,242,302,156
+110863,Northeastern,After_DREB_from_3pt_Miss,1.149,275,316,153
+110863,Northeastern,After_DREB_from_2pt_Miss,1.042,356,371,190
+110863,Northeastern,After_Made_2pt,0.98,588,576,305
+110863,Northeastern,After_DREB_from_freethrow_Miss,0.975,120,117,61
+110863,Northeastern,After_Made_3pt,0.964,222,214,115
+110863,Northeastern,After_Dead_Ball_Turnover,0.952,124,118,61
+110863,Northeastern,After_Made_FT,0.75,288,216,144
+110879,Northern Arizona,After_Live_Ball_Turnover,1.174,167,196,99
+110879,Northern Arizona,After_DREB_from_freethrow_Miss,1.172,116,136,71
+110879,Northern Arizona,After_DREB_from_3pt_Miss,1.139,274,312,160
+110879,Northern Arizona,After_DREB_from_2pt_Miss,1.088,342,372,193
+110879,Northern Arizona,After_Made_3pt,0.982,227,223,113
+110879,Northern Arizona,After_Made_FT,0.967,274,265,154
+110879,Northern Arizona,After_Made_2pt,0.957,557,533,277
+110879,Northern Arizona,After_Dead_Ball_Turnover,0.88,125,110,61
+110888,Northern Colorado,After_Dead_Ball_Turnover,1.207,145,175,91
+110888,Northern Colorado,After_DREB_from_3pt_Miss,1.167,282,329,168
+110888,Northern Colorado,After_DREB_from_2pt_Miss,1.139,411,468,231
+110888,Northern Colorado,After_Made_2pt,1.105,621,686,380
+110888,Northern Colorado,After_Made_3pt,1.09,221,241,122
+110888,Northern Colorado,After_Live_Ball_Turnover,1.042,189,197,111
+110888,Northern Colorado,After_DREB_from_freethrow_Miss,0.969,127,123,66
+110888,Northern Colorado,After_Made_FT,0.954,328,313,190
+110893,Northern Illinois,After_Live_Ball_Turnover,1.051,157,165,87
+110893,Northern Illinois,After_DREB_from_2pt_Miss,0.96,350,336,167
+110893,Northern Illinois,After_Dead_Ball_Turnover,0.924,158,146,68
+110893,Northern Illinois,After_DREB_from_freethrow_Miss,0.904,115,104,53
+110893,Northern Illinois,After_Made_FT,0.892,362,323,197
+110893,Northern Illinois,After_DREB_from_3pt_Miss,0.862,217,187,97
+110893,Northern Illinois,After_Made_2pt,0.852,514,438,228
+110893,Northern Illinois,After_Made_3pt,0.804,230,185,96
+110903,Northern Kentucky,After_Live_Ball_Turnover,1.144,222,254,133
+110903,Northern Kentucky,After_Dead_Ball_Turnover,1.131,153,173,79
+110903,Northern Kentucky,After_Made_FT,1.057,265,280,159
+110903,Northern Kentucky,After_DREB_from_2pt_Miss,1.019,318,324,171
+110903,Northern Kentucky,After_DREB_from_freethrow_Miss,1.017,116,118,63
+110903,Northern Kentucky,After_Made_3pt,0.973,255,248,132
+110903,Northern Kentucky,After_DREB_from_3pt_Miss,0.97,203,197,108
+110903,Northern Kentucky,After_Made_2pt,0.961,507,487,261
+110996,Northwestern,After_DREB_from_2pt_Miss,1.115,392,437,216
+110996,Northwestern,After_Live_Ball_Turnover,1.114,228,254,142
+110996,Northwestern,After_DREB_from_3pt_Miss,1.094,235,257,139
+110996,Northwestern,After_Dead_Ball_Turnover,1.059,187,198,97
+110996,Northwestern,After_Made_3pt,1.025,238,244,129
+110996,Northwestern,After_Made_2pt,0.987,538,531,303
+110996,Northwestern,After_DREB_from_freethrow_Miss,0.984,126,124,61
+110996,Northwestern,After_Made_FT,0.907,355,322,211
+111019,Northwestern St.,After_Live_Ball_Turnover,1.03,198,204,110
+111019,Northwestern St.,After_Dead_Ball_Turnover,1.008,120,121,63
+111019,Northwestern St.,After_Made_3pt,0.992,242,240,126
+111019,Northwestern St.,After_DREB_from_freethrow_Miss,0.972,107,104,58
+111019,Northwestern St.,After_DREB_from_3pt_Miss,0.955,245,234,123
+111019,Northwestern St.,After_Made_FT,0.951,287,273,171
+111019,Northwestern St.,After_Made_2pt,0.939,475,446,241
+111019,Northwestern St.,After_DREB_from_2pt_Miss,0.932,352,328,166
+111056,Notre Dame,After_DREB_from_freethrow_Miss,1.156,109,126,64
+111056,Notre Dame,After_Made_3pt,1.109,248,275,146
+111056,Notre Dame,After_DREB_from_3pt_Miss,1.048,311,326,164
+111056,Notre Dame,After_DREB_from_2pt_Miss,1.039,409,425,227
+111056,Notre Dame,After_Made_FT,1.029,306,315,201
+111056,Notre Dame,After_Dead_Ball_Turnover,1.016,129,131,73
+111056,Notre Dame,After_Made_2pt,0.992,608,603,323
+111056,Notre Dame,After_Live_Ball_Turnover,0.989,184,182,90
+111311,Oakland,After_Live_Ball_Turnover,1.121,215,241,129
+111311,Oakland,After_DREB_from_freethrow_Miss,1.099,121,133,73
+111311,Oakland,After_Dead_Ball_Turnover,1.055,127,134,75
+111311,Oakland,After_DREB_from_3pt_Miss,1.05,299,314,160
+111311,Oakland,After_Made_3pt,1.032,285,294,148
+111311,Oakland,After_DREB_from_2pt_Miss,1.017,343,349,180
+111311,Oakland,After_Made_2pt,1.009,568,573,306
+111311,Oakland,After_Made_FT,0.967,276,267,169
+111395,Ohio,After_Live_Ball_Turnover,1.242,223,277,146
+111395,Ohio,After_Made_3pt,1.076,225,242,130
+111395,Ohio,After_Made_FT,1.074,326,350,213
+111395,Ohio,After_Dead_Ball_Turnover,1.066,151,161,85
+111395,Ohio,After_Made_2pt,1.042,625,651,362
+111395,Ohio,After_DREB_from_freethrow_Miss,1.009,106,107,63
+111395,Ohio,After_DREB_from_3pt_Miss,0.996,285,284,140
+111395,Ohio,After_DREB_from_2pt_Miss,0.995,374,372,191
+111473,Ohio St.,After_DREB_from_2pt_Miss,1.186,376,446,230
+111473,Ohio St.,After_DREB_from_freethrow_Miss,1.173,150,176,92
+111473,Ohio St.,After_Made_3pt,1.151,212,244,120
+111473,Ohio St.,After_Dead_Ball_Turnover,1.134,157,178,101
+111473,Ohio St.,After_Live_Ball_Turnover,1.073,206,221,116
+111473,Ohio St.,After_Made_2pt,1.028,581,597,344
+111473,Ohio St.,After_DREB_from_3pt_Miss,1.02,246,251,130
+111473,Ohio St.,After_Made_FT,0.971,408,396,244
+111532,Oklahoma,After_Live_Ball_Turnover,1.351,265,358,195
+111532,Oklahoma,After_DREB_from_2pt_Miss,1.089,380,414,222
+111532,Oklahoma,After_Made_FT,1.082,379,410,264
+111532,Oklahoma,After_Dead_Ball_Turnover,1.046,151,158,78
+111532,Oklahoma,After_Made_2pt,1.032,633,653,352
+111532,Oklahoma,After_Made_3pt,1.032,252,260,149
+111532,Oklahoma,After_DREB_from_freethrow_Miss,1.026,153,157,92
+111532,Oklahoma,After_DREB_from_3pt_Miss,0.871,272,237,129
+111599,Oklahoma St.,After_Dead_Ball_Turnover,1.151,172,198,104
+111599,Oklahoma St.,After_Live_Ball_Turnover,1.117,317,354,192
+111599,Oklahoma St.,After_DREB_from_3pt_Miss,1.069,260,278,158
+111599,Oklahoma St.,After_DREB_from_2pt_Miss,0.962,417,401,212
+111599,Oklahoma St.,After_DREB_from_freethrow_Miss,0.957,163,156,92
+111599,Oklahoma St.,After_Made_FT,0.944,377,356,226
+111599,Oklahoma St.,After_Made_3pt,0.908,305,277,154
+111599,Oklahoma St.,After_Made_2pt,0.844,617,521,315
+111630,Old Dominion,After_Live_Ball_Turnover,1.055,182,192,103
+111630,Old Dominion,After_DREB_from_freethrow_Miss,1.042,119,124,70
+111630,Old Dominion,After_Made_3pt,1.031,228,235,126
+111630,Old Dominion,After_DREB_from_3pt_Miss,1.004,269,270,141
+111630,Old Dominion,After_DREB_from_2pt_Miss,0.99,387,383,199
+111630,Old Dominion,After_Dead_Ball_Turnover,0.971,139,135,75
+111630,Old Dominion,After_Made_FT,0.899,336,302,192
+111630,Old Dominion,After_Made_2pt,0.892,628,560,316
+111655,Mississippi,After_Live_Ball_Turnover,1.238,315,390,199
+111655,Mississippi,After_DREB_from_freethrow_Miss,1.121,157,176,98
+111655,Mississippi,After_Made_2pt,1.046,585,612,339
+111655,Mississippi,After_Made_FT,1.031,420,433,275
+111655,Mississippi,After_DREB_from_2pt_Miss,1.026,428,439,237
+111655,Mississippi,After_Made_3pt,0.989,283,280,139
+111655,Mississippi,After_DREB_from_3pt_Miss,0.986,277,273,144
+111655,Mississippi,After_Dead_Ball_Turnover,0.911,168,153,79
+111714,Nebraska Omaha,After_Live_Ball_Turnover,1.178,191,225,110
+111714,Nebraska Omaha,After_DREB_from_3pt_Miss,1.105,286,316,167
+111714,Nebraska Omaha,After_DREB_from_2pt_Miss,1.103,399,440,222
+111714,Nebraska Omaha,After_Made_3pt,1.1,299,329,185
+111714,Nebraska Omaha,After_Made_2pt,1.032,556,574,327
+111714,Nebraska Omaha,After_Dead_Ball_Turnover,1,129,129,65
+111714,Nebraska Omaha,After_DREB_from_freethrow_Miss,0.993,143,142,73
+111714,Nebraska Omaha,After_Made_FT,0.961,363,349,225
+111774,Oral Roberts,After_Made_FT,1.065,323,344,201
+111774,Oral Roberts,After_Live_Ball_Turnover,1.025,121,124,63
+111774,Oral Roberts,After_Made_3pt,1.019,215,219,120
+111774,Oral Roberts,After_DREB_from_2pt_Miss,1,266,266,138
+111774,Oral Roberts,After_DREB_from_freethrow_Miss,0.978,90,88,45
+111774,Oral Roberts,After_Made_2pt,0.958,518,496,272
+111774,Oral Roberts,After_Dead_Ball_Turnover,0.931,116,108,59
+111774,Oral Roberts,After_DREB_from_3pt_Miss,0.898,216,194,101
+111807,Oregon,After_Live_Ball_Turnover,1.359,251,341,173
+111807,Oregon,After_Made_FT,1.069,290,310,200
+111807,Oregon,After_Dead_Ball_Turnover,1.052,153,161,84
+111807,Oregon,After_Made_2pt,1.044,652,681,368
+111807,Oregon,After_DREB_from_3pt_Miss,1.039,310,322,166
+111807,Oregon,After_DREB_from_freethrow_Miss,1.025,162,166,95
+111807,Oregon,After_DREB_from_2pt_Miss,1.021,424,433,238
+111807,Oregon,After_Made_3pt,0.98,253,248,129
+111817,Oregon St.,After_Live_Ball_Turnover,1.273,198,252,134
+111817,Oregon St.,After_Made_3pt,1.209,254,307,169
+111817,Oregon St.,After_Made_2pt,1.139,524,597,339
+111817,Oregon St.,After_DREB_from_3pt_Miss,1.136,250,284,154
+111817,Oregon St.,After_DREB_from_2pt_Miss,1.088,385,419,221
+111817,Oregon St.,After_Made_FT,1.05,279,293,194
+111817,Oregon St.,After_Dead_Ball_Turnover,1.042,120,125,74
+111817,Oregon St.,After_DREB_from_freethrow_Miss,0.963,134,129,72
+111984,,After_DREB_from_2pt_Miss,1.8,5,9,6
+111984,,After_Dead_Ball_Turnover,0.909,11,10,5
+111984,,After_DREB_from_3pt_Miss,0.8,5,4,2
+111984,,After_Made_3pt,0.667,15,10,6
+111984,,After_Made_2pt,0.579,19,11,6
+111984,,After_Live_Ball_Turnover,0.5,4,2,1
+111984,,After_Made_FT,0.5,8,4,2
+111984,,After_DREB_from_freethrow_Miss,0,2,0,0
+112228,Pacific,After_DREB_from_3pt_Miss,1.11,228,253,134
+112228,Pacific,After_Live_Ball_Turnover,1.091,175,191,103
+112228,Pacific,After_DREB_from_freethrow_Miss,1.074,121,130,68
+112228,Pacific,After_Dead_Ball_Turnover,0.949,138,131,68
+112228,Pacific,After_Made_2pt,0.919,567,521,293
+112228,Pacific,After_Made_3pt,0.904,251,227,119
+112228,Pacific,After_DREB_from_2pt_Miss,0.869,388,337,188
+112228,Pacific,After_Made_FT,0.849,351,298,183
+112620,Penn St.,After_DREB_from_freethrow_Miss,1.189,122,145,75
+112620,Penn St.,After_Dead_Ball_Turnover,1.155,161,186,97
+112620,Penn St.,After_Made_2pt,1.136,574,652,368
+112620,Penn St.,After_Live_Ball_Turnover,1.116,250,279,149
+112620,Penn St.,After_DREB_from_2pt_Miss,1.059,370,392,218
+112620,Penn St.,After_DREB_from_3pt_Miss,1.053,262,276,141
+112620,Penn St.,After_Made_3pt,0.992,245,243,145
+112620,Penn St.,After_Made_FT,0.958,262,251,165
+112648,Penn,After_DREB_from_freethrow_Miss,1.177,96,113,56
+112648,Penn,After_Live_Ball_Turnover,1.063,126,134,63
+112648,Penn,After_Made_2pt,1.039,490,509,264
+112648,Penn,After_Dead_Ball_Turnover,0.98,98,96,49
+112648,Penn,After_Made_FT,0.977,221,216,133
+112648,Penn,After_DREB_from_2pt_Miss,0.965,316,305,150
+112648,Penn,After_Made_3pt,0.928,237,220,117
+112648,Penn,After_DREB_from_3pt_Miss,0.827,231,191,100
+112680,Pepperdine,After_Live_Ball_Turnover,1.251,203,254,134
+112680,Pepperdine,After_Dead_Ball_Turnover,1.133,143,162,86
+112680,Pepperdine,After_DREB_from_freethrow_Miss,1.083,132,143,74
+112680,Pepperdine,After_DREB_from_2pt_Miss,1.007,408,411,217
+112680,Pepperdine,After_Made_3pt,1.007,278,280,145
+112680,Pepperdine,After_DREB_from_3pt_Miss,0.946,296,280,147
+112680,Pepperdine,After_Made_2pt,0.938,681,639,351
+112680,Pepperdine,After_Made_FT,0.847,294,249,165
+112954,Pittsburgh,After_Live_Ball_Turnover,1.209,230,278,150
+112954,Pittsburgh,After_DREB_from_freethrow_Miss,1.189,111,132,71
+112954,Pittsburgh,After_DREB_from_2pt_Miss,1.156,353,408,210
+112954,Pittsburgh,After_Made_FT,1.149,289,332,205
+112954,Pittsburgh,After_Made_3pt,1.103,252,278,148
+112954,Pittsburgh,After_Dead_Ball_Turnover,1.022,137,140,77
+112954,Pittsburgh,After_Made_2pt,0.99,514,509,278
+112954,Pittsburgh,After_DREB_from_3pt_Miss,0.949,253,240,130
+113160,Portland,After_Dead_Ball_Turnover,1.091,132,144,68
+113160,Portland,After_DREB_from_freethrow_Miss,1.079,126,136,72
+113160,Portland,After_Live_Ball_Turnover,1.066,136,145,79
+113160,Portland,After_DREB_from_3pt_Miss,1.057,264,279,144
+113160,Portland,After_Made_2pt,1.049,610,640,343
+113160,Portland,After_Made_FT,1.023,213,218,145
+113160,Portland,After_DREB_from_2pt_Miss,0.924,357,330,179
+113160,Portland,After_Made_3pt,0.816,299,244,128
+113170,Portland St.,After_Live_Ball_Turnover,1.272,213,271,144
+113170,Portland St.,After_DREB_from_3pt_Miss,1.074,231,248,131
+113170,Portland St.,After_DREB_from_2pt_Miss,1.04,348,362,188
+113170,Portland St.,After_Made_2pt,0.994,514,511,278
+113170,Portland St.,After_Made_3pt,0.975,203,198,110
+113170,Portland St.,After_Dead_Ball_Turnover,0.906,159,144,84
+113170,Portland St.,After_DREB_from_freethrow_Miss,0.892,111,99,55
+113170,Portland St.,After_Made_FT,0.769,294,226,139
+113257,Prairie View A&M,After_Live_Ball_Turnover,1.177,249,293,161
+113257,Prairie View A&M,After_DREB_from_2pt_Miss,1.021,285,291,148
+113257,Prairie View A&M,After_Made_3pt,1.014,211,214,108
+113257,Prairie View A&M,After_DREB_from_freethrow_Miss,0.98,99,97,53
+113257,Prairie View A&M,After_Dead_Ball_Turnover,0.936,173,162,84
+113257,Prairie View A&M,After_Made_FT,0.89,365,325,209
+113257,Prairie View A&M,After_Made_2pt,0.877,701,615,342
+113257,Prairie View A&M,After_DREB_from_3pt_Miss,0.814,204,166,92
+113279,Presbyterian,After_Live_Ball_Turnover,1.253,190,238,123
+113279,Presbyterian,After_DREB_from_2pt_Miss,1.093,313,342,171
+113279,Presbyterian,After_DREB_from_freethrow_Miss,1.063,111,118,73
+113279,Presbyterian,After_DREB_from_3pt_Miss,1.059,239,253,135
+113279,Presbyterian,After_Dead_Ball_Turnover,0.979,145,142,76
+113279,Presbyterian,After_Made_FT,0.94,331,311,179
+113279,Presbyterian,After_Made_2pt,0.92,572,526,278
+113279,Presbyterian,After_Made_3pt,0.897,195,175,94
+113325,Princeton,After_DREB_from_freethrow_Miss,1.325,114,151,76
+113325,Princeton,After_Dead_Ball_Turnover,1.072,125,134,65
+113325,Princeton,After_DREB_from_2pt_Miss,1.063,333,354,167
+113325,Princeton,After_Live_Ball_Turnover,1.041,193,201,104
+113325,Princeton,After_DREB_from_3pt_Miss,1.027,219,225,113
+113325,Princeton,After_Made_3pt,1.013,225,228,106
+113325,Princeton,After_Made_FT,0.958,265,254,148
+113325,Princeton,After_Made_2pt,0.941,492,463,228
+113435,Providence,After_Live_Ball_Turnover,1.208,159,192,97
+113435,Providence,After_DREB_from_freethrow_Miss,1.076,131,141,77
+113435,Providence,After_DREB_from_2pt_Miss,1.071,396,424,205
+113435,Providence,After_Made_3pt,1.013,234,237,118
+113435,Providence,After_DREB_from_3pt_Miss,0.993,297,295,144
+113435,Providence,After_Dead_Ball_Turnover,0.975,121,118,60
+113435,Providence,After_Made_FT,0.936,329,308,190
+113435,Providence,After_Made_2pt,0.93,584,543,275
+113508,Purdue,After_Live_Ball_Turnover,1.287,230,296,158
+113508,Purdue,After_DREB_from_2pt_Miss,1.256,398,500,252
+113508,Purdue,After_DREB_from_freethrow_Miss,1.226,133,163,81
+113508,Purdue,After_Dead_Ball_Turnover,1.145,179,205,109
+113508,Purdue,After_DREB_from_3pt_Miss,1.077,300,323,165
+113508,Purdue,After_Made_2pt,1.053,645,679,372
+113508,Purdue,After_Made_3pt,1.052,269,283,152
+113508,Purdue,After_Made_FT,1.037,301,312,201
+113511,Fort Wayne,After_Live_Ball_Turnover,1.3,237,308,152
+113511,Fort Wayne,After_DREB_from_2pt_Miss,1.11,317,352,183
+113511,Fort Wayne,After_Made_2pt,1.049,576,604,316
+113511,Fort Wayne,After_DREB_from_3pt_Miss,1.032,219,226,112
+113511,Fort Wayne,After_Dead_Ball_Turnover,1.018,171,174,80
+113511,Fort Wayne,After_DREB_from_freethrow_Miss,1.009,110,111,61
+113511,Fort Wayne,After_Made_3pt,1.004,226,227,116
+113511,Fort Wayne,After_Made_FT,0.923,286,264,164
+113598,Queens,After_Live_Ball_Turnover,1.357,199,270,138
+113598,Queens,After_Made_3pt,1.073,259,278,142
+113598,Queens,After_DREB_from_2pt_Miss,1.064,409,435,205
+113598,Queens,After_DREB_from_3pt_Miss,1.059,287,304,162
+113598,Queens,After_Made_FT,1.043,305,318,199
+113598,Queens,After_Dead_Ball_Turnover,0.961,155,149,75
+113598,Queens,After_Made_2pt,0.941,656,617,340
+113598,Queens,After_DREB_from_freethrow_Miss,0.855,131,112,61
+113647,Quinnipiac,After_Live_Ball_Turnover,1.088,262,285,166
+113647,Quinnipiac,After_Made_FT,1.052,269,283,180
+113647,Quinnipiac,After_Made_2pt,1.044,571,596,323
+113647,Quinnipiac,After_DREB_from_freethrow_Miss,1.015,137,139,77
+113647,Quinnipiac,After_DREB_from_3pt_Miss,1.014,282,286,156
+113647,Quinnipiac,After_Made_3pt,0.996,260,259,138
+113647,Quinnipiac,After_DREB_from_2pt_Miss,0.966,417,403,207
+113647,Quinnipiac,After_Dead_Ball_Turnover,0.925,107,99,53
+113789,Radford,After_DREB_from_2pt_Miss,1.155,354,409,214
+113789,Radford,After_Live_Ball_Turnover,1.119,159,178,94
+113789,Radford,After_Made_3pt,1.045,243,254,135
+113789,Radford,After_DREB_from_3pt_Miss,1.037,246,255,146
+113789,Radford,After_Made_2pt,0.988,500,494,279
+113789,Radford,After_Made_FT,0.986,352,347,234
+113789,Radford,After_Dead_Ball_Turnover,0.981,161,158,88
+113789,Radford,After_DREB_from_freethrow_Miss,0.871,124,108,65
+114109,Rice,After_Live_Ball_Turnover,1.143,147,168,94
+114109,Rice,After_DREB_from_2pt_Miss,1.104,395,436,234
+114109,Rice,After_DREB_from_freethrow_Miss,1.104,135,149,82
+114109,Rice,After_Made_3pt,1.047,213,223,121
+114109,Rice,After_DREB_from_3pt_Miss,0.996,274,273,143
+114109,Rice,After_Dead_Ball_Turnover,0.984,128,126,66
+114109,Rice,After_Made_FT,0.969,318,308,205
+114109,Rice,After_Made_2pt,0.88,540,475,277
+114121,Richmond,After_DREB_from_3pt_Miss,1.112,260,289,140
+114121,Richmond,After_Live_Ball_Turnover,1.028,180,185,99
+114121,Richmond,After_DREB_from_2pt_Miss,0.98,345,338,170
+114121,Richmond,After_Made_3pt,0.958,283,271,144
+114121,Richmond,After_Made_2pt,0.939,443,416,226
+114121,Richmond,After_Dead_Ball_Turnover,0.918,122,112,65
+114121,Richmond,After_DREB_from_freethrow_Miss,0.891,110,98,52
+114121,Richmond,After_Made_FT,0.768,319,245,163
+114130,Rider,After_Dead_Ball_Turnover,1.147,136,156,86
+114130,Rider,After_DREB_from_freethrow_Miss,1.1,110,121,60
+114130,Rider,After_DREB_from_3pt_Miss,1.092,251,274,145
+114130,Rider,After_Made_2pt,1.058,591,625,355
+114130,Rider,After_Live_Ball_Turnover,0.972,177,172,92
+114130,Rider,After_DREB_from_2pt_Miss,0.955,401,383,206
+114130,Rider,After_Made_3pt,0.884,277,245,131
+114130,Rider,After_Made_FT,0.847,261,221,137
+114278,Robert Morris,After_Made_FT,1.227,278,341,214
+114278,Robert Morris,After_Live_Ball_Turnover,1.167,198,231,132
+114278,Robert Morris,After_Dead_Ball_Turnover,1.083,192,208,108
+114278,Robert Morris,After_DREB_from_3pt_Miss,1.076,276,297,156
+114278,Robert Morris,After_DREB_from_2pt_Miss,1.035,376,389,203
+114278,Robert Morris,After_Made_2pt,1.012,602,609,336
+114278,Robert Morris,After_Made_3pt,1.005,219,220,116
+114278,Robert Morris,After_DREB_from_freethrow_Miss,0.884,129,114,70
+114573,Rutgers,After_Made_FT,1.113,300,334,210
+114573,Rutgers,After_Dead_Ball_Turnover,1.099,151,166,84
+114573,Rutgers,After_Live_Ball_Turnover,1.089,225,245,137
+114573,Rutgers,After_Made_2pt,1.051,645,678,375
+114573,Rutgers,After_DREB_from_2pt_Miss,1.003,387,388,210
+114573,Rutgers,After_DREB_from_freethrow_Miss,0.993,140,139,79
+114573,Rutgers,After_DREB_from_3pt_Miss,0.988,243,240,132
+114573,Rutgers,After_Made_3pt,0.977,259,253,130
+114897,SIU Edwardsville,After_DREB_from_freethrow_Miss,1.218,133,162,89
+114897,SIU Edwardsville,After_Live_Ball_Turnover,1.104,192,212,116
+114897,SIU Edwardsville,After_Made_FT,1.038,286,297,185
+114897,SIU Edwardsville,After_Made_2pt,0.978,507,496,269
+114897,SIU Edwardsville,After_DREB_from_3pt_Miss,0.967,275,266,137
+114897,SIU Edwardsville,After_DREB_from_2pt_Miss,0.933,388,362,187
+114897,SIU Edwardsville,After_Dead_Ball_Turnover,0.924,144,133,67
+114897,SIU Edwardsville,After_Made_3pt,0.921,229,211,113
+114981,SMU,After_Live_Ball_Turnover,1.202,282,339,192
+114981,SMU,After_DREB_from_freethrow_Miss,1.2,165,198,118
+114981,SMU,After_DREB_from_2pt_Miss,1.164,428,498,267
+114981,SMU,After_Dead_Ball_Turnover,1.117,137,153,81
+114981,SMU,After_Made_3pt,1.11,282,313,151
+114981,SMU,After_DREB_from_3pt_Miss,1.092,316,345,173
+114981,SMU,After_Made_FT,1.052,346,364,231
+114981,SMU,After_Made_2pt,1.005,574,577,315
+115376,Sacramento St.,After_Dead_Ball_Turnover,1.074,148,159,73
+115376,Sacramento St.,After_DREB_from_3pt_Miss,0.991,221,219,109
+115376,Sacramento St.,After_Live_Ball_Turnover,0.988,164,162,89
+115376,Sacramento St.,After_DREB_from_freethrow_Miss,0.935,123,115,60
+115376,Sacramento St.,After_Made_2pt,0.926,459,425,245
+115376,Sacramento St.,After_Made_3pt,0.919,259,238,119
+115376,Sacramento St.,After_DREB_from_2pt_Miss,0.902,316,285,141
+115376,Sacramento St.,After_Made_FT,0.759,295,224,134
+115379,Sacred Heart,After_Dead_Ball_Turnover,1.187,134,159,78
+115379,Sacred Heart,After_Live_Ball_Turnover,1.124,234,263,140
+115379,Sacred Heart,After_DREB_from_3pt_Miss,1.076,276,297,146
+115379,Sacred Heart,After_DREB_from_2pt_Miss,1.046,395,413,203
+115379,Sacred Heart,After_DREB_from_freethrow_Miss,1.044,135,141,78
+115379,Sacred Heart,After_Made_2pt,1.012,565,572,291
+115379,Sacred Heart,After_Made_3pt,0.977,298,291,143
+115379,Sacred Heart,After_Made_FT,0.865,274,237,149
+115432,Saint Joseph's,After_Made_3pt,1.227,233,286,149
+115432,Saint Joseph's,After_Live_Ball_Turnover,1.211,228,276,141
+115432,Saint Joseph's,After_Made_2pt,1.05,645,677,376
+115432,Saint Joseph's,After_DREB_from_2pt_Miss,1.036,450,466,231
+115432,Saint Joseph's,After_Dead_Ball_Turnover,1.015,133,135,63
+115432,Saint Joseph's,After_DREB_from_3pt_Miss,1.003,341,342,167
+115432,Saint Joseph's,After_DREB_from_freethrow_Miss,1,136,136,82
+115432,Saint Joseph's,After_Made_FT,0.99,296,293,181
+115444,Saint Louis,After_DREB_from_3pt_Miss,1.128,296,334,162
+115444,Saint Louis,After_Dead_Ball_Turnover,1.117,103,115,59
+115444,Saint Louis,After_Made_3pt,1.074,269,289,142
+115444,Saint Louis,After_DREB_from_freethrow_Miss,1.056,161,170,83
+115444,Saint Louis,After_Made_2pt,1.019,585,596,317
+115444,Saint Louis,After_Live_Ball_Turnover,0.995,193,192,94
+115444,Saint Louis,After_DREB_from_2pt_Miss,0.979,422,413,198
+115444,Saint Louis,After_Made_FT,0.955,247,236,146
+115456,Saint Mary's,After_Made_2pt,1.162,593,689,373
+115456,Saint Mary's,After_Made_3pt,1.154,188,217,113
+115456,Saint Mary's,After_Live_Ball_Turnover,1.15,207,238,128
+115456,Saint Mary's,After_DREB_from_3pt_Miss,1.088,297,323,166
+115456,Saint Mary's,After_DREB_from_2pt_Miss,1.071,425,455,247
+115456,Saint Mary's,After_Dead_Ball_Turnover,1.052,135,142,77
+115456,Saint Mary's,After_DREB_from_freethrow_Miss,1.05,141,148,78
+115456,Saint Mary's,After_Made_FT,1.017,240,244,156
+115561,Sam Houston St.,After_Made_3pt,1.16,256,297,149
+115561,Sam Houston St.,After_DREB_from_3pt_Miss,1.118,228,255,128
+115561,Sam Houston St.,After_Live_Ball_Turnover,1.1,170,187,104
+115561,Sam Houston St.,After_Dead_Ball_Turnover,1.043,163,170,86
+115561,Sam Houston St.,After_Made_2pt,1,528,528,297
+115561,Sam Houston St.,After_Made_FT,0.978,278,272,175
+115561,Sam Houston St.,After_DREB_from_2pt_Miss,0.919,333,306,160
+115561,Sam Houston St.,After_DREB_from_freethrow_Miss,0.744,117,87,49
+115578,Samford,After_Live_Ball_Turnover,1.323,297,393,187
+115578,Samford,After_DREB_from_freethrow_Miss,1.198,111,133,70
+115578,Samford,After_Dead_Ball_Turnover,1.097,154,169,85
+115578,Samford,After_DREB_from_3pt_Miss,1.063,253,269,132
+115578,Samford,After_Made_3pt,1.033,269,278,135
+115578,Samford,After_Made_2pt,1.011,528,534,276
+115578,Samford,After_DREB_from_2pt_Miss,0.997,333,332,169
+115578,Samford,After_Made_FT,0.99,402,398,237
+115623,San Diego,After_Dead_Ball_Turnover,1.012,173,175,96
+115623,San Diego,After_DREB_from_3pt_Miss,0.991,225,223,120
+115623,San Diego,After_DREB_from_2pt_Miss,0.971,350,340,186
+115623,San Diego,After_Live_Ball_Turnover,0.966,235,227,129
+115623,San Diego,After_Made_2pt,0.932,576,537,296
+115623,San Diego,After_DREB_from_freethrow_Miss,0.929,156,145,80
+115623,San Diego,After_Made_FT,0.857,440,377,226
+115623,San Diego,After_Made_3pt,0.742,267,198,100
+115641,San Diego St.,After_DREB_from_3pt_Miss,1.165,254,296,151
+115641,San Diego St.,After_Live_Ball_Turnover,1.137,226,257,141
+115641,San Diego St.,After_Dead_Ball_Turnover,1.067,135,144,72
+115641,San Diego St.,After_Made_3pt,1.012,243,246,126
+115641,San Diego St.,After_DREB_from_2pt_Miss,1.003,381,382,191
+115641,San Diego St.,After_DREB_from_freethrow_Miss,0.991,113,112,62
+115641,San Diego St.,After_Made_2pt,0.977,395,386,215
+115641,San Diego St.,After_Made_FT,0.871,294,256,155
+115651,San Francisco,After_Live_Ball_Turnover,1.173,220,258,138
+115651,San Francisco,After_DREB_from_2pt_Miss,1.165,389,453,234
+115651,San Francisco,After_DREB_from_freethrow_Miss,1.086,163,177,96
+115651,San Francisco,After_Dead_Ball_Turnover,1.027,182,187,100
+115651,San Francisco,After_Made_FT,1.022,366,374,231
+115651,San Francisco,After_DREB_from_3pt_Miss,1.003,302,303,157
+115651,San Francisco,After_Made_2pt,0.998,649,648,347
+115651,San Francisco,After_Made_3pt,0.963,191,184,88
+115661,San Jose St.,After_Live_Ball_Turnover,1.126,198,223,121
+115661,San Jose St.,After_DREB_from_freethrow_Miss,1.066,122,130,73
+115661,San Jose St.,After_Made_3pt,1.04,223,232,115
+115661,San Jose St.,After_DREB_from_3pt_Miss,0.99,289,286,151
+115661,San Jose St.,After_DREB_from_2pt_Miss,0.984,370,364,186
+115661,San Jose St.,After_Made_FT,0.984,258,254,159
+115661,San Jose St.,After_Dead_Ball_Turnover,0.969,163,158,85
+115661,San Jose St.,After_Made_2pt,0.951,687,653,346
+115727,Santa Clara,After_Dead_Ball_Turnover,1.297,158,205,101
+115727,Santa Clara,After_Live_Ball_Turnover,1.239,222,275,145
+115727,Santa Clara,After_Made_3pt,1.206,253,305,154
+115727,Santa Clara,After_DREB_from_2pt_Miss,1.186,398,472,232
+115727,Santa Clara,After_Made_FT,1.135,311,353,199
+115727,Santa Clara,After_DREB_from_3pt_Miss,1.085,329,357,173
+115727,Santa Clara,After_DREB_from_freethrow_Miss,1.083,180,195,101
+115727,Santa Clara,After_Made_2pt,0.971,630,612,314
+115910,Seattle,After_Live_Ball_Turnover,1.108,241,267,156
+115910,Seattle,After_Made_FT,1.031,287,296,191
+115910,Seattle,After_Made_3pt,1.021,194,198,107
+115910,Seattle,After_Made_2pt,0.984,515,507,292
+115910,Seattle,After_Dead_Ball_Turnover,0.969,159,154,81
+115910,Seattle,After_DREB_from_freethrow_Miss,0.958,120,115,69
+115910,Seattle,After_DREB_from_3pt_Miss,0.924,251,232,134
+115910,Seattle,After_DREB_from_2pt_Miss,0.886,315,279,151
+115997,Seton Hall,After_Live_Ball_Turnover,1.073,260,279,157
+115997,Seton Hall,After_DREB_from_freethrow_Miss,1.01,105,106,55
+115997,Seton Hall,After_DREB_from_2pt_Miss,1.006,321,323,168
+115997,Seton Hall,After_Made_FT,0.957,328,314,198
+115997,Seton Hall,After_DREB_from_3pt_Miss,0.891,211,188,96
+115997,Seton Hall,After_Made_2pt,0.846,493,417,233
+115997,Seton Hall,After_Made_3pt,0.826,264,218,117
+115997,Seton Hall,After_Dead_Ball_Turnover,0.689,167,115,65
+116204,Siena,After_Live_Ball_Turnover,1.192,219,261,146
+116204,Siena,After_DREB_from_freethrow_Miss,1.176,119,140,78
+116204,Siena,After_Made_FT,1.149,302,347,203
+116204,Siena,After_DREB_from_2pt_Miss,1.095,346,379,208
+116204,Siena,After_Made_2pt,0.958,620,594,336
+116204,Siena,After_Made_3pt,0.953,213,203,111
+116204,Siena,After_DREB_from_3pt_Miss,0.912,250,228,124
+116204,Siena,After_Dead_Ball_Turnover,0.859,163,140,74
+116532,South Alabama,After_Live_Ball_Turnover,1.187,257,305,160
+116532,South Alabama,After_Made_FT,1.137,190,216,135
+116532,South Alabama,After_DREB_from_3pt_Miss,1.129,248,280,148
+116532,South Alabama,After_DREB_from_freethrow_Miss,1.102,128,141,74
+116532,South Alabama,After_DREB_from_2pt_Miss,1.095,349,382,197
+116532,South Alabama,After_Made_2pt,1.006,319,321,183
+116532,South Alabama,After_Dead_Ball_Turnover,0.979,94,92,46
+116532,South Alabama,After_Made_3pt,0.933,326,304,155
+116561,South Carolina,After_Live_Ball_Turnover,1.11,181,201,120
+116561,South Carolina,After_DREB_from_2pt_Miss,1.027,405,416,227
+116561,South Carolina,After_Made_3pt,1.005,221,222,119
+116561,South Carolina,After_Made_FT,1.004,284,285,188
+116561,South Carolina,After_Made_2pt,0.989,613,606,350
+116561,South Carolina,After_DREB_from_3pt_Miss,0.977,258,252,134
+116561,South Carolina,After_Dead_Ball_Turnover,0.956,137,131,75
+116561,South Carolina,After_DREB_from_freethrow_Miss,0.904,114,103,57
+116570,South Carolina St.,After_Live_Ball_Turnover,1.203,271,326,176
+116570,South Carolina St.,After_Made_3pt,1.088,171,186,100
+116570,South Carolina St.,After_DREB_from_3pt_Miss,1.067,225,240,128
+116570,South Carolina St.,After_Dead_Ball_Turnover,1.037,191,198,107
+116570,South Carolina St.,After_Made_2pt,1.007,552,556,312
+116570,South Carolina St.,After_DREB_from_2pt_Miss,0.935,306,286,168
+116570,South Carolina St.,After_Made_FT,0.891,396,353,227
+116570,South Carolina St.,After_DREB_from_freethrow_Miss,0.882,136,120,76
+116595,South Dakota,After_DREB_from_freethrow_Miss,1.199,141,169,108
+116595,South Dakota,After_Dead_Ball_Turnover,1.155,155,179,99
+116595,South Dakota,After_Live_Ball_Turnover,1.123,219,246,141
+116595,South Dakota,After_Made_3pt,1.097,269,295,162
+116595,South Dakota,After_Made_FT,1.059,357,378,244
+116595,South Dakota,After_Made_2pt,1.051,652,685,387
+116595,South Dakota,After_DREB_from_2pt_Miss,1.012,328,332,180
+116595,South Dakota,After_DREB_from_3pt_Miss,0.979,233,228,131
+116614,South Dakota St.,After_Live_Ball_Turnover,1.188,128,152,81
+116614,South Dakota St.,After_DREB_from_freethrow_Miss,1.127,134,151,84
+116614,South Dakota St.,After_DREB_from_2pt_Miss,1.115,409,456,241
+116614,South Dakota St.,After_DREB_from_3pt_Miss,1.084,285,309,160
+116614,South Dakota St.,After_Dead_Ball_Turnover,1.083,121,131,62
+116614,South Dakota St.,After_Made_2pt,1.075,477,513,285
+116614,South Dakota St.,After_Made_3pt,1.058,275,291,145
+116614,South Dakota St.,After_Made_FT,0.982,277,272,165
+116623,South Florida,After_Live_Ball_Turnover,1.285,249,320,164
+116623,South Florida,After_DREB_from_3pt_Miss,1.093,257,281,149
+116623,South Florida,After_DREB_from_freethrow_Miss,1.079,139,150,79
+116623,South Florida,After_Made_3pt,0.935,231,216,120
+116623,South Florida,After_Made_2pt,0.928,573,532,296
+116623,South Florida,After_Dead_Ball_Turnover,0.921,127,117,59
+116623,South Florida,After_Made_FT,0.912,362,330,218
+116623,South Florida,After_DREB_from_2pt_Miss,0.883,359,317,166
+116689,Southeast Missouri St.,After_Live_Ball_Turnover,1.181,232,274,152
+116689,Southeast Missouri St.,After_Dead_Ball_Turnover,1.107,149,165,83
+116689,Southeast Missouri St.,After_DREB_from_2pt_Miss,1.046,350,366,185
+116689,Southeast Missouri St.,After_DREB_from_3pt_Miss,1.033,243,251,131
+116689,Southeast Missouri St.,After_DREB_from_freethrow_Miss,1.017,116,118,63
+116689,Southeast Missouri St.,After_Made_3pt,1.013,156,158,85
+116689,Southeast Missouri St.,After_Made_2pt,0.936,550,515,273
+116689,Southeast Missouri St.,After_Made_FT,0.844,360,304,178
+116711,Southeastern Louisiana,After_Dead_Ball_Turnover,1.192,151,180,95
+116711,Southeastern Louisiana,After_DREB_from_2pt_Miss,1.071,368,394,213
+116711,Southeastern Louisiana,After_Live_Ball_Turnover,1.069,204,218,122
+116711,Southeastern Louisiana,After_DREB_from_3pt_Miss,1.024,247,253,146
+116711,Southeastern Louisiana,After_Made_FT,0.979,280,274,164
+116711,Southeastern Louisiana,After_DREB_from_freethrow_Miss,0.975,120,117,71
+116711,Southeastern Louisiana,After_Made_2pt,0.946,499,472,270
+116711,Southeastern Louisiana,After_Made_3pt,0.937,237,222,119
+116761,Southern Illinois,After_Live_Ball_Turnover,1.389,193,268,142
+116761,Southern Illinois,After_DREB_from_freethrow_Miss,1.089,123,134,71
+116761,Southern Illinois,After_Made_3pt,1.026,265,272,143
+116761,Southern Illinois,After_Made_2pt,1,576,576,324
+116761,Southern Illinois,After_DREB_from_2pt_Miss,0.985,397,391,202
+116761,Southern Illinois,After_DREB_from_3pt_Miss,0.972,285,277,143
+116761,Southern Illinois,After_Made_FT,0.923,310,286,181
+116761,Southern Illinois,After_Dead_Ball_Turnover,0.813,123,100,48
+116769,Southern Indiana,After_Live_Ball_Turnover,1.163,184,214,111
+116769,Southern Indiana,After_DREB_from_freethrow_Miss,1.115,122,136,73
+116769,Southern Indiana,After_DREB_from_3pt_Miss,1.009,223,225,124
+116769,Southern Indiana,After_Made_FT,0.936,265,248,160
+116769,Southern Indiana,After_Made_2pt,0.933,522,487,261
+116769,Southern Indiana,After_Made_3pt,0.905,220,199,107
+116769,Southern Indiana,After_DREB_from_2pt_Miss,0.904,345,312,164
+116769,Southern Indiana,After_Dead_Ball_Turnover,0.898,128,115,58
+116789,Southern Miss,After_Live_Ball_Turnover,1.096,208,228,132
+116789,Southern Miss,After_Made_3pt,1.021,236,241,121
+116789,Southern Miss,After_DREB_from_3pt_Miss,0.989,267,264,142
+116789,Southern Miss,After_DREB_from_freethrow_Miss,0.938,145,136,78
+116789,Southern Miss,After_Made_2pt,0.921,596,549,306
+116789,Southern Miss,After_Made_FT,0.892,323,288,176
+116789,Southern Miss,After_DREB_from_2pt_Miss,0.873,400,349,181
+116789,Southern Miss,After_Dead_Ball_Turnover,0.767,133,102,57
+116820,Southern,After_DREB_from_3pt_Miss,1.152,237,273,139
+116820,Southern,After_Live_Ball_Turnover,1.03,266,274,150
+116820,Southern,After_DREB_from_2pt_Miss,1.027,337,346,186
+116820,Southern,After_Dead_Ball_Turnover,1.014,144,146,79
+116820,Southern,After_Made_2pt,0.948,460,436,245
+116820,Southern,After_DREB_from_freethrow_Miss,0.924,119,110,59
+116820,Southern,After_Made_FT,0.892,325,290,192
+116820,Southern,After_Made_3pt,0.752,210,158,93
+116827,Southern Utah,After_Live_Ball_Turnover,1.107,131,145,83
+116827,Southern Utah,After_DREB_from_freethrow_Miss,1.04,126,131,70
+116827,Southern Utah,After_Made_FT,0.972,289,281,186
+116827,Southern Utah,After_Made_3pt,0.925,159,147,84
+116827,Southern Utah,After_DREB_from_3pt_Miss,0.893,225,201,110
+116827,Southern Utah,After_Dead_Ball_Turnover,0.877,155,136,72
+116827,Southern Utah,After_DREB_from_2pt_Miss,0.869,343,298,155
+116827,Southern Utah,After_Made_2pt,0.845,621,525,300
+117143,St. Bonaventure,After_Live_Ball_Turnover,1.205,244,294,161
+117143,St. Bonaventure,After_DREB_from_freethrow_Miss,1.087,115,125,63
+117143,St. Bonaventure,After_DREB_from_2pt_Miss,1.055,417,440,231
+117143,St. Bonaventure,After_Made_3pt,1.042,283,295,161
+117143,St. Bonaventure,After_Made_FT,1.009,229,231,147
+117143,St. Bonaventure,After_DREB_from_3pt_Miss,0.981,264,259,137
+117143,St. Bonaventure,After_Made_2pt,0.974,494,481,265
+117143,St. Bonaventure,After_Dead_Ball_Turnover,0.835,139,116,61
+117181,St. Francis PA,After_Live_Ball_Turnover,1.173,179,210,108
+117181,St. Francis PA,After_DREB_from_2pt_Miss,1.013,374,379,186
+117181,St. Francis PA,After_Made_2pt,0.991,536,531,275
+117181,St. Francis PA,After_Dead_Ball_Turnover,0.978,134,131,67
+117181,St. Francis PA,After_DREB_from_freethrow_Miss,0.972,108,105,54
+117181,St. Francis PA,After_DREB_from_3pt_Miss,0.965,255,246,116
+117181,St. Francis PA,After_Made_3pt,0.845,251,212,106
+117181,St. Francis PA,After_Made_FT,0.821,246,202,125
+117201,St. John's,After_Live_Ball_Turnover,1.178,320,377,206
+117201,St. John's,After_Made_3pt,1.125,263,296,156
+117201,St. John's,After_DREB_from_2pt_Miss,1.118,466,521,270
+117201,St. John's,After_DREB_from_freethrow_Miss,1.097,175,192,100
+117201,St. John's,After_Dead_Ball_Turnover,1.089,191,208,112
+117201,St. John's,After_Made_FT,1.029,309,318,205
+117201,St. John's,After_DREB_from_3pt_Miss,1.006,311,313,166
+117201,St. John's,After_Made_2pt,1.003,573,575,323
+117283,Saint Peter's,After_Live_Ball_Turnover,1.083,169,183,98
+117283,Saint Peter's,After_DREB_from_freethrow_Miss,1.054,93,98,53
+117283,Saint Peter's,After_Dead_Ball_Turnover,0.958,120,115,58
+117283,Saint Peter's,After_Made_2pt,0.956,427,408,235
+117283,Saint Peter's,After_Made_FT,0.951,266,253,158
+117283,Saint Peter's,After_DREB_from_2pt_Miss,0.943,315,297,151
+117283,Saint Peter's,After_DREB_from_3pt_Miss,0.904,230,208,117
+117283,Saint Peter's,After_Made_3pt,0.899,178,160,91
+117299,St. Thomas,After_Live_Ball_Turnover,1.21,210,254,133
+117299,St. Thomas,After_DREB_from_2pt_Miss,1.198,373,447,214
+117299,St. Thomas,After_DREB_from_3pt_Miss,1.177,237,279,141
+117299,St. Thomas,After_DREB_from_freethrow_Miss,1.095,116,127,65
+117299,St. Thomas,After_Made_3pt,1.077,261,281,149
+117299,St. Thomas,After_Made_FT,1.07,343,367,228
+117299,St. Thomas,After_Dead_Ball_Turnover,1.069,175,187,95
+117299,St. Thomas,After_Made_2pt,1.057,546,577,311
+117346,Stanford,After_Live_Ball_Turnover,1.363,237,323,169
+117346,Stanford,After_DREB_from_3pt_Miss,1.122,278,312,157
+117346,Stanford,After_Made_3pt,1.064,219,233,127
+117346,Stanford,After_DREB_from_freethrow_Miss,1.043,140,146,79
+117346,Stanford,After_Dead_Ball_Turnover,0.993,152,151,81
+117346,Stanford,After_Made_2pt,0.985,653,643,332
+117346,Stanford,After_DREB_from_2pt_Miss,0.958,404,387,203
+117346,Stanford,After_Made_FT,0.882,391,345,220
+117424,Stephen F. Austin,After_Live_Ball_Turnover,1.049,223,234,128
+117424,Stephen F. Austin,After_DREB_from_2pt_Miss,0.953,340,324,166
+117424,Stephen F. Austin,After_Made_2pt,0.95,480,456,257
+117424,Stephen F. Austin,After_Made_3pt,0.868,204,177,89
+117424,Stephen F. Austin,After_DREB_from_3pt_Miss,0.867,203,176,90
+117424,Stephen F. Austin,After_DREB_from_freethrow_Miss,0.843,115,97,53
+117424,Stephen F. Austin,After_Made_FT,0.82,266,218,133
+117424,Stephen F. Austin,After_Dead_Ball_Turnover,0.816,147,120,62
+117437,Stetson,After_Live_Ball_Turnover,1.153,150,173,89
+117437,Stetson,After_DREB_from_3pt_Miss,1.024,255,261,138
+117437,Stetson,After_DREB_from_2pt_Miss,1.016,367,373,200
+117437,Stetson,After_DREB_from_freethrow_Miss,1,103,103,56
+117437,Stetson,After_Made_2pt,0.96,595,571,322
+117437,Stetson,After_Made_3pt,0.885,287,254,133
+117437,Stetson,After_Made_FT,0.877,292,256,154
+117437,Stetson,After_Dead_Ball_Turnover,0.865,111,96,51
+117485,Stonehill,After_Made_3pt,1.066,197,210,109
+117485,Stonehill,After_Dead_Ball_Turnover,1.008,122,123,63
+117485,Stonehill,After_DREB_from_2pt_Miss,1.005,365,367,180
+117485,Stonehill,After_Live_Ball_Turnover,0.972,179,174,94
+117485,Stonehill,After_Made_2pt,0.95,565,537,286
+117485,Stonehill,After_DREB_from_3pt_Miss,0.918,243,223,109
+117485,Stonehill,After_Made_FT,0.894,301,269,169
+117485,Stonehill,After_DREB_from_freethrow_Miss,0.893,103,92,47
+117490,Stony Brook,After_Live_Ball_Turnover,1.105,152,168,87
+117490,Stony Brook,After_Dead_Ball_Turnover,1.083,133,144,79
+117490,Stony Brook,After_Made_FT,1.05,241,253,156
+117490,Stony Brook,After_DREB_from_3pt_Miss,1.028,212,218,105
+117490,Stony Brook,After_DREB_from_2pt_Miss,0.97,364,353,189
+117490,Stony Brook,After_Made_2pt,0.947,582,551,307
+117490,Stony Brook,After_Made_3pt,0.9,271,244,126
+117490,Stony Brook,After_DREB_from_freethrow_Miss,0.891,110,98,54
+117678,Syracuse,After_Live_Ball_Turnover,1.236,161,199,105
+117678,Syracuse,After_Made_3pt,1.054,261,275,145
+117678,Syracuse,After_DREB_from_freethrow_Miss,1.039,128,133,72
+117678,Syracuse,After_Made_FT,1.035,317,328,199
+117678,Syracuse,After_DREB_from_3pt_Miss,1.013,300,304,164
+117678,Syracuse,After_Made_2pt,0.992,657,652,364
+117678,Syracuse,After_Dead_Ball_Turnover,0.961,153,147,82
+117678,Syracuse,After_DREB_from_2pt_Miss,0.956,432,413,220
+117847,TCU,After_Live_Ball_Turnover,1.107,243,269,141
+117847,TCU,After_DREB_from_3pt_Miss,1.073,260,279,140
+117847,TCU,After_Dead_Ball_Turnover,1.055,146,154,81
+117847,TCU,After_DREB_from_2pt_Miss,1.03,338,348,189
+117847,TCU,After_Made_3pt,0.959,241,231,128
+117847,TCU,After_DREB_from_freethrow_Miss,0.954,131,125,73
+117847,TCU,After_Made_2pt,0.929,551,512,286
+117847,TCU,After_Made_FT,0.886,263,233,144
+118227,Tarleton St.,After_Live_Ball_Turnover,1.039,256,266,161
+118227,Tarleton St.,After_Dead_Ball_Turnover,0.906,180,163,91
+118227,Tarleton St.,After_DREB_from_freethrow_Miss,0.856,90,77,45
+118227,Tarleton St.,After_Made_3pt,0.847,209,177,97
+118227,Tarleton St.,After_DREB_from_2pt_Miss,0.844,295,249,132
+118227,Tarleton St.,After_Made_FT,0.835,328,274,175
+118227,Tarleton St.,After_DREB_from_3pt_Miss,0.823,203,167,97
+118227,Tarleton St.,After_Made_2pt,0.821,446,366,230
+119095,Temple,After_DREB_from_2pt_Miss,1.155,373,431,237
+119095,Temple,After_Dead_Ball_Turnover,1.136,125,142,72
+119095,Temple,After_Live_Ball_Turnover,1.104,193,213,123
+119095,Temple,After_DREB_from_freethrow_Miss,1.102,137,151,94
+119095,Temple,After_Made_3pt,1.091,230,251,136
+119095,Temple,After_Made_FT,1.089,338,368,230
+119095,Temple,After_Made_2pt,0.959,614,589,361
+119095,Temple,After_DREB_from_3pt_Miss,0.942,274,258,147
+119120,Tennessee,After_Dead_Ball_Turnover,1.5,136,204,94
+119120,Tennessee,After_Live_Ball_Turnover,1.16,263,305,164
+119120,Tennessee,After_DREB_from_freethrow_Miss,1.138,152,173,94
+119120,Tennessee,After_Made_3pt,1.12,276,309,162
+119120,Tennessee,After_Made_FT,1.117,317,354,230
+119120,Tennessee,After_Made_2pt,1.066,558,595,338
+119120,Tennessee,After_DREB_from_3pt_Miss,1.061,346,367,188
+119120,Tennessee,After_DREB_from_2pt_Miss,1.051,447,470,249
+119135,Tennessee St.,After_Dead_Ball_Turnover,1.205,151,182,99
+119135,Tennessee St.,After_Live_Ball_Turnover,1.16,212,246,137
+119135,Tennessee St.,After_DREB_from_3pt_Miss,1.032,285,294,168
+119135,Tennessee St.,After_Made_2pt,1.011,559,565,312
+119135,Tennessee St.,After_Made_FT,0.94,335,315,199
+119135,Tennessee St.,After_DREB_from_2pt_Miss,0.939,374,351,192
+119135,Tennessee St.,After_DREB_from_freethrow_Miss,0.893,140,125,73
+119135,Tennessee St.,After_Made_3pt,0.872,218,190,105
+119139,Tennessee Tech,After_DREB_from_freethrow_Miss,1.244,123,153,81
+119139,Tennessee Tech,After_Dead_Ball_Turnover,1.067,105,112,56
+119139,Tennessee Tech,After_Made_3pt,1.029,209,215,108
+119139,Tennessee Tech,After_DREB_from_3pt_Miss,1.023,266,272,132
+119139,Tennessee Tech,After_DREB_from_2pt_Miss,0.987,374,369,177
+119139,Tennessee Tech,After_Made_2pt,0.977,639,624,323
+119139,Tennessee Tech,After_Made_FT,0.891,229,204,129
+119139,Tennessee Tech,After_Live_Ball_Turnover,0.859,192,165,88
+119203,Texas A&M,After_DREB_from_freethrow_Miss,1.215,149,181,102
+119203,Texas A&M,After_Live_Ball_Turnover,1.179,257,303,155
+119203,Texas A&M,After_Dead_Ball_Turnover,1.158,152,176,93
+119203,Texas A&M,After_DREB_from_3pt_Miss,1.068,293,313,174
+119203,Texas A&M,After_Made_2pt,1.063,475,505,298
+119203,Texas A&M,After_DREB_from_2pt_Miss,0.998,410,409,224
+119203,Texas A&M,After_Made_3pt,0.993,290,288,162
+119203,Texas A&M,After_Made_FT,0.95,362,344,225
+119205,Texas A&M Commerce,After_Live_Ball_Turnover,1.254,260,326,167
+119205,Texas A&M Commerce,After_DREB_from_2pt_Miss,0.934,305,285,137
+119205,Texas A&M Commerce,After_DREB_from_3pt_Miss,0.931,231,215,101
+119205,Texas A&M Commerce,After_Made_3pt,0.912,226,206,104
+119205,Texas A&M Commerce,After_Dead_Ball_Turnover,0.883,145,128,64
+119205,Texas A&M Commerce,After_DREB_from_freethrow_Miss,0.87,108,94,48
+119205,Texas A&M Commerce,After_Made_2pt,0.795,601,478,247
+119205,Texas A&M Commerce,After_Made_FT,0.792,322,255,150
+119209,Texas A&M Corpus Chris,After_Live_Ball_Turnover,1.156,212,245,136
+119209,Texas A&M Corpus Chris,After_DREB_from_3pt_Miss,1.141,249,284,150
+119209,Texas A&M Corpus Chris,After_DREB_from_freethrow_Miss,1.084,119,129,70
+119209,Texas A&M Corpus Chris,After_DREB_from_2pt_Miss,1.006,355,357,189
+119209,Texas A&M Corpus Chris,After_Made_2pt,0.978,507,496,271
+119209,Texas A&M Corpus Chris,After_Made_3pt,0.967,213,206,114
+119209,Texas A&M Corpus Chris,After_Dead_Ball_Turnover,0.944,144,136,78
+119209,Texas A&M Corpus Chris,After_Made_FT,0.927,328,304,180
+119306,Texas,After_Live_Ball_Turnover,1.416,219,310,164
+119306,Texas,After_DREB_from_freethrow_Miss,1.121,157,176,88
+119306,Texas,After_Dead_Ball_Turnover,1.087,161,175,99
+119306,Texas,After_Made_3pt,1.084,250,271,149
+119306,Texas,After_DREB_from_2pt_Miss,1.066,453,483,262
+119306,Texas,After_Made_FT,1.065,397,423,265
+119306,Texas,After_DREB_from_3pt_Miss,1.046,282,295,155
+119306,Texas,After_Made_2pt,0.947,620,587,332
+119330,Texas Southern,After_DREB_from_freethrow_Miss,1.174,121,142,78
+119330,Texas Southern,After_Live_Ball_Turnover,1.097,238,261,133
+119330,Texas Southern,After_DREB_from_3pt_Miss,0.952,250,238,123
+119330,Texas Southern,After_DREB_from_2pt_Miss,0.95,342,325,167
+119330,Texas Southern,After_Made_3pt,0.94,218,205,105
+119330,Texas Southern,After_Made_2pt,0.915,461,422,248
+119330,Texas Southern,After_Dead_Ball_Turnover,0.837,147,123,62
+119330,Texas Southern,After_Made_FT,0.817,301,246,144
+119337,Texas St.,After_Live_Ball_Turnover,1.14,207,236,132
+119337,Texas St.,After_Made_2pt,1.077,519,559,309
+119337,Texas St.,After_DREB_from_2pt_Miss,1.039,363,377,204
+119337,Texas St.,After_Made_FT,1.019,370,377,235
+119337,Texas St.,After_DREB_from_3pt_Miss,1,251,251,144
+119337,Texas St.,After_Dead_Ball_Turnover,0.991,115,114,59
+119337,Texas St.,After_Made_3pt,0.987,227,224,124
+119337,Texas St.,After_DREB_from_freethrow_Miss,0.754,122,92,59
+119373,Texas Tech,After_Live_Ball_Turnover,1.254,232,291,156
+119373,Texas Tech,After_DREB_from_3pt_Miss,1.222,333,407,200
+119373,Texas Tech,After_Made_2pt,1.207,661,798,419
+119373,Texas Tech,After_DREB_from_2pt_Miss,1.138,436,496,245
+119373,Texas Tech,After_DREB_from_freethrow_Miss,1.11,164,182,97
+119373,Texas Tech,After_Dead_Ball_Turnover,1.096,177,194,94
+119373,Texas Tech,After_Made_3pt,1.059,236,250,125
+119373,Texas Tech,After_Made_FT,1.023,349,357,220
+119450,The Citadel,After_Live_Ball_Turnover,1.035,143,148,80
+119450,The Citadel,After_DREB_from_freethrow_Miss,0.99,104,103,58
+119450,The Citadel,After_DREB_from_2pt_Miss,0.926,272,252,139
+119450,The Citadel,After_Made_2pt,0.921,484,446,225
+119450,The Citadel,After_Made_3pt,0.874,222,194,96
+119450,The Citadel,After_Dead_Ball_Turnover,0.849,106,90,43
+119450,The Citadel,After_DREB_from_3pt_Miss,0.833,215,179,98
+119450,The Citadel,After_Made_FT,0.805,267,215,126
+119731,Toledo,After_Live_Ball_Turnover,1.241,166,206,113
+119731,Toledo,After_Dead_Ball_Turnover,1.114,158,176,96
+119731,Toledo,After_DREB_from_3pt_Miss,1.111,252,280,151
+119731,Toledo,After_Made_2pt,1.083,684,741,421
+119731,Toledo,After_Made_FT,1.075,280,301,195
+119731,Toledo,After_Made_3pt,1.053,281,296,168
+119731,Toledo,After_DREB_from_2pt_Miss,1.009,348,351,188
+119731,Toledo,After_DREB_from_freethrow_Miss,0.977,131,128,74
+119826,Towson,After_DREB_from_freethrow_Miss,1.146,123,141,83
+119826,Towson,After_DREB_from_3pt_Miss,1.097,268,294,151
+119826,Towson,After_Live_Ball_Turnover,1.081,198,214,113
+119826,Towson,After_DREB_from_2pt_Miss,1.042,361,376,186
+119826,Towson,After_Made_3pt,1.026,232,238,119
+119826,Towson,After_Made_2pt,0.994,545,542,288
+119826,Towson,After_Made_FT,0.982,281,276,160
+119826,Towson,After_Dead_Ball_Turnover,0.97,132,128,72
+120005,Troy,After_Dead_Ball_Turnover,1.168,107,125,65
+120005,Troy,After_Live_Ball_Turnover,1.157,293,339,189
+120005,Troy,After_Made_3pt,1.139,230,262,136
+120005,Troy,After_DREB_from_freethrow_Miss,1.046,130,136,78
+120005,Troy,After_Made_2pt,1.046,524,548,302
+120005,Troy,After_Made_FT,1.014,276,280,174
+120005,Troy,After_DREB_from_2pt_Miss,0.941,374,352,190
+120005,Troy,After_DREB_from_3pt_Miss,0.908,273,248,131
+120052,Tulane,After_DREB_from_freethrow_Miss,1.231,147,181,97
+120052,Tulane,After_Live_Ball_Turnover,1.154,241,278,144
+120052,Tulane,After_Dead_Ball_Turnover,1.133,113,128,65
+120052,Tulane,After_DREB_from_3pt_Miss,1.088,272,296,149
+120052,Tulane,After_DREB_from_2pt_Miss,1.057,369,390,201
+120052,Tulane,After_Made_FT,1.003,325,326,219
+120052,Tulane,After_Made_3pt,0.954,263,251,134
+120052,Tulane,After_Made_2pt,0.936,528,494,283
+120056,Tulsa,After_Live_Ball_Turnover,1.312,186,244,124
+120056,Tulsa,After_DREB_from_3pt_Miss,1.031,255,263,130
+120056,Tulsa,After_DREB_from_freethrow_Miss,1,137,137,74
+120056,Tulsa,After_Made_2pt,0.977,618,604,329
+120056,Tulsa,After_DREB_from_2pt_Miss,0.931,404,376,197
+120056,Tulsa,After_Made_FT,0.894,310,277,177
+120056,Tulsa,After_Made_3pt,0.837,208,174,94
+120056,Tulsa,After_Dead_Ball_Turnover,0.738,107,79,41
+120235,UAB,After_Live_Ball_Turnover,1.472,229,337,180
+120235,UAB,After_DREB_from_freethrow_Miss,1.264,163,206,109
+120235,UAB,After_Dead_Ball_Turnover,1.156,135,156,83
+120235,UAB,After_DREB_from_2pt_Miss,1.082,427,462,240
+120235,UAB,After_Made_2pt,1.067,712,760,420
+120235,UAB,After_DREB_from_3pt_Miss,1.06,301,319,172
+120235,UAB,After_Made_FT,1.019,322,328,213
+120235,UAB,After_Made_3pt,1.015,268,272,160
+120243,Albany,After_Live_Ball_Turnover,1.278,252,322,179
+120243,Albany,After_DREB_from_3pt_Miss,1.176,222,261,137
+120243,Albany,After_Made_3pt,1.077,208,224,113
+120243,Albany,After_DREB_from_2pt_Miss,1.076,341,367,188
+120243,Albany,After_Made_2pt,0.969,613,594,319
+120243,Albany,After_Made_FT,0.954,285,272,160
+120243,Albany,After_DREB_from_freethrow_Miss,0.919,123,113,62
+120243,Albany,After_Dead_Ball_Turnover,0.874,151,132,77
+120275,UC Davis,After_Made_3pt,1.009,218,220,118
+120275,UC Davis,After_Live_Ball_Turnover,0.979,233,228,137
+120275,UC Davis,After_DREB_from_freethrow_Miss,0.973,112,109,64
+120275,UC Davis,After_Dead_Ball_Turnover,0.936,188,176,86
+120275,UC Davis,After_Made_2pt,0.921,495,456,251
+120275,UC Davis,After_Made_FT,0.903,349,315,202
+120275,UC Davis,After_DREB_from_3pt_Miss,0.86,221,190,114
+120275,UC Davis,After_DREB_from_2pt_Miss,0.839,335,281,156
+120278,UC Irvine,After_Live_Ball_Turnover,1.198,232,278,152
+120278,UC Irvine,After_Made_FT,1.161,254,295,201
+120278,UC Irvine,After_DREB_from_3pt_Miss,1.072,375,402,212
+120278,UC Irvine,After_DREB_from_2pt_Miss,1.062,519,551,299
+120278,UC Irvine,After_Made_2pt,1.003,620,622,345
+120278,UC Irvine,After_Made_3pt,0.997,296,295,165
+120278,UC Irvine,After_Dead_Ball_Turnover,0.925,201,186,101
+120278,UC Irvine,After_DREB_from_freethrow_Miss,0.9,180,162,95
+120288,UC Riverside,After_Live_Ball_Turnover,1.273,165,210,107
+120288,UC Riverside,After_Made_3pt,1.199,256,307,158
+120288,UC Riverside,After_DREB_from_3pt_Miss,1.107,262,290,141
+120288,UC Riverside,After_DREB_from_freethrow_Miss,1.105,133,147,71
+120288,UC Riverside,After_Dead_Ball_Turnover,1.101,159,175,91
+120288,UC Riverside,After_DREB_from_2pt_Miss,0.975,361,352,186
+120288,UC Riverside,After_Made_2pt,0.924,581,537,282
+120288,UC Riverside,After_Made_FT,0.83,347,288,189
+120291,UC San Diego,After_Live_Ball_Turnover,1.296,311,403,206
+120291,UC San Diego,After_DREB_from_3pt_Miss,1.156,288,333,172
+120291,UC San Diego,After_Made_3pt,1.131,259,293,148
+120291,UC San Diego,After_DREB_from_freethrow_Miss,1.122,131,147,74
+120291,UC San Diego,After_DREB_from_2pt_Miss,1.101,376,414,204
+120291,UC San Diego,After_Dead_Ball_Turnover,1.088,182,198,103
+120291,UC San Diego,After_Made_2pt,1.057,454,480,265
+120291,UC San Diego,After_Made_FT,1.049,264,277,168
+120295,UC Santa Barbara,After_Live_Ball_Turnover,1.227,194,238,121
+120295,UC Santa Barbara,After_DREB_from_3pt_Miss,1.141,269,307,148
+120295,UC Santa Barbara,After_Dead_Ball_Turnover,1.103,156,172,91
+120295,UC Santa Barbara,After_Made_3pt,1.092,206,225,114
+120295,UC Santa Barbara,After_DREB_from_2pt_Miss,1.067,373,398,187
+120295,UC Santa Barbara,After_Made_FT,1.009,338,341,207
+120295,UC Santa Barbara,After_DREB_from_freethrow_Miss,0.964,138,133,64
+120295,UC Santa Barbara,After_Made_2pt,0.88,577,508,271
+120319,UCF,After_Made_3pt,1.143,280,320,165
+120319,UCF,After_DREB_from_2pt_Miss,1.139,397,452,233
+120319,UCF,After_Live_Ball_Turnover,1.083,266,288,149
+120319,UCF,After_Made_FT,1.029,373,384,260
+120319,UCF,After_DREB_from_3pt_Miss,1.006,317,319,173
+120319,UCF,After_Made_2pt,0.992,751,745,403
+120319,UCF,After_Dead_Ball_Turnover,0.966,177,171,95
+120319,UCF,After_DREB_from_freethrow_Miss,0.899,169,152,92
+120323,UCLA,After_Live_Ball_Turnover,1.313,275,361,186
+120323,UCLA,After_DREB_from_freethrow_Miss,1.117,137,153,82
+120323,UCLA,After_Dead_Ball_Turnover,1.083,216,234,125
+120323,UCLA,After_DREB_from_3pt_Miss,1.071,240,257,134
+120323,UCLA,After_DREB_from_2pt_Miss,1.06,367,389,199
+120323,UCLA,After_Made_FT,1.042,334,348,217
+120323,UCLA,After_Made_3pt,1.027,261,268,136
+120323,UCLA,After_Made_2pt,1.002,493,494,273
+120330,Connecticut,After_Dead_Ball_Turnover,1.2,145,174,91
+120330,Connecticut,After_DREB_from_3pt_Miss,1.191,288,343,174
+120330,Connecticut,After_Live_Ball_Turnover,1.172,186,218,117
+120330,Connecticut,After_Made_3pt,1.15,220,253,127
+120330,Connecticut,After_Made_2pt,1.123,554,622,330
+120330,Connecticut,After_DREB_from_2pt_Miss,1.108,415,460,230
+120330,Connecticut,After_DREB_from_freethrow_Miss,1.068,133,142,82
+120330,Connecticut,After_Made_FT,1.031,382,394,242
+120355,Illinois Chicago,After_Live_Ball_Turnover,1.143,182,208,117
+120355,Illinois Chicago,After_Dead_Ball_Turnover,1.142,120,137,68
+120355,Illinois Chicago,After_DREB_from_3pt_Miss,1.062,242,257,142
+120355,Illinois Chicago,After_DREB_from_2pt_Miss,1.038,370,384,191
+120355,Illinois Chicago,After_Made_FT,1.032,281,290,190
+120355,Illinois Chicago,After_Made_3pt,0.981,211,207,107
+120355,Illinois Chicago,After_DREB_from_freethrow_Miss,0.973,112,109,59
+120355,Illinois Chicago,After_Made_2pt,0.948,580,550,297
+120360,Incarnate Word,After_Live_Ball_Turnover,1.252,210,263,136
+120360,Incarnate Word,After_Dead_Ball_Turnover,1.214,145,176,86
+120360,Incarnate Word,After_DREB_from_3pt_Miss,1.044,250,261,130
+120360,Incarnate Word,After_DREB_from_2pt_Miss,1.042,331,345,182
+120360,Incarnate Word,After_Made_2pt,0.997,618,616,327
+120360,Incarnate Word,After_DREB_from_freethrow_Miss,0.963,134,129,71
+120360,Incarnate Word,After_Made_3pt,0.949,198,188,98
+120360,Incarnate Word,After_Made_FT,0.867,316,274,163
+120377,Louisiana Monroe,After_Live_Ball_Turnover,1.179,207,244,129
+120377,Louisiana Monroe,After_Dead_Ball_Turnover,1.075,106,114,57
+120377,Louisiana Monroe,After_DREB_from_3pt_Miss,1.008,243,245,130
+120377,Louisiana Monroe,After_DREB_from_freethrow_Miss,1,116,116,65
+120377,Louisiana Monroe,After_Made_FT,0.977,213,208,139
+120377,Louisiana Monroe,After_DREB_from_2pt_Miss,0.904,356,322,167
+120377,Louisiana Monroe,After_Made_3pt,0.901,283,255,135
+120377,Louisiana Monroe,After_Made_2pt,0.839,565,474,265
+120380,UMBC,After_Live_Ball_Turnover,1.283,205,263,137
+120380,UMBC,After_DREB_from_freethrow_Miss,1.25,112,140,83
+120380,UMBC,After_DREB_from_2pt_Miss,1.121,323,362,183
+120380,UMBC,After_DREB_from_3pt_Miss,1.03,233,240,122
+120380,UMBC,After_Made_2pt,1.006,634,638,328
+120380,UMBC,After_Dead_Ball_Turnover,0.969,128,124,63
+120380,UMBC,After_Made_FT,0.925,227,210,134
+120380,UMBC,After_Made_3pt,0.835,218,182,94
+120383,Maryland Eastern Shore,After_Live_Ball_Turnover,1.071,141,151,79
+120383,Maryland Eastern Shore,After_Dead_Ball_Turnover,1.008,128,129,74
+120383,Maryland Eastern Shore,After_Made_3pt,0.956,181,173,89
+120383,Maryland Eastern Shore,After_DREB_from_freethrow_Miss,0.921,89,82,45
+120383,Maryland Eastern Shore,After_Made_2pt,0.849,548,465,250
+120383,Maryland Eastern Shore,After_DREB_from_2pt_Miss,0.84,269,226,127
+120383,Maryland Eastern Shore,After_DREB_from_3pt_Miss,0.814,199,162,89
+120383,Maryland Eastern Shore,After_Made_FT,0.771,297,229,140
+120398,UMass Lowell,After_Live_Ball_Turnover,1.216,167,203,103
+120398,UMass Lowell,After_Made_3pt,1.195,226,270,140
+120398,UMass Lowell,After_DREB_from_freethrow_Miss,1.132,106,120,67
+120398,UMass Lowell,After_Made_FT,1.074,217,233,152
+120398,UMass Lowell,After_Dead_Ball_Turnover,1.07,114,122,63
+120398,UMass Lowell,After_DREB_from_2pt_Miss,1.019,359,366,197
+120398,UMass Lowell,After_DREB_from_3pt_Miss,1.018,274,279,149
+120398,UMass Lowell,After_Made_2pt,0.985,604,595,326
+120403,UNC Asheville,After_Live_Ball_Turnover,1.239,201,249,132
+120403,UNC Asheville,After_Made_3pt,1.115,226,252,124
+120403,UNC Asheville,After_DREB_from_2pt_Miss,1.106,311,344,182
+120403,UNC Asheville,After_DREB_from_freethrow_Miss,1.089,101,110,64
+120403,UNC Asheville,After_Dead_Ball_Turnover,1.071,141,151,82
+120403,UNC Asheville,After_DREB_from_3pt_Miss,1.017,231,235,129
+120403,UNC Asheville,After_Made_FT,0.967,337,326,209
+120403,UNC Asheville,After_Made_2pt,0.963,542,522,284
+120408,UNC Greensboro,After_Dead_Ball_Turnover,1.144,118,135,67
+120408,UNC Greensboro,After_Live_Ball_Turnover,1.09,167,182,94
+120408,UNC Greensboro,After_DREB_from_3pt_Miss,1.086,244,265,135
+120408,UNC Greensboro,After_DREB_from_freethrow_Miss,1.062,128,136,72
+120408,UNC Greensboro,After_DREB_from_2pt_Miss,1.049,349,366,199
+120408,UNC Greensboro,After_Made_3pt,1.023,217,222,111
+120408,UNC Greensboro,After_Made_2pt,0.991,450,446,230
+120408,UNC Greensboro,After_Made_FT,0.919,308,283,165
+120416,UNC Wilmington,After_Live_Ball_Turnover,1.236,203,251,133
+120416,UNC Wilmington,After_Made_2pt,1.107,522,578,319
+120416,UNC Wilmington,After_Made_3pt,1.092,273,298,154
+120416,UNC Wilmington,After_Made_FT,1.089,259,282,188
+120416,UNC Wilmington,After_DREB_from_freethrow_Miss,1.068,162,173,102
+120416,UNC Wilmington,After_Dead_Ball_Turnover,1.056,144,152,79
+120416,UNC Wilmington,After_DREB_from_2pt_Miss,1.051,370,389,208
+120416,UNC Wilmington,After_DREB_from_3pt_Miss,1.05,279,293,161
+120417,Northern Iowa,After_DREB_from_2pt_Miss,1.241,398,494,255
+120417,Northern Iowa,After_DREB_from_freethrow_Miss,1.223,139,170,92
+120417,Northern Iowa,After_Live_Ball_Turnover,1.091,186,203,117
+120417,Northern Iowa,After_Dead_Ball_Turnover,1.06,150,159,82
+120417,Northern Iowa,After_Made_3pt,1.047,257,269,144
+120417,Northern Iowa,After_Made_FT,1.02,245,250,140
+120417,Northern Iowa,After_DREB_from_3pt_Miss,1.004,254,255,127
+120417,Northern Iowa,After_Made_2pt,0.952,524,499,287
+120442,UNLV,After_Live_Ball_Turnover,1.347,216,291,163
+120442,UNLV,After_DREB_from_3pt_Miss,1.069,305,326,174
+120442,UNLV,After_Made_2pt,1.002,529,530,300
+120442,UNLV,After_Made_3pt,0.977,256,250,127
+120442,UNLV,After_DREB_from_2pt_Miss,0.937,366,343,184
+120442,UNLV,After_Dead_Ball_Turnover,0.922,154,142,74
+120442,UNLV,After_Made_FT,0.911,302,275,179
+120442,UNLV,After_DREB_from_freethrow_Miss,0.845,142,120,67
+120510,USC,After_Made_3pt,1.21,257,311,155
+120510,USC,After_Live_Ball_Turnover,1.158,221,256,143
+120510,USC,After_DREB_from_3pt_Miss,1.131,289,327,160
+120510,USC,After_Dead_Ball_Turnover,1.103,195,215,121
+120510,USC,After_DREB_from_2pt_Miss,1.019,377,384,195
+120510,USC,After_Made_FT,1.019,360,367,236
+120510,USC,After_DREB_from_freethrow_Miss,1.007,144,145,87
+120510,USC,After_Made_2pt,0.991,659,653,365
+120528,USC Upstate,After_Live_Ball_Turnover,1.125,216,243,129
+120528,USC Upstate,After_Dead_Ball_Turnover,1.071,127,136,69
+120528,USC Upstate,After_DREB_from_3pt_Miss,0.977,260,254,129
+120528,USC Upstate,After_DREB_from_freethrow_Miss,0.945,128,121,65
+120528,USC Upstate,After_Made_3pt,0.936,249,233,122
+120528,USC Upstate,After_DREB_from_2pt_Miss,0.925,292,270,133
+120528,USC Upstate,After_Made_2pt,0.912,615,561,312
+120528,USC Upstate,After_Made_FT,0.756,365,276,173
+120551,UT Arlington,After_Live_Ball_Turnover,1.213,164,199,100
+120551,UT Arlington,After_DREB_from_freethrow_Miss,1.178,129,152,84
+120551,UT Arlington,After_Made_2pt,1.044,550,574,299
+120551,UT Arlington,After_Dead_Ball_Turnover,1.014,144,146,85
+120551,UT Arlington,After_DREB_from_3pt_Miss,0.979,243,238,118
+120551,UT Arlington,After_DREB_from_2pt_Miss,0.976,329,321,168
+120551,UT Arlington,After_Made_3pt,0.973,219,213,104
+120551,UT Arlington,After_Made_FT,0.845,303,256,168
+120552,Tennessee Martin,After_Dead_Ball_Turnover,1.073,123,132,65
+120552,Tennessee Martin,After_Made_3pt,1.038,289,300,170
+120552,Tennessee Martin,After_Live_Ball_Turnover,1.03,235,242,122
+120552,Tennessee Martin,After_DREB_from_freethrow_Miss,1.017,120,122,66
+120552,Tennessee Martin,After_Made_2pt,1,460,460,251
+120552,Tennessee Martin,After_Made_FT,0.964,278,268,160
+120552,Tennessee Martin,After_DREB_from_2pt_Miss,0.961,384,369,189
+120552,Tennessee Martin,After_DREB_from_3pt_Miss,0.925,226,209,109
+120558,UTEP,After_Live_Ball_Turnover,1.146,287,329,183
+120558,UTEP,After_DREB_from_2pt_Miss,1.06,318,337,182
+120558,UTEP,After_Made_3pt,0.996,223,222,114
+120558,UTEP,After_Dead_Ball_Turnover,0.98,151,148,78
+120558,UTEP,After_Made_2pt,0.979,515,504,282
+120558,UTEP,After_DREB_from_freethrow_Miss,0.935,123,115,67
+120558,UTEP,After_Made_FT,0.923,313,289,181
+120558,UTEP,After_DREB_from_3pt_Miss,0.841,220,185,97
+120565,UT Rio Grande Valley,After_DREB_from_freethrow_Miss,1.271,96,122,58
+120565,UT Rio Grande Valley,After_Live_Ball_Turnover,1.235,200,247,127
+120565,UT Rio Grande Valley,After_Dead_Ball_Turnover,1.142,127,145,68
+120565,UT Rio Grande Valley,After_Made_3pt,1.046,195,204,99
+120565,UT Rio Grande Valley,After_DREB_from_3pt_Miss,1.027,222,228,114
+120565,UT Rio Grande Valley,After_DREB_from_2pt_Miss,0.969,326,316,155
+120565,UT Rio Grande Valley,After_Made_2pt,0.902,560,505,252
+120565,UT Rio Grande Valley,After_Made_FT,0.866,254,220,126
+120575,UTSA,After_Live_Ball_Turnover,1.199,256,307,160
+120575,UTSA,After_DREB_from_freethrow_Miss,1.171,105,123,70
+120575,UTSA,After_Dead_Ball_Turnover,1.162,142,165,77
+120575,UTSA,After_Made_3pt,1.078,219,236,118
+120575,UTSA,After_DREB_from_2pt_Miss,0.976,297,290,145
+120575,UTSA,After_Made_2pt,0.953,536,511,273
+120575,UTSA,After_DREB_from_3pt_Miss,0.949,217,206,104
+120575,UTSA,After_Made_FT,0.873,361,315,192
+120871,Arizona,After_Live_Ball_Turnover,1.214,280,340,192
+120871,Arizona,After_Made_3pt,1.157,319,369,187
+120871,Arizona,After_Made_FT,1.151,331,381,251
+120871,Arizona,After_DREB_from_3pt_Miss,1.149,343,394,219
+120871,Arizona,After_DREB_from_freethrow_Miss,1.143,175,200,114
+120871,Arizona,After_Dead_Ball_Turnover,1.121,124,139,72
+120871,Arizona,After_DREB_from_2pt_Miss,1.091,496,541,294
+120871,Arizona,After_Made_2pt,1.058,634,671,374
+121036,Utah,After_Live_Ball_Turnover,1.19,211,251,140
+121036,Utah,After_DREB_from_3pt_Miss,1.161,305,354,175
+121036,Utah,After_Dead_Ball_Turnover,1.082,134,145,78
+121036,Utah,After_DREB_from_freethrow_Miss,1.077,156,168,91
+121036,Utah,After_DREB_from_2pt_Miss,1.053,433,456,229
+121036,Utah,After_Made_2pt,1.018,561,571,303
+121036,Utah,After_Made_3pt,0.97,271,263,136
+121036,Utah,After_Made_FT,0.844,321,271,177
+121065,Utah St.,After_Live_Ball_Turnover,1.276,275,351,187
+121065,Utah St.,After_DREB_from_freethrow_Miss,1.234,141,174,94
+121065,Utah St.,After_DREB_from_2pt_Miss,1.151,350,403,203
+121065,Utah St.,After_Made_3pt,1.129,271,306,155
+121065,Utah St.,After_DREB_from_3pt_Miss,1.087,264,287,158
+121065,Utah St.,After_Dead_Ball_Turnover,1.087,138,150,75
+121065,Utah St.,After_Made_2pt,1.084,526,570,312
+121065,Utah St.,After_Made_FT,1.025,320,328,205
+121072,Utah Tech,After_DREB_from_2pt_Miss,1.102,315,347,174
+121072,Utah Tech,After_DREB_from_freethrow_Miss,1.023,131,134,78
+121072,Utah Tech,After_Live_Ball_Turnover,1.02,199,203,114
+121072,Utah Tech,After_DREB_from_3pt_Miss,0.957,234,224,113
+121072,Utah Tech,After_Made_3pt,0.911,191,174,86
+121072,Utah Tech,After_Made_2pt,0.909,648,589,321
+121072,Utah Tech,After_Dead_Ball_Turnover,0.84,156,131,66
+121072,Utah Tech,After_Made_FT,0.795,381,303,192
+121077,Utah Valley,After_Live_Ball_Turnover,1.092,207,226,135
+121077,Utah Valley,After_DREB_from_3pt_Miss,1.087,309,336,177
+121077,Utah Valley,After_Made_FT,1.024,297,304,207
+121077,Utah Valley,After_Made_2pt,1.012,573,580,331
+121077,Utah Valley,After_DREB_from_2pt_Miss,1.01,393,397,212
+121077,Utah Valley,After_Made_3pt,1.009,214,216,118
+121077,Utah Valley,After_Dead_Ball_Turnover,0.973,150,146,77
+121077,Utah Valley,After_DREB_from_freethrow_Miss,0.913,161,147,92
+121160,VMI,After_DREB_from_freethrow_Miss,1.12,117,131,75
+121160,VMI,After_Live_Ball_Turnover,1.08,224,242,129
+121160,VMI,After_DREB_from_3pt_Miss,1.064,235,250,143
+121160,VMI,After_DREB_from_2pt_Miss,0.997,354,353,185
+121160,VMI,After_Made_FT,0.956,249,238,153
+121160,VMI,After_Dead_Ball_Turnover,0.933,119,111,60
+121160,VMI,After_Made_3pt,0.928,290,269,148
+121160,VMI,After_Made_2pt,0.902,522,471,257
+121259,Valparaiso,After_DREB_from_freethrow_Miss,1.062,128,136,84
+121259,Valparaiso,After_Made_3pt,1.043,231,241,125
+121259,Valparaiso,After_Live_Ball_Turnover,1.027,188,193,100
+121259,Valparaiso,After_Made_2pt,1.019,631,643,365
+121259,Valparaiso,After_DREB_from_2pt_Miss,1.014,368,373,202
+121259,Valparaiso,After_DREB_from_3pt_Miss,0.968,251,243,124
+121259,Valparaiso,After_Dead_Ball_Turnover,0.964,167,161,87
+121259,Valparaiso,After_Made_FT,0.955,333,318,203
+121280,Vanderbilt,After_Live_Ball_Turnover,1.28,296,379,199
+121280,Vanderbilt,After_Dead_Ball_Turnover,1.226,146,179,88
+121280,Vanderbilt,After_DREB_from_2pt_Miss,1.148,338,388,196
+121280,Vanderbilt,After_Made_3pt,1.039,254,264,141
+121280,Vanderbilt,After_DREB_from_3pt_Miss,1.014,294,298,160
+121280,Vanderbilt,After_DREB_from_freethrow_Miss,1.008,133,134,66
+121280,Vanderbilt,After_Made_2pt,1.002,590,591,335
+121280,Vanderbilt,After_Made_FT,0.945,384,363,234
+121400,Vermont,After_Dead_Ball_Turnover,1.286,133,171,90
+121400,Vermont,After_Live_Ball_Turnover,1.196,158,189,99
+121400,Vermont,After_DREB_from_3pt_Miss,1.004,277,278,145
+121400,Vermont,After_Made_2pt,0.969,509,493,256
+121400,Vermont,After_DREB_from_2pt_Miss,0.915,386,353,189
+121400,Vermont,After_DREB_from_freethrow_Miss,0.881,109,96,48
+121400,Vermont,After_Made_FT,0.872,234,204,128
+121400,Vermont,After_Made_3pt,0.868,219,190,93
+121518,Villanova,After_Made_3pt,1.213,315,382,190
+121518,Villanova,After_Live_Ball_Turnover,1.153,203,234,126
+121518,Villanova,After_DREB_from_2pt_Miss,1.143,453,518,257
+121518,Villanova,After_Dead_Ball_Turnover,1.106,142,157,77
+121518,Villanova,After_DREB_from_3pt_Miss,1.098,297,326,163
+121518,Villanova,After_Made_2pt,1.064,545,580,306
+121518,Villanova,After_Made_FT,1.02,301,307,193
+121518,Villanova,After_DREB_from_freethrow_Miss,0.993,137,136,71
+121565,Virginia,After_Live_Ball_Turnover,1.21,176,213,109
+121565,Virginia,After_Made_3pt,1.105,229,253,126
+121565,Virginia,After_DREB_from_2pt_Miss,1.088,377,410,195
+121565,Virginia,After_DREB_from_freethrow_Miss,1.019,107,109,61
+121565,Virginia,After_DREB_from_3pt_Miss,1.004,237,238,117
+121565,Virginia,After_Dead_Ball_Turnover,0.94,117,110,58
+121565,Virginia,After_Made_2pt,0.927,537,498,272
+121565,Virginia,After_Made_FT,0.804,281,226,123
+121574,VCU,After_Live_Ball_Turnover,1.223,278,340,174
+121574,VCU,After_Dead_Ball_Turnover,1.131,160,181,98
+121574,VCU,After_DREB_from_3pt_Miss,1.118,305,341,181
+121574,VCU,After_Made_3pt,1.114,201,224,116
+121574,VCU,After_DREB_from_freethrow_Miss,1.102,137,151,75
+121574,VCU,After_DREB_from_2pt_Miss,1.1,399,439,214
+121574,VCU,After_Made_FT,1.091,342,373,235
+121574,VCU,After_Made_2pt,1.006,527,530,271
+121603,Virginia Tech,After_Dead_Ball_Turnover,1.119,159,178,90
+121603,Virginia Tech,After_Live_Ball_Turnover,1.109,174,193,99
+121603,Virginia Tech,After_DREB_from_3pt_Miss,1.056,252,266,134
+121603,Virginia Tech,After_DREB_from_freethrow_Miss,1.009,110,111,59
+121603,Virginia Tech,After_DREB_from_2pt_Miss,0.979,379,371,179
+121603,Virginia Tech,After_Made_2pt,0.971,585,568,312
+121603,Virginia Tech,After_Made_3pt,0.947,244,231,121
+121603,Virginia Tech,After_Made_FT,0.89,310,276,174
+121870,Wagner,After_Live_Ball_Turnover,1.026,152,156,81
+121870,Wagner,After_Dead_Ball_Turnover,0.983,116,114,61
+121870,Wagner,After_DREB_from_freethrow_Miss,0.944,89,84,50
+121870,Wagner,After_DREB_from_3pt_Miss,0.927,205,190,104
+121870,Wagner,After_Made_2pt,0.907,366,332,168
+121870,Wagner,After_Made_3pt,0.906,180,163,81
+121870,Wagner,After_DREB_from_2pt_Miss,0.829,292,242,127
+121870,Wagner,After_Made_FT,0.781,256,200,130
+121878,Wake Forest,After_Live_Ball_Turnover,1.091,230,251,135
+121878,Wake Forest,After_Made_2pt,1.081,479,518,314
+121878,Wake Forest,After_Made_FT,1,286,286,185
+121878,Wake Forest,After_DREB_from_freethrow_Miss,0.992,133,132,72
+121878,Wake Forest,After_Dead_Ball_Turnover,0.989,184,182,93
+121878,Wake Forest,After_DREB_from_3pt_Miss,0.978,278,272,150
+121878,Wake Forest,After_Made_3pt,0.946,258,244,133
+121878,Wake Forest,After_DREB_from_2pt_Miss,0.934,366,342,186
+121968,Washington,After_DREB_from_freethrow_Miss,1.267,90,114,63
+121968,Washington,After_Live_Ball_Turnover,1.102,187,206,109
+121968,Washington,After_DREB_from_3pt_Miss,1.083,240,260,132
+121968,Washington,After_DREB_from_2pt_Miss,1.036,361,374,195
+121968,Washington,After_Made_3pt,0.995,212,211,110
+121968,Washington,After_Made_FT,0.947,318,301,182
+121968,Washington,After_Dead_Ball_Turnover,0.939,148,139,75
+121968,Washington,After_Made_2pt,0.9,588,529,299
+121994,Washington St.,After_Live_Ball_Turnover,1.202,218,262,134
+121994,Washington St.,After_DREB_from_freethrow_Miss,1.149,148,170,94
+121994,Washington St.,After_DREB_from_2pt_Miss,1.123,382,429,213
+121994,Washington St.,After_Made_3pt,1.071,280,300,147
+121994,Washington St.,After_Made_2pt,1.039,670,696,375
+121994,Washington St.,After_DREB_from_3pt_Miss,1.024,296,303,160
+121994,Washington St.,After_Dead_Ball_Turnover,0.965,173,167,94
+121994,Washington St.,After_Made_FT,0.941,340,320,187
+122092,Weber St.,After_Made_2pt,1.023,511,523,302
+122092,Weber St.,After_DREB_from_2pt_Miss,1.006,363,365,186
+122092,Weber St.,After_Live_Ball_Turnover,0.98,199,195,105
+122092,Weber St.,After_DREB_from_3pt_Miss,0.963,246,237,117
+122092,Weber St.,After_Made_3pt,0.963,271,261,140
+122092,Weber St.,After_Made_FT,0.91,323,294,183
+122092,Weber St.,After_DREB_from_freethrow_Miss,0.902,112,101,56
+122092,Weber St.,After_Dead_Ball_Turnover,0.885,130,115,61
+122179,,After_Live_Ball_Turnover,1.117,206,230,133
+122179,,After_DREB_from_freethrow_Miss,1.054,112,118,62
+122179,,After_DREB_from_2pt_Miss,1.003,338,339,173
+122179,,After_Made_3pt,0.945,275,260,139
+122179,,After_Made_2pt,0.91,547,498,275
+122179,,After_DREB_from_3pt_Miss,0.904,239,216,118
+122179,,After_Made_FT,0.873,306,267,160
+122179,,After_Dead_Ball_Turnover,0.77,122,94,49
+122237,West Virginia,After_Live_Ball_Turnover,1.203,236,284,149
+122237,West Virginia,After_Made_3pt,1.148,183,210,100
+122237,West Virginia,After_DREB_from_3pt_Miss,1.139,244,278,136
+122237,West Virginia,After_Dead_Ball_Turnover,1.062,145,154,72
+122237,West Virginia,After_DREB_from_2pt_Miss,0.967,366,354,176
+122237,West Virginia,After_DREB_from_freethrow_Miss,0.964,139,134,72
+122237,West Virginia,After_Made_2pt,0.872,517,451,234
+122237,West Virginia,After_Made_FT,0.837,294,246,148
+122295,Western Carolina,After_Dead_Ball_Turnover,0.941,118,111,51
+122295,Western Carolina,After_DREB_from_3pt_Miss,0.937,253,237,120
+122295,Western Carolina,After_DREB_from_2pt_Miss,0.911,360,328,170
+122295,Western Carolina,After_Live_Ball_Turnover,0.887,133,118,62
+122295,Western Carolina,After_Made_3pt,0.873,245,214,106
+122295,Western Carolina,After_DREB_from_freethrow_Miss,0.867,120,104,51
+122295,Western Carolina,After_Made_2pt,0.867,505,438,225
+122295,Western Carolina,After_Made_FT,0.835,309,258,165
+122306,Western Illinois,After_Live_Ball_Turnover,1.081,149,161,81
+122306,Western Illinois,After_DREB_from_freethrow_Miss,1.055,109,115,59
+122306,Western Illinois,After_DREB_from_3pt_Miss,1.051,217,228,112
+122306,Western Illinois,After_Made_2pt,1.006,521,524,281
+122306,Western Illinois,After_Made_3pt,0.957,188,180,99
+122306,Western Illinois,After_DREB_from_2pt_Miss,0.935,306,286,140
+122306,Western Illinois,After_Dead_Ball_Turnover,0.899,89,80,39
+122306,Western Illinois,After_Made_FT,0.809,246,199,118
+122317,Western Kentucky,After_Live_Ball_Turnover,1.132,234,265,142
+122317,Western Kentucky,After_Made_2pt,0.994,489,486,265
+122317,Western Kentucky,After_Made_3pt,0.992,242,240,132
+122317,Western Kentucky,After_Dead_Ball_Turnover,0.991,116,115,61
+122317,Western Kentucky,After_DREB_from_2pt_Miss,0.899,406,365,179
+122317,Western Kentucky,After_DREB_from_3pt_Miss,0.88,275,242,133
+122317,Western Kentucky,After_Made_FT,0.872,390,340,208
+122317,Western Kentucky,After_DREB_from_freethrow_Miss,0.826,161,133,71
+122320,Western Michigan,After_Dead_Ball_Turnover,1.098,132,145,72
+122320,Western Michigan,After_Live_Ball_Turnover,1.086,210,228,124
+122320,Western Michigan,After_DREB_from_2pt_Miss,1.03,370,381,198
+122320,Western Michigan,After_DREB_from_3pt_Miss,1.021,241,246,127
+122320,Western Michigan,After_DREB_from_freethrow_Miss,1.007,140,141,81
+122320,Western Michigan,After_Made_FT,0.947,304,288,184
+122320,Western Michigan,After_Made_2pt,0.945,587,555,307
+122320,Western Michigan,After_Made_3pt,0.826,265,219,122
+122473,Wichita St.,After_Live_Ball_Turnover,1.245,220,274,153
+122473,Wichita St.,After_Dead_Ball_Turnover,1.088,114,124,64
+122473,Wichita St.,After_DREB_from_freethrow_Miss,1.081,135,146,82
+122473,Wichita St.,After_Made_FT,1.033,269,278,193
+122473,Wichita St.,After_Made_3pt,1.027,259,266,140
+122473,Wichita St.,After_DREB_from_2pt_Miss,1.016,433,440,231
+122473,Wichita St.,After_DREB_from_3pt_Miss,1.016,316,321,184
+122473,Wichita St.,After_Made_2pt,0.904,624,564,325
+122519,William & Mary,After_DREB_from_freethrow_Miss,1.248,125,156,79
+122519,William & Mary,After_Live_Ball_Turnover,1.106,208,230,121
+122519,William & Mary,After_DREB_from_2pt_Miss,1.067,373,398,205
+122519,William & Mary,After_Made_3pt,1.054,257,271,136
+122519,William & Mary,After_DREB_from_3pt_Miss,1.021,233,238,119
+122519,William & Mary,After_Dead_Ball_Turnover,0.979,146,143,77
+122519,William & Mary,After_Made_2pt,0.936,564,528,274
+122519,William & Mary,After_Made_FT,0.93,343,319,201
+122636,Winthrop,After_Live_Ball_Turnover,1.195,241,288,150
+122636,Winthrop,After_DREB_from_freethrow_Miss,1.154,156,180,96
+122636,Winthrop,After_DREB_from_3pt_Miss,1.124,275,309,163
+122636,Winthrop,After_DREB_from_2pt_Miss,1.097,362,397,214
+122636,Winthrop,After_Made_3pt,1.059,254,269,150
+122636,Winthrop,After_Made_FT,1.006,358,360,246
+122636,Winthrop,After_Dead_Ball_Turnover,0.956,181,173,98
+122636,Winthrop,After_Made_2pt,0.937,600,562,324
+122663,Wisconsin,After_Made_FT,1.204,319,384,242
+122663,Wisconsin,After_DREB_from_3pt_Miss,1.184,337,399,208
+122663,Wisconsin,After_DREB_from_2pt_Miss,1.164,489,569,291
+122663,Wisconsin,After_Dead_Ball_Turnover,1.15,167,192,105
+122663,Wisconsin,After_Live_Ball_Turnover,1.142,190,217,107
+122663,Wisconsin,After_DREB_from_freethrow_Miss,1.113,177,197,102
+122663,Wisconsin,After_Made_3pt,1.055,293,309,168
+122663,Wisconsin,After_Made_2pt,1.045,644,673,373
+122764,Green Bay,After_DREB_from_freethrow_Miss,1.239,117,145,80
+122764,Green Bay,After_Live_Ball_Turnover,1.188,149,177,92
+122764,Green Bay,After_Made_FT,1.036,302,313,193
+122764,Green Bay,After_DREB_from_2pt_Miss,1.021,333,340,187
+122764,Green Bay,After_DREB_from_3pt_Miss,0.988,254,251,134
+122764,Green Bay,After_Made_3pt,0.985,264,260,126
+122764,Green Bay,After_Made_2pt,0.818,593,485,282
+122764,Green Bay,After_Dead_Ball_Turnover,0.68,147,100,57
+122806,Wofford,After_Live_Ball_Turnover,1.26,181,228,120
+122806,Wofford,After_DREB_from_freethrow_Miss,1.215,144,175,96
+122806,Wofford,After_DREB_from_2pt_Miss,1.111,395,439,214
+122806,Wofford,After_DREB_from_3pt_Miss,1.079,278,300,147
+122806,Wofford,After_Made_FT,1.042,309,322,193
+122806,Wofford,After_Made_2pt,1.026,509,522,260
+122806,Wofford,After_Dead_Ball_Turnover,0.992,118,117,54
+122806,Wofford,After_Made_3pt,0.972,288,280,146
+122892,Wright St.,After_DREB_from_freethrow_Miss,1.17,153,179,91
+122892,Wright St.,After_DREB_from_3pt_Miss,1.125,248,279,135
+122892,Wright St.,After_DREB_from_2pt_Miss,1.106,379,419,202
+122892,Wright St.,After_Made_3pt,1.095,243,266,134
+122892,Wright St.,After_Live_Ball_Turnover,1.075,173,186,99
+122892,Wright St.,After_Made_2pt,0.993,614,610,321
+122892,Wright St.,After_Dead_Ball_Turnover,0.975,120,117,65
+122892,Wright St.,After_Made_FT,0.944,319,301,171
+122910,Wyoming,After_Live_Ball_Turnover,1.182,132,156,82
+122910,Wyoming,After_DREB_from_2pt_Miss,1.03,364,375,200
+122910,Wyoming,After_DREB_from_freethrow_Miss,1.008,132,133,70
+122910,Wyoming,After_Made_3pt,0.952,207,197,101
+122910,Wyoming,After_DREB_from_3pt_Miss,0.94,249,234,119
+122910,Wyoming,After_Made_2pt,0.907,540,490,252
+122910,Wyoming,After_Dead_Ball_Turnover,0.895,172,154,73
+122910,Wyoming,After_Made_FT,0.839,347,291,168
+122932,Xavier,After_Live_Ball_Turnover,1.251,263,329,174
+122932,Xavier,After_DREB_from_freethrow_Miss,1.234,137,169,89
+122932,Xavier,After_DREB_from_3pt_Miss,1.125,289,325,176
+122932,Xavier,After_DREB_from_2pt_Miss,1.102,441,486,243
+122932,Xavier,After_Made_FT,1.052,286,301,193
+122932,Xavier,After_Made_2pt,1.027,628,645,374
+122932,Xavier,After_Made_3pt,1.02,255,260,140
+122932,Xavier,After_Dead_Ball_Turnover,0.911,135,123,69
+122967,Yale,After_DREB_from_3pt_Miss,1.257,269,338,171
+122967,Yale,After_Live_Ball_Turnover,1.171,164,192,100
+122967,Yale,After_Made_2pt,1.155,431,498,273
+122967,Yale,After_Dead_Ball_Turnover,1.133,135,153,79
+122967,Yale,After_DREB_from_freethrow_Miss,1.13,123,139,81
+122967,Yale,After_Made_3pt,1.121,273,306,151
+122967,Yale,After_DREB_from_2pt_Miss,1.075,398,428,233
+122967,Yale,After_Made_FT,1.02,255,260,163
+123069,Youngstown St.,After_Live_Ball_Turnover,1.35,220,297,154
+123069,Youngstown St.,After_Made_FT,1.132,334,378,235
+123069,Youngstown St.,After_DREB_from_2pt_Miss,1.066,361,385,204
+123069,Youngstown St.,After_DREB_from_3pt_Miss,1,268,268,137
+123069,Youngstown St.,After_Made_3pt,0.942,208,196,108
+123069,Youngstown St.,After_Dead_Ball_Turnover,0.916,167,153,83
+123069,Youngstown St.,After_DREB_from_freethrow_Miss,0.898,157,141,71
+123069,Youngstown St.,After_Made_2pt,0.882,611,539,302
+132725,Rhode Island,After_Live_Ball_Turnover,1.126,175,197,110
+132725,Rhode Island,After_DREB_from_2pt_Miss,1.087,389,423,225
+132725,Rhode Island,After_DREB_from_freethrow_Miss,1.075,147,158,91
+132725,Rhode Island,After_Made_3pt,1.064,233,248,136
+132725,Rhode Island,After_DREB_from_3pt_Miss,1.011,274,277,147
+132725,Rhode Island,After_Made_2pt,1.011,569,575,320
+132725,Rhode Island,After_Made_FT,0.976,296,289,181
+132725,Rhode Island,After_Dead_Ball_Turnover,0.863,153,132,72

@@ -1,0 +1,63 @@
+combined_primary_archetype,player_count,avg_RAPM,avg_SPM,avg_O_RAPM,avg_D_RAPM,median_RAPM,sd_RAPM,top_25_pct_RAPM
+Interior_Finisher + Perimeter_Pest,3,1.517,0.425,0.37,1.148,1.142,0.922,1.855
+Primary_Option + Versatile_Defender,25,1.127,1.025,0.751,0.376,0.983,1.407,1.98
+Primary_Option + Rim_Protector,6,0.898,1.113,0.598,0.3,0.944,1.843,1.878
+Interior_Finisher + Rim_Protector,132,0.664,0.712,0.263,0.401,0.652,1.255,1.502
+Perimeter_Shot_Creator + Rim_Protector,7,0.606,0.86,0.246,0.36,0.715,0.89,1.065
+Spot_Up_Shooter + Rim_Protector,7,0.54,0.606,0.358,0.182,0.591,0.96,1.386
+Balanced_Role_Scorer + Rim_Protector,30,0.517,0.411,0.202,0.315,0.529,1.279,1.486
+Interior_Finisher + Versatile_Defender,72,0.47,0.485,0.309,0.161,0.4,0.929,1.062
+Balanced_Role_Scorer + Perimeter_Pest,63,0.466,0.162,0.156,0.31,0.428,1.477,1.56
+Primary_Option + Perimeter_Pest,114,0.402,0.552,0.246,0.156,0.385,1.229,1.141
+Balanced_Role_Scorer + Versatile_Defender,114,0.338,0.276,0.156,0.182,0.249,1.25,0.797
+Facilitator + Perimeter_Pest,121,0.338,0.346,0.146,0.191,0.452,1.33,1.214
+Facilitator + Versatile_Defender,33,0.272,0.162,0.122,0.15,0.259,1.386,1.23
+Primary_Option + Point_of_Attack_Defender,70,0.27,0.304,0.276,-0.006,0.216,1.195,0.808
+Paint_Player + Point_of_Attack_Defender,16,0.256,-0.221,-0.002,0.258,0.083,1.651,1.162
+Paint_Player + Versatile_Defender,68,0.253,0.138,0.003,0.251,0.219,1.143,1.074
+Perimeter_Shot_Creator + Perimeter_Pest,73,0.251,0.373,0.076,0.175,0.272,1.21,1.159
+Spot_Up_Shooter + Perimeter_Pest,33,0.221,0.201,0.113,0.107,0.248,1.194,0.927
+Low_Usage_Role_Player + Versatile_Defender,55,0.183,0.109,-0.019,0.202,0.028,1.041,0.743
+OFF_ONLY: Perimeter_Shot_Creator,18,0.163,0.39,0.186,-0.022,0.403,1.51,0.982
+Facilitator + Interior_Helper,9,0.154,0.053,0.021,0.133,0.236,1.233,0.531
+Paint_Player + Rim_Protector,133,0.139,0.223,-0.113,0.252,0.015,1.137,0.944
+Primary_Option + Interior_Helper,10,0.133,0.185,0.162,-0.029,0.38,1.329,1.261
+Low_Usage_Role_Player + Perimeter_Pest,64,0.133,-0.022,-0.228,0.361,0.12,1.093,0.733
+Primary_Option + Low_Activity_Defender,76,0.132,0.23,0.201,-0.069,0.16,1.298,0.811
+Perimeter_Shot_Creator + Versatile_Defender,37,0.109,0.339,0.117,-0.008,0.592,1.351,1.101
+Perimeter_Shot_Creator + Point_of_Attack_Defender,109,0.101,0.144,0.236,-0.135,-0.054,1.338,1.055
+OFF_ONLY: Interior_Finisher,19,0.095,0.236,0.032,0.063,0.094,1.135,0.586
+Perimeter_Shot_Creator + Low_Activity_Defender,152,0.055,0.069,0.232,-0.177,0.054,1.355,0.842
+Balanced_Role_Scorer + Point_of_Attack_Defender,74,0.055,-0.084,0.117,-0.063,0.024,1.166,0.712
+DEF_ONLY: Point_of_Attack_Defender,5,0.039,-0.673,-0.29,0.329,0.195,1.261,1.134
+Spot_Up_Shooter + Low_Activity_Defender,196,-0.015,-0.166,0.055,-0.07,-0.074,1.201,0.869
+Facilitator + Point_of_Attack_Defender,110,-0.042,-0.038,0.022,-0.064,-0.182,1.251,0.538
+Perimeter_Shot_Creator + Interior_Helper,30,-0.044,0.159,0.13,-0.174,-0.243,1.238,0.98
+OFF_ONLY: Paint_Player,43,-0.059,0.131,-0.153,0.094,0.12,0.931,0.478
+Spot_Up_Shooter + Point_of_Attack_Defender,128,-0.069,-0.093,0.051,-0.121,-0.098,1.223,0.705
+Spot_Up_Shooter + Versatile_Defender,34,-0.071,0.469,0.061,-0.131,0.028,1.18,0.628
+Spot_Up_Shooter + Interior_Helper,43,-0.076,-0.011,0.06,-0.136,-0.154,1.075,0.895
+Interior_Finisher + Interior_Helper,81,-0.078,0.162,-0.013,-0.065,-0.074,1.248,0.648
+Facilitator + Rim_Protector,4,-0.085,1.162,-0.162,0.077,-0.236,0.67,0.18
+Balanced_Role_Scorer + Interior_Helper,104,-0.127,0.079,-0.054,-0.073,0.058,1.069,0.592
+OFF_ONLY: Spot_Up_Shooter,42,-0.173,0.009,-0.108,-0.065,-0.23,0.972,0.484
+OFF_ONLY: Facilitator,28,-0.189,0.163,-0.104,-0.085,-0.049,1.249,0.786
+DEF_ONLY: Rim_Protector,6,-0.217,0.376,-0.014,-0.203,-0.221,1.012,0.172
+Paint_Player + Interior_Helper,136,-0.243,-0.261,-0.253,0.01,-0.194,1.059,0.483
+Low_Usage_Role_Player + Rim_Protector,11,-0.26,0.137,-0.279,0.019,-0.291,0.885,0.369
+Low_Usage_Role_Player + Interior_Helper,62,-0.269,-0.089,-0.131,-0.138,-0.118,1.079,0.384
+Paint_Player + Perimeter_Pest,9,-0.27,0.04,-0.395,0.124,0.256,0.943,0.277
+Facilitator + Low_Activity_Defender,80,-0.28,-0.131,-0.155,-0.125,-0.246,1.208,0.463
+Balanced_Role_Scorer + Low_Activity_Defender,82,-0.335,-0.325,-0.093,-0.242,-0.334,1.099,0.275
+DEF_ONLY: Perimeter_Pest,1,-0.346,0.499,-0.255,-0.092,-0.346,NA,-0.346
+Low_Usage_Role_Player + Low_Activity_Defender,126,-0.365,-0.524,-0.222,-0.144,-0.337,1.141,0.24
+DEF_ONLY: Interior_Helper,13,-0.387,-0.761,-0.063,-0.323,-0.479,0.554,-0.06
+Low_Usage_Role_Player + Point_of_Attack_Defender,117,-0.4,-0.329,-0.196,-0.204,-0.431,1.139,0.275
+Interior_Finisher + Point_of_Attack_Defender,2,-0.404,-0.333,-0.228,-0.176,-0.404,0.579,-0.2
+DEF_ONLY: Versatile_Defender,3,-0.406,-0.247,-0.236,-0.17,-0.414,0.82,0.002
+OFF_ONLY: Primary_Option,15,-0.439,0.178,0.086,-0.525,-0.512,0.762,-0.051
+OFF_ONLY: Low_Usage_Role_Player,47,-0.483,-0.544,-0.388,-0.094,-0.389,1.099,0.38
+DEF_ONLY: Low_Activity_Defender,6,-0.503,-0.928,-0.392,-0.111,-0.521,0.88,-0.021
+Interior_Finisher + Low_Activity_Defender,4,-0.662,-0.712,-0.39,-0.272,-0.78,0.765,-0.172
+OFF_ONLY: Balanced_Role_Scorer,28,-0.718,-0.196,-0.433,-0.285,-0.593,1.09,-0.155
+Paint_Player + Low_Activity_Defender,14,-0.806,-0.476,-0.569,-0.237,-1.125,0.923,-0.436

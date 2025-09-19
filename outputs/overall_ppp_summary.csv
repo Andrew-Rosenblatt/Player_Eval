@@ -1,0 +1,9 @@
+possession_start_description,possessions,total_points,scoring_plays,ppp
+After_DREB_from_2pt_Miss,117,147,75,1.256
+After_DREB_from_3pt_Miss,68,76,39,1.118
+After_Made_2pt,204,220,119,1.078
+After_Made_FT,96,96,59,1
+After_Live_Ball_Turnover,56,55,29,0.982
+After_Dead_Ball_Turnover,49,46,24,0.939
+After_DREB_from_freethrow_Miss,39,36,21,0.923
+After_Made_3pt,67,60,33,0.896
